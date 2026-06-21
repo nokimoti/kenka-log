@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>喧嘩ログ1 ── 伊崎側 悪文・駄文 添削レポート</title>
+<style>
+  :root{
+    --bg:#f4f1ea;
+    --paper:#fffdf8;
+    --ink:#23211d;
+    --muted:#6b665c;
+    --line:#e2dccf;
+    --before-bg:#fdecea;
+    --before-bd:#d9534f;
+    --before-ink:#8e2a26;
+    --after-bg:#eaf6ec;
+    --after-bd:#3c9d52;
+    --after-ink:#1f6b34;
+    --reason-bg:#f3f0fb;
+    --reason-bd:#7d6bc4;
+    --accent:#9e6bff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif;
+    font-size:16px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:2.5rem 1.25rem 5rem}
+  header.top{
+    border-bottom:3px solid var(--ink);
+    padding-bottom:1.2rem;margin-bottom:2rem;
+  }
+  header.top .kicker{
+    font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+    font-weight:700;text-transform:uppercase;margin:0 0 .5rem;
+  }
+  header.top h1{font-size:1.7rem;line-height:1.4;margin:0 0 .6rem;font-weight:800}
+  header.top .meta{font-size:.85rem;color:var(--muted);margin:0}
+  h2.sec{
+    font-size:1.25rem;font-weight:800;margin:2.6rem 0 1rem;
+    padding-left:.7rem;border-left:6px solid var(--accent);
+  }
+  .lead{
+    background:var(--paper);border:1px solid var(--line);border-radius:10px;
+    padding:1.1rem 1.3rem;margin:1rem 0 1.5rem;
+  }
+  .lead ol{margin:.4rem 0 0;padding-left:1.3rem}
+  .lead li{margin:.35rem 0}
+  .lead b{color:var(--before-ink)}
+
+  .msg-head{
+    display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;
+    margin:2.2rem 0 .9rem;
+  }
+  .msg-head .num{
+    font-weight:800;font-size:1.1rem;color:var(--accent);
+  }
+  .msg-head .time{
+    font-size:.8rem;color:var(--muted);
+    background:#efeadd;border:1px solid var(--line);border-radius:999px;
+    padding:.1rem .7rem;
+  }
+
+  .card{
+    background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:1.1rem 1.25rem 1.25rem;margin:1rem 0;
+    box-shadow:0 1px 0 rgba(0,0,0,.03);
+  }
+  .block{border-radius:8px;padding:.7rem .9rem;margin:.55rem 0}
+  .block .label{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;
+    padding:.05rem .55rem;border-radius:4px;margin-bottom:.4rem;
+  }
+  .before{background:var(--before-bg);border-left:5px solid var(--before-bd)}
+  .before .label{background:var(--before-bd);color:#fff}
+  .before .txt{color:var(--before-ink)}
+  .after{background:var(--after-bg);border-left:5px solid var(--after-bd)}
+  .after .label{background:var(--after-bd);color:#fff}
+  .after .txt{color:var(--after-ink)}
+  .txt{white-space:pre-wrap;word-break:break-word}
+  .reason{
+    background:var(--reason-bg);border-left:5px solid var(--reason-bd);
+    border-radius:8px;padding:.7rem .9rem;margin:.6rem 0 0;font-size:.95rem;
+  }
+  .reason .label{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;
+    background:var(--reason-bd);color:#fff;padding:.05rem .55rem;border-radius:4px;margin-bottom:.4rem;
+  }
+  .reason b{color:var(--reason-bd)}
+  mark{background:#fff1a8;padding:0 .12em;border-radius:3px}
+
+  table.sum{
+    width:100%;border-collapse:collapse;margin:1rem 0;
+    background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+    font-size:.92rem;
+  }
+  table.sum th,table.sum td{padding:.7rem .9rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  table.sum thead th{background:#efeadd;font-weight:800}
+  table.sum tr:last-child td{border-bottom:none}
+  table.sum td.kind{font-weight:700;white-space:nowrap;color:var(--accent)}
+
+  .closing{
+    background:var(--paper);border:1px solid var(--line);border-radius:10px;
+    padding:1.1rem 1.3rem;margin:1.4rem 0;
+  }
+  footer.foot{
+    margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);
+    font-size:.8rem;color:var(--muted);
+  }
+  @media (max-width:560px){
+    body{font-size:15px}
+    header.top h1{font-size:1.4rem}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="kicker">文面喧嘩 ／ あまつ VS 伊崎</p>
+  <h1>喧嘩ログ1 ── 伊崎側 悪文・駄文 添削レポート</h1>
+  <p class="meta">対象：全64メッセージ中、伊崎の主要レスの破綻箇所／casual・煽りは「誤り」ではないため除外し、客観的な誤用・破格・冗長・非語を抽出</p>
+</header>
+
+<h2 class="sec">総論 ── 読みにくさの正体</h2>
+<div class="lead">
+  伊崎の文章が読みにくいのは語彙が高度だからではなく、次の4パターンが頻発しているためです。
+  <ol>
+    <li><b>存在しない語・誤変換を勢いで使う</b>（例：臨じてる／ずばるところ／くちゃらせる）</li>
+    <li><b>慣用句の原型を崩す・誤用する</b>（例：思った矛先／他方を立てれば〜／往々に取れる）</li>
+    <li><b>冗語の三重がけ</b>（例：甚だ明らか自明／真摯真面目）</li>
+    <li><b>文体の乱高下</b>（「〜なんすけど」「おはなし」「ぷりーず」「♪」と「然り」「延いて」が同一文に同居）</li>
+  </ol>
+</div>
+
+<!-- ① -->
+<div class="msg-head"><span class="num">①</span><span class="time">6/19 21:24</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">そりゃ「違う」「違わない」つーのも人の個人に拠るもんといったのは当たり前だし</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">そりゃ「違う／違わない」が人それぞれなのは当たり前だし</div></div>
+  <div class="reason"><span class="label">添削理由</span>「人の個人」は〈人〉と〈個人〉の<b>二重表現</b>。「に拠るもんといったのは」も、自分が言っていないのに「といった」で受けていて主語が宙に浮く。係りを「〜が人それぞれ」と素直に繋ぐ。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">その"許容ラインのズレ"がどういった基準で発生するかの整理もぷりーず。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">その"許容ラインのズレ"がどんな基準で生じるのかも整理してくれ。</div></div>
+  <div class="reason"><span class="label">添削理由</span>硬い論点提示の直後に「ぷりーず」を置くと、本人は崩しのつもりでも緊張感が抜けて<b>軽薄</b>に映る（後にあまつへ「軽薄」と刺される伏線になっている）。喧嘩文なら命令形で締めた方が圧が出る。</div>
+</div>
+
+<!-- ② -->
+<div class="msg-head"><span class="num">②</span><span class="time">6/20 3:31</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">もっとも、あまつが前回紹介してたkainを思い出させるようなスタンスだけれども。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">もっとも、これは前にあまつが言ってたkainを思い出させるスタンスだけどな。</div></div>
+  <div class="reason"><span class="label">添削理由</span>「もっとも〜だけれども。」は<b>逆接で開き逆接で閉じる宙吊り構文</b>。何を「もっとも」と留保したのか主節がなく、文として完結していない。指示対象（これ＝あまつの態度）を補って一文を閉じる。</div>
+</div>
+
+<!-- ③ -->
+<div class="msg-head"><span class="num">③</span><span class="time">6/20 17:13</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">といった二点についてお前に投げかけられてるわけで</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">といった二点をオレはお前に投げかけてるわけで</div></div>
+  <div class="reason"><span class="label">添削理由</span>受け身「投げかけられてる」だと「お前が（誰かに）投げかけられている」とも読め、<b>行為者が消える</b>。質問しているのは伊崎なので能動で書かないと立論の主体がぼやける。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">「感覚的になってしまうから付けにくい」と言うのであるのであれば</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">「感覚的だから付けにくい」と言うのであれば</div></div>
+  <div class="reason"><span class="label">添削理由</span>「〜のである＋のであれば」で<b>「のである」が空転する二重化</b>。吃音のように冗長。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">一応お前のことはスロースターターと捉えてオレは臨じてるわけだけど</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">一応お前のことはスロースターターと見て待ってやってるわけだけど</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「臨じてる」は存在しない語</mark></b>。「臨んでる」か「念じてる」の混線と思われるが、いずれも「捉えて〜」と続けると意味が通らない。文意（=大目に見ている）に合わせて置換。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">とも応答する側面では思ってしまうわけ,何かしら然るべき補足をするべきだったんじゃないんですか、ね？</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">とも思うわけ。何かしら然るべき補足をすべきだったんじゃないか？</div></div>
+  <div class="reason"><span class="label">添削理由</span>「応答する側面では」は意味の薄い水増し。<b>半角「,」の混在</b>、「ですか、ね？」の「、ね？」差し込みも雑味。煽りの「ね？」を残すなら一回で十分。</div>
+</div>
+
+<!-- ④ -->
+<div class="msg-head"><span class="num">④</span><span class="time">6/20 17:25</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">なにも、オレは〇〇は〇〇〇〇に沿って〇〇について答えて欲しいちゅってるわけじゃねーんだし。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">なにも「○○は○○に沿って答えろ」なんて言ってるわけじゃねーんだし。</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「ちゅってる」（=と言ってる）は崩しすぎて幼児語化</mark></b>。直前で「然り」など硬語を使う人物の口から出ると文体が分裂する。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">なんたって、違い自体、前述した通り、人によって左右されるのは如く有る話なんだし</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">なんたって違い自体、前述の通り人によって左右される、よくある話なんだし</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「如く有る話」は語として成立していない</mark></b>（「ごとくある」では意味をなさない）。文脈から「よくある話」の誤りと判断。読点の打ちすぎも整理。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">「明確に言えない」だの馬鹿げてるんじゃねーの？ともオレはなるわけ。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">「明確に言えない」だの、馬鹿げてんじゃねーの、ともなるわけ。</div></div>
+  <div class="reason"><span class="label">添削理由</span>疑問符「？」で閉じた引用を「〜ともなる」で受けると、<b>述語が宙づり</b>になる。「？」を外して引用を平叙化すれば「ともなる」が自然に接続する。</div>
+</div>
+
+<!-- ⑤ -->
+<div class="msg-head"><span class="num">⑤</span><span class="time">6/20 17:43</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">故になにも、美人の基準は感覚的だけど、俺は目鼻立ちが整ってる人をそう呼ぶ みたいな話であろうと、そう畏まって正座しなかろうが、余裕で十分だったわけ。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">だから、たとえば「美人の基準は感覚的だけど、俺は目鼻立ちが整ってる人をそう呼ぶ」程度の話でよかったし、そう畏まる必要もなかったわけ。</div></div>
+  <div class="reason"><span class="label">添削理由</span>「なにも〜であろうと」「正座しなかろうが」「余裕で十分」と<b>譲歩節を二段重ねた末に述語が噛み合っていない</b>。例示の骨子（このレベルで十分だった）だけ残して直線化する。</div>
+</div>
+
+<!-- ⑥ -->
+<div class="msg-head"><span class="num">⑥</span><span class="time">6/21 0:15</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">ただ然し、オマエ自身が〜留保を置いてる以上</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">ただ、オマエ自身が〜留保を置いてる以上</div></div>
+  <div class="reason"><span class="label">添削理由</span>「ただ」も「然し」も逆接。<b>二つ並べる必要はない</b>（どちらか一方）。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">「答えにくい」とだけ言い肝心の理由や射程を放置してる状況下があるなら</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">「答えにくい」とだけ言って肝心の理由や射程を放置してるなら</div></div>
+  <div class="reason"><span class="label">添削理由</span>「状況下がある」は「〈状況の下〉が存在する」となり破格。<b>「状況下」は「〜状況下で」と副詞的に使う語で、主語化できない</b>。丸ごと削れば通る。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">其れは他方を立てれば他方が立たないというだけの話ながらも</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">それは、片方を認めればもう片方が消えるという類の話じゃない。</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>慣用句「あちらを立てればこちらが立たず」の崩し</mark></b>で、しかも誤用。元の句は「両立しない」の意だが、伊崎の主張は「両者は別問題として両立する」なので、<b>句の意味が論旨と逆</b>。趣旨に沿って書き直す。「其れ」の漢字表記も衒学的（あまつに突かれている）。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">甚だ明らか自明なわけだから。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">自明なわけだから。</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「甚だ」「明らか」「自明」と〈明白〉の意味を三重がけ</mark></b>。一語で足りる。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">ついでに蛇足予備だけど、義務がナイといった所を〜</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">ついでに蛇足だけど、「義務がない」って所を〜</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「蛇足予備」は造語で意味不明</mark></b>（蛇足の予備＝？）。単に「蛇足だが」。カタカナ強調「ナイ」も乱発すると効果が死ぬ。</div>
+</div>
+
+<!-- ⑦ -->
+<div class="msg-head"><span class="num">⑦</span><span class="time">6/21 0:15（続き・短文）</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">取るに足らん質問を施し句に切り捨てる態度と長々と応答している実態は明らかに噛み合ってないわけで。これ似てまだどーいった言い分で？</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">取るに足らん質問と切り捨てる態度と、長々と応答してる実態は明らかに噛み合ってない。これについてまだ何か言い分はあるのか？</div></div>
+  <div class="reason"><span class="label">添削理由</span>このメッセージは<b>ほぼ全壊</b>。<b><mark>「施し句に」は語として存在せず</mark></b>（「と評しつつ」あたりの崩壊形か）、<b><mark>「これ似て」も「これについて」の誤り</mark></b>。原文は読者がほぼ解読不能なので、文意を推定して再構成。</div>
+</div>
+
+<!-- ⑧ -->
+<div class="msg-head"><span class="num">⑧</span><span class="time">6/21 8:16</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">むしろそれには極自然な形式的に成立してるだろうな。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">むしろ形式としてはごく自然に成立してるだろうな。</div></div>
+  <div class="reason"><span class="label">添削理由</span>「極自然な（連体）」＋「形式的に（連用）」が<b>直接ぶつかって係り受け崩壊</b>。「形式としては自然に成立」と語順・品詞を整える。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">ずばるところ、主観で答えられる余地があるにも関わらず〜</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">つまるところ、主観で答えられる余地があるにも関わらず〜</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「ずばるところ」は非語</mark></b>（あまつにも名指しで嗤われている箇所）。「ずばり」と「つまるところ」の混線。文脈は要約なので「つまるところ」。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">と、思った矛先…w</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">と思った矢先…w</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「矛先」(攻撃の方向)ではなく「矢先」(ちょうどその時)が正しい</mark></b>。あまつに直接指摘される代表的誤用。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">それポイ事を書いてるのは分かるけど、マジで根拠足りえないようなクソ内容ばっかりを尺長く語られても〜</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">それっぽい事を書いてるのは分かるけど、まともな根拠もないクソ内容を長々語られても〜</div></div>
+  <div class="reason"><span class="label">添削理由</span>「それポイ」は「それっぽい」の崩しだが原形をとどめておらず誤字に見える。「根拠足りえない」も非文（「根拠たり得ない」なら別物）。「尺長く」は口語すぎるので「長々」。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">オーディエンスから見てもクエッションマーケにしかならねーわけだよ。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">オーディエンスから見てもクエスチョンマークにしかならねーわけだよ。</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「クエッションマーケ」はカタカナ綴りの崩壊</mark></b>。question mark = クエスチョンマーク。喧嘩の決め台詞でこれをやると一気に失速する。</div>
+</div>
+
+<!-- ⑨ -->
+<div class="msg-head"><span class="num">⑨</span><span class="time">6/21 8:30</span></div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">〜十分な理由であったと言えるらしいらしいし。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">〜十分な理由だったと言えるらしいな。</div></div>
+  <div class="reason"><span class="label">添削理由</span>「らしいらしい」は<b>重複誤字</b>。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">周回遅れも同じことも再三くちゃらせるのも勘弁して欲しい。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">周回遅れに同じことを何度も言わせるのも勘弁してくれ。</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「くちゃらせる」は存在しない語</mark></b>（方言混じりの口走りか）。「言わせる／繰り返させる」の意と取って置換。「も〜も〜も」の三連も整理。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">回答で危機瀕するといった話も許容した上でも言うけど</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">回答することで危機に瀕するって話も認めた上で言うけど</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「危機瀕する」は助詞欠落</mark></b>。「危機に瀕する」。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">そもそも、沿って答えねーほうがおかしいと思うわけ</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">そもそも、それに沿って答えない方がおかしいと思うわけ</div></div>
+  <div class="reason"><span class="label">添削理由</span>「沿って」が<b>何に沿うのか目的語が消えている</b>。指示語を補う。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">そう汲み取った方が視点別に自然なわけ。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">そう汲み取る方が、どの視点から見ても自然なわけ。</div></div>
+  <div class="reason"><span class="label">添削理由</span>「視点別に」は副詞句として未成立（「視点ごとに」とも違う意味になる）。意図（=どの立場でも）を明示。</div>
+</div>
+
+<div class="card">
+  <div class="block before"><span class="label">BEFORE</span><div class="txt">切り返すこともお前の手段として往々に取れるわけだし。</div></div>
+  <div class="block after"><span class="label">AFTER</span><div class="txt">切り返すことだってお前の手として十分取れるわけだし。</div></div>
+  <div class="reason"><span class="label">添削理由</span><b><mark>「往々に」の誤用</mark></b>。「往々にして（＝しばしば悪い事が起きる）」の形でしか使えず、「往々に取れる（＝十分取りうる）」の意味では使わない。</div>
+</div>
+
+<!-- まとめ -->
+<h2 class="sec">まとめ ── 誤りの分類</h2>
+<p style="color:var(--muted);font-size:.92rem;margin:.2rem 0 .6rem">
+伊崎側で<b>客観的に「誤り」と断定できる</b>ものは概ね以下（casual さや煽りは誤りではないので除外）。
+</p>
+<table class="sum">
+  <thead><tr><th>種別</th><th>該当例</th></tr></thead>
+  <tbody>
+    <tr><td class="kind">非語・造語化</td><td>臨じてる／ずばるところ／くちゃらせる／施し句に／蛇足予備</td></tr>
+    <tr><td class="kind">慣用句の崩し・誤用</td><td>思った矛先（→矢先）／他方を立てれば〜／往々に取れる／如く有る話</td></tr>
+    <tr><td class="kind">助詞・係り受け破格</td><td>危機瀕する／状況下がある／投げかけられてる／極自然な形式的に</td></tr>
+    <tr><td class="kind">冗語重複</td><td>甚だ明らか自明／真摯真面目／のであるのであれば／らしいらしい</td></tr>
+    <tr><td class="kind">表記崩壊</td><td>クエッションマーケ／それポイ／ちゅってる</td></tr>
+  </tbody>
+</table>
+
+<div class="closing">
+  総じて、<b>「難語を使おうとして原形を壊す」</b>のが伊崎の駄文の核です。逆にあまつ側は口語ベースで破格が少なく、これが「読みやすさ」の差として効いています。<br><br>
+  短い相槌（「あ」「横槍なしにしたいな」等）は素の口語で問題なし、と判断して除外しました。さらに細かい読点・改行レベルまで詰めることもできますが、まずは決定的な誤りを優先しています。
+</div>
+
+<footer class="foot">
+  添削レポート ／ 対象ファイル：喧嘩ログ1.html（Exported 64 messages, Timezone UTC+9）<br>
+  BEFORE＝原文ママ、AFTER＝喧嘩口調を保ったまま誤用・破格を修正した案。
+</footer>
+
+</div>
+</body>
+</html>
