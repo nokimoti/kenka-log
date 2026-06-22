@@ -1,0 +1,898 @@
+<!DOCTYPE html><html lang=en><head><title>亀鯖🐢 - あまつVS伊崎</title><meta charset=utf-8><meta name=viewport content="width=device-width"><style>@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-400.woff2");font-family:gg sans;font-weight:400;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-500.woff2");font-family:gg sans;font-weight:500;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-600.woff2");font-family:gg sans;font-weight:600;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-700.woff2");font-family:gg sans;font-weight:700;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-800.woff2");font-family:gg sans;font-weight:800;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-400.woff2");font-family:gg sans;font-weight:400;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-500.woff2");font-family:gg sans;font-weight:500;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-600.woff2");font-family:gg sans;font-weight:600;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-700.woff2");font-family:gg sans;font-weight:700;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-800.woff2");font-family:gg sans;font-weight:800;font-style:italic}html,body{margin:0;padding:0;background-color:#36393e;color:#dcddde;font-family:"gg sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;font-weight:400;scroll-behavior:smooth}a{color:#00aff4;text-decoration:none}a:hover{text-decoration:underline}img{object-fit:contain;image-rendering:high-quality;image-rendering:-webkit-optimize-contrast}.preamble{display:grid;grid-template-columns:auto 1fr;max-width:100%;padding:1rem}.preamble__guild-icon-container{grid-column:1}.preamble__guild-icon{max-width:88px;max-height:88px}.preamble__entries-container{grid-column:2;margin-left:1rem}.preamble__entry{margin-bottom:0.15rem;color:#ffffff;font-size:1.4rem}.preamble__entry--small{font-size:1rem}.chatlog{padding:1rem 0;width:100%;border-top:1px solid rgba(255,255,255,0.1);border-bottom:1px solid rgba(255,255,255,0.1)}.chatlog__message-group{margin-bottom:1rem}.chatlog__message-container{background-color:transparent;transition:background-color 1s ease}.chatlog__message-container--highlighted{background-color:rgba(114,137,218,0.2)}.chatlog__message-container--pinned{background-color:rgba(249,168,37,0.05)}.chatlog__message{display:grid;grid-template-columns:auto 1fr;padding:0.15rem 0;direction:ltr;unicode-bidi:bidi-override}.chatlog__message:hover{background-color:#32353b}.chatlog__message:hover .chatlog__short-timestamp{display:block}.chatlog__message-aside{grid-column:1;width:72px;padding:0.15rem 0.15rem 0 0.15rem;text-align:center}.chatlog__reply-symbol{height:10px;margin:6px 4px 4px 36px;border-left:2px solid #4f545c;border-top:2px solid #4f545c;border-radius:8px 0 0 0}.chatlog__avatar{width:40px;height:40px;border-radius:50%}.chatlog__short-timestamp{display:none;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__message-primary{grid-column:2;min-width:0}.chatlog__reply{display:flex;margin-bottom:0.15rem;align-items:center;color:#b5b6b8;font-size:0.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.chatlog__reply-avatar{width:16px;height:16px;margin-right:0.25rem;border-radius:50%}.chatlog__reply-author{margin-right:0.3rem;font-weight:600}.chatlog__reply-content{overflow:hidden;text-overflow:ellipsis}.chatlog__reply-link{cursor:pointer}.chatlog__reply-link *{display:inline;pointer-events:none}.chatlog__reply-link .chatlog__markdown-quote{display:inline}.chatlog__reply-link .chatlog__markdown-pre{display:inline}.chatlog__reply-link:hover{color:#ffffff}.chatlog__reply-link:hover *:not(.chatlog__markdown-spoiler){color:inherit}.chatlog__reply-edited-timestamp{margin-left:0.25rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__forwarded{display:flex;flex-direction:column;margin-bottom:0.15rem;padding:0.5rem;border-left:4px solid #4f545c;border-radius:4px;background-color:rgba(46,48,54,0.3)}.chatlog__forwarded-header{display:flex;align-items:center;margin-bottom:0.25rem;color:#b5b6b8;font-size:0.75rem;font-weight:600}.chatlog__forwarded-icon{width:16px;height:16px;margin-right:0.25rem}.chatlog__forwarded-content{color:#dcddde;font-size:0.95rem}.chatlog__forwarded-attachments{margin-top:0.3rem}.chatlog__forwarded-attachment{max-width:300px;max-height:200px;border-radius:3px}.chatlog__forwarded-timestamp{margin-top:0.25rem;color:#a3a6aa;font-size:0.75rem}.chatlog__system-notification-icon{width:18px;height:18px}.chatlog__system-notification-author{font-weight:500;color:#ffffff}.chatlog__system-notification-content{color:#96989d}.chatlog__system-notification-link{font-weight:500;color:#ffffff}.chatlog__system-notification-timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__system-notification-timestamp a{color:inherit}.chatlog__header{margin-bottom:0.1rem}.chatlog__author{font-weight:500;color:#ffffff}.chatlog__author-tag{position:relative;top:-0.1rem;margin-left:0.3rem;padding:0.05rem 0.3rem;border-radius:3px;background-color:#5865F2;color:#ffffff;font-size:0.625rem;font-weight:500;line-height:1.3}.chatlog__timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__timestamp a{color:inherit}.chatlog__content{padding-right:1rem;font-size:0.95rem;word-wrap:break-word}.chatlog__edited-timestamp{margin-left:0.15rem;color:#a3a6aa;font-size:0.75rem;font-weight:500}.chatlog__attachment{position:relative;width:fit-content;margin-top:0.3rem;border-radius:3px;overflow:hidden}.chatlog__attachment--hidden{cursor:pointer;box-shadow:0 0 1px 1px rgba(0,0,0,0.1)}.chatlog__attachment--hidden *{pointer-events:none}.chatlog__attachment-spoiler-caption{display:none;position:absolute;left:50%;top:50%;z-index:999;padding:0.4rem 0.8rem;border-radius:20px;transform:translate(-50%,-50%);background-color:rgba(0,0,0,0.9);color:#dcddde;font-size:0.9rem;font-weight:600;letter-spacing:0.05rem}.chatlog__attachment--hidden .chatlog__attachment-spoiler-caption{display:block}.chatlog__attachment--hidden:hover .chatlog__attachment-spoiler-caption{color:#fff}.chatlog__attachment-media{max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__attachment--hidden .chatlog__attachment-media{filter:blur(44px)}.chatlog__attachment-generic{max-width:520px;width:100%;height:40px;padding:10px;border:1px solid #292b2f;border-radius:3px;background-color:#2f3136;overflow:hidden}.chatlog__attachment--hidden .chatlog__attachment-generic{filter:blur(44px)}.chatlog__attachment-generic-icon{float:left;width:30px;height:100%;margin-right:10px}.chatlog__attachment-generic-size{color:#72767d;font-size:12px}.chatlog__attachment-generic-name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.chatlog__embed{display:flex;margin-top:0.3rem;max-width:520px}.chatlog__embed-color-pill{flex-shrink:0;width:0.25rem;border-top-left-radius:3px;border-bottom-left-radius:3px}.chatlog__embed-color-pill--default{background-color:#202225}.chatlog__embed-content-container{display:flex;flex-direction:column;padding:0.5rem 0.6rem;border:1px solid rgba(46,48,54,0.6);border-top-right-radius:3px;border-bottom-right-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-content{display:flex;width:100%}.chatlog__embed-text{flex:1}.chatlog__embed-author-container{display:flex;margin-bottom:0.5rem;align-items:center}.chatlog__embed-author-icon{width:20px;height:20px;margin-right:0.5rem;border-radius:50%}.chatlog__embed-author{color:#ffffff;font-size:0.875rem;font-weight:600;direction:ltr;unicode-bidi:bidi-override}.chatlog__embed-author-link{color:#ffffff}.chatlog__embed-title{margin-bottom:0.5rem;color:#ffffff;font-size:0.875rem;font-weight:600}.chatlog__embed-description{color:#dcddde;font-weight:500;font-size:0.85rem}.chatlog__embed-fields{display:flex;flex-wrap:wrap;gap:0 0.5rem}.chatlog__embed-field{flex:0;min-width:100%;max-width:506px;padding-top:0.6rem;font-size:0.875rem}.chatlog__embed-field--inline{flex:1;flex-basis:auto;min-width:50px}.chatlog__embed-field-name{margin-bottom:0.2rem;color:#ffffff;font-weight:600}.chatlog__embed-field-value{color:#dcddde;font-weight:500}.chatlog__embed-thumbnail{flex:0;max-width:80px;max-height:80px;margin-left:1.2rem;border-radius:3px}.chatlog__embed-images{display:grid;margin-top:0.6rem;grid-template-columns:repeat(2,1fr);gap:0.25rem}.chatlog__embed-images--single{display:block}.chatlog__embed-image{object-fit:cover;object-position:center;max-width:500px;max-height:400px;width:100%;height:100%;border-radius:3px}.chatlog__embed-footer{margin-top:0.6rem;color:#dcddde}.chatlog__embed-footer-icon{width:20px;height:20px;margin-right:0.2rem;border-radius:50%;vertical-align:middle}.chatlog__embed-footer-text{vertical-align:middle;font-size:0.75rem;font-weight:500}.chatlog__embed-invite-container{min-width:320px;padding:0.6rem 0.7rem;border:1px solid rgba(46,48,54,0.6);border-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-invite-title{margin:0 0 0.8rem 0;color:#b9bbbe;font-size:0.75rem;font-weight:700;text-transform:uppercase}.chatlog__embed-invite{display:flex}.chatlog__embed-invite-guild-icon{width:50px;height:50px;border-radius:0.85rem}.chatlog__embed-invite-info{margin-left:1rem}.chatlog__embed-invite-guild-name{color:#ffffff;font-weight:600}.chatlog__embed-invite-guild-name a{color:inherit}.chatlog__embed-invite-channel-icon{width:18px;height:18px;vertical-align:bottom}.chatlog__embed-invite-channel-name{font-size:0.9rem;font-weight:600}.chatlog__embed-generic-image{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-video{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-gifv{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-spotify{border:0}.chatlog__embed-twitch{border:0}.chatlog__embed-youtube-container{margin-top:0.6rem}.chatlog__embed-youtube-thumbnail{max-width:400px;max-height:225px;border-radius:3px;cursor:pointer}.chatlog__sticker{width:180px;height:180px}.chatlog__sticker--media{max-width:100%;max-height:100%}.chatlog__reactions{display:flex}.chatlog__reaction{display:flex;margin:0.35rem 0.1rem 0.1rem 0;padding:0.125rem 0.375rem;border:1px solid transparent;border-radius:8px;background-color:#2f3136;align-items:center}.chatlog__reaction:hover{border:1px solid hsla(0,0%,100%,.2);background-color:transparent}.chatlog__reaction-count{min-width:9px;margin-left:0.35rem;color:#b9bbbe;font-size:0.875rem}.chatlog__reaction:hover .chatlog__reaction-count{color:#dcddde}.chatlog__markdown{max-width:100%;line-height:1.3;overflow-wrap:break-word}.chatlog__markdown h1{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.5rem;line-height:1}.chatlog__markdown h2{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.25rem;line-height:1}.chatlog__markdown h3{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1rem;line-height:1}.chatlog__markdown h1:first-child,h2:first-child,h3:first-child{margin-top:0.5rem}.chatlog__markdown ul,ol{margin:0 0 0 1rem;padding:0}.chatlog__markdown-preserve{white-space:pre-wrap}.chatlog__markdown-spoiler{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__markdown-spoiler--hidden{cursor:pointer;background-color:#202225;color:rgba(0,0,0,0)}.chatlog__markdown-spoiler--hidden:hover{background-color:rgba(32,34,37,0.8)}.chatlog__markdown-spoiler--hidden::selection{color:rgba(0,0,0,0)}.chatlog__markdown-quote{display:flex;margin:0.05rem 0}.chatlog__markdown-quote-border{margin-right:0.5rem;border:2px solid #4f545c;border-radius:3px}.chatlog__markdown-pre{background-color:#2f3136;font-family:"Consolas","Courier New",Courier,monospace;font-size:0.85rem;text-decoration:inherit}.chatlog__markdown-pre--multiline{display:block;margin-top:0.25rem;padding:0.5rem;border:2px solid #282b30;border-radius:5px;color:#b9bbbe}.chatlog__markdown-pre--multiline.hljs{background-color:#2f3136;color:#b9bbbe}.chatlog__markdown-pre--inline{display:inline-block;padding:2px;border-radius:3px}.chatlog__markdown-mention{border-radius:3px;padding:0 2px;background-color:rgba(88,101,242,.3);color:#dee0fc;font-weight:500}.chatlog__markdown-mention:hover{background-color:#5865f2;color:#ffffff}.chatlog__markdown-timestamp{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__emoji{width:1.325rem;height:1.325rem;margin:0 0.06rem;vertical-align:-0.4rem}.chatlog__emoji--small{width:1rem;height:1rem}.chatlog__emoji--large{width:2.8rem;height:2.8rem}.postamble{padding:1.25rem}.postamble__entry{color:#ffffff}</style><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/solarized-dark.min.css><script src=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__markdown-pre--multiline').forEach(e=>hljs.highlightBlock(e));});</script><script src=https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.8.1/lottie.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__sticker--media[data-source]').forEach(e=>{const anim=lottie.loadAnimation({container:e,renderer:'svg',loop:true,autoplay:true,path:e.getAttribute('data-source')});anim.addEventListener('data_failed',()=>e.innerHTML='<strong>[Sticker cannot be rendered]</strong>');});});</script><script>function scrollToMessage(event,id){const element=document.getElementById('chatlog__message-container-'+id);if(!element)
+return;event.preventDefault();element.classList.add('chatlog__message-container--highlighted');window.scrollTo({top:element.getBoundingClientRect().top-document.body.getBoundingClientRect().top-(window.innerHeight/2),behavior:'smooth'});window.setTimeout(()=>element.classList.remove('chatlog__message-container--highlighted'),2000);}
+function showSpoiler(event,element){if(!element)
+return;if(element.classList.contains('chatlog__attachment--hidden')){event.preventDefault();element.classList.remove('chatlog__attachment--hidden');}
+if(element.classList.contains('chatlog__markdown-spoiler--hidden')){event.preventDefault();element.classList.remove('chatlog__markdown-spoiler--hidden');}}</script><svg style=display:none xmlns=http://www.w3.org/2000/svg><defs><symbol id=attachment-icon viewBox="0 0 720 960"><path fill=#f4f5fb d=M50,935a25,25,0,0,1-25-25V50A25,25,0,0,1,50,25H519.6L695,201.32V910a25,25,0,0,1-25,25Z /><path fill=#7789c4 d=M509.21,50,670,211.63V910H50V50H509.21M530,0H50A50,50,0,0,0,0,50V910a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50h0V191Z /><path fill=#f4f5fb d=M530,215a25,25,0,0,1-25-25V50a25,25,0,0,1,16.23-23.41L693.41,198.77A25,25,0,0,1,670,215Z /><path fill=#7789c4 d=M530,70.71,649.29,190H530V70.71M530,0a50,50,0,0,0-50,50V190a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50Z /></symbol><symbol id=join-icon viewBox="0 0 18 18"><path fill=#3ba55c d="m0 8h14.2l-3.6-3.6 1.4-1.4 6 6-6 6-1.4-1.4 3.6-3.6h-14.2" /></symbol><symbol id=leave-icon viewBox="0 0 18 18"><path fill=#ed4245 d="m3.8 8 3.6-3.6-1.4-1.4-6 6 6 6 1.4-1.4-3.6-3.6h14.2v-2" /></symbol><symbol id=call-icon viewBox="0 0 18 18"><path fill=#3ba55c fill-rule=evenodd d="M17.7163041 15.36645368c-.0190957.02699568-1.9039523 2.6680735-2.9957762 2.63320406-3.0676659-.09785935-6.6733809-3.07188394-9.15694343-5.548738C3.08002193 9.9740657.09772497 6.3791404 0 3.3061316v-.024746C0 2.2060575 2.61386252.3152347 2.64082114.2972376c.7110335-.4971705 1.4917101-.3149497 1.80959713.1372281.19320342.2744561 2.19712724 3.2811005 2.42290565 3.6489167.09884826.1608492.14714912.3554431.14714912.5702838 0 .2744561-.07975258.5770327-.23701117.8751101-.1527655.2902036-.65262318 1.1664385-.89862055 1.594995.2673396.3768148.94804468 1.26429792 2.351016 2.66357424 1.39173858 1.39027775 2.28923588 2.07641807 2.67002628 2.34187563.4302146-.2452108 1.3086162-.74238132 1.5972981-.89423205.5447887-.28682915 1.0907006-.31944893 1.4568885-.08661115.3459689.2182151 3.3383754 2.21027167 3.6225641 2.41611376.2695862.19234426.4144887.5399137.4144887.91672846 0 .2969525-.089862.61190215-.2808189.88523346" /></symbol><symbol id=pencil-icon viewBox="0 0 18 18"><path fill=#99aab5 d="m0 14.25v3.75h3.75l11.06-11.06-3.75-3.75zm17.71-10.21c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75z" /></symbol><symbol id=pin-icon viewBox="0 0 18 18"><path fill=#b9bbbe d="m16.908 8.39684-8.29587-8.295827-1.18584 1.184157 1.18584 1.18584-4.14834 4.1475v.00167l-1.18583-1.18583-1.185 1.18583 3.55583 3.55502-4.740831 4.74 1.185001 1.185 4.74083-4.74 3.55581 3.555 1.185-1.185-1.185-1.185 4.1475-4.14836h.0009l1.185 1.185z" /></symbol><symbol id=channel-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.88657 21C5.57547 21 5.3399 20.7189 5.39427 20.4126L6.00001 17H2.59511C2.28449 17 2.04905 16.7198 2.10259 16.4138L2.27759 15.4138C2.31946 15.1746 2.52722 15 2.77011 15H6.35001L7.41001 9H4.00511C3.69449 9 3.45905 8.71977 3.51259 8.41381L3.68759 7.41381C3.72946 7.17456 3.93722 7 4.18011 7H7.76001L8.39677 3.41262C8.43914 3.17391 8.64664 3 8.88907 3H9.87344C10.1845 3 10.4201 3.28107 10.3657 3.58738L9.76001 7H15.76L16.3968 3.41262C16.4391 3.17391 16.6466 3 16.8891 3H17.8734C18.1845 3 18.4201 3.28107 18.3657 3.58738L17.76 7H21.1649C21.4755 7 21.711 7.28023 21.6574 7.58619L21.4824 8.58619C21.4406 8.82544 21.2328 9 20.9899 9H17.41L16.35 15H19.7549C20.0655 15 20.301 15.2802 20.2474 15.5862L20.0724 16.5862C20.0306 16.8254 19.8228 17 19.5799 17H16L15.3632 20.5874C15.3209 20.8261 15.1134 21 14.8709 21H13.8866C13.5755 21 13.3399 20.7189 13.3943 20.4126L14 17H8.00001L7.36325 20.5874C7.32088 20.8261 7.11337 21 6.87094 21H5.88657ZM9.41045 9L8.35045 15H14.3504L15.4104 9H9.41045Z" /></symbol><symbol id=thread-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.43309 21C5.35842 21 5.30189 20.9325 5.31494 20.859L5.99991 17H2.14274C2.06819 17 2.01168 16.9327 2.02453 16.8593L2.33253 15.0993C2.34258 15.0419 2.39244 15 2.45074 15H6.34991L7.40991 9H3.55274C3.47819 9 3.42168 8.93274 3.43453 8.85931L3.74253 7.09931C3.75258 7.04189 3.80244 7 3.86074 7H7.75991L8.45234 3.09903C8.46251 3.04174 8.51231 3 8.57049 3H10.3267C10.4014 3 10.4579 3.06746 10.4449 3.14097L9.75991 7H15.7599L16.4523 3.09903C16.4625 3.04174 16.5123 3 16.5705 3H18.3267C18.4014 3 18.4579 3.06746 18.4449 3.14097L17.7599 7H21.6171C21.6916 7 21.7481 7.06725 21.7353 7.14069L21.4273 8.90069C21.4172 8.95811 21.3674 9 21.3091 9H17.4099L17.0495 11.04H15.05L15.4104 9H9.41035L8.35035 15H10.5599V17H7.99991L7.30749 20.901C7.29732 20.9583 7.24752 21 7.18934 21H5.43309Z" /><path fill=#b9bbbe d="M13.4399 12.96C12.9097 12.96 12.4799 13.3898 12.4799 13.92V20.2213C12.4799 20.7515 12.9097 21.1813 13.4399 21.1813H14.3999C14.5325 21.1813 14.6399 21.2887 14.6399 21.4213V23.4597C14.6399 23.6677 14.8865 23.7773 15.0408 23.6378L17.4858 21.4289C17.6622 21.2695 17.8916 21.1813 18.1294 21.1813H22.5599C23.0901 21.1813 23.5199 20.7515 23.5199 20.2213V13.92C23.5199 13.3898 23.0901 12.96 22.5599 12.96H13.4399Z" /></symbol><symbol id=forward-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M13 4L21 12L13 20V15C8 15 4 17 1 22C2 16 6 10 13 9V4Z" /></symbol></defs></svg><body><div class=preamble><div class=preamble__guild-icon-container><img class=preamble__guild-icon src="https://cdn.discordapp.com/icons/1481188394272030763/c4d908e6cbe82d256e9c26abe2eb4ded.png?size=512" alt="Guild icon" loading=lazy></div><div class=preamble__entries-container><div class=preamble__entry>亀鯖🐢</div><div class=preamble__entry>----------✍text✍---------- / 文面喧嘩⚔️ / あまつVS伊崎</div></div></div>
+<div class="chatlog">
+
+<div class=chatlog__message-group><div id=chatlog__message-container-1517471941777297468 class=chatlog__message-container data-message-id=1517471941777297468><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 19:11"><a href=#chatlog__message-container-1517471941777297468>2026/06/19 19:11</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あ</span></div><div class=chatlog__reactions><div class=chatlog__reaction title=thumbsup><img class="chatlog__emoji chatlog__emoji--small" alt=👍 src=https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44d.svg loading=lazy> <span class=chatlog__reaction-count>3</span></div></div></div></div></div><div id=chatlog__message-container-1517472229208756235 class=chatlog__message-container data-message-id=1517472229208756235><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月19日 19:12">19:12</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span></span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517472714640719983 class=chatlog__message-container data-message-id=1517472714640719983><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月19日 19:14"><a href=#chatlog__message-container-1517472714640719983>2026/06/19 19:14</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>そういや、一点気になることあるんだけど、俺ピグパかどっかでお前に負けたこと1度でもあったっけ？なんかOCかどっかか知らんけど、俺をボコしたみたいなん言ってるって聞いたからさ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517473346730590248 class=chatlog__message-container data-message-id=1517473346730590248><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517472714640719983')"> そういや、一点気になることあるんだけど、俺ピグパかどっかでお前に負けたこと1度でもあったっけ？なんかOCかどっかか知らんけど、俺をボコしたみたいなん言ってるって聞いたからさ。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 19:17"><a href=#chatlog__message-container-1517473346730590248>2026/06/19 19:17</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>さあ、分からん。
+そんな言った覚えないけどな
+OCに関してもカヅのオプにしか最近は居ないし。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517473686763081820 class=chatlog__message-container data-message-id=1517473686763081820><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517473346730590248')"> さあ、分からん。
+そんな言った覚えないけどな
+OCに関してもカヅのオプにしか最近は居ないし。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月19日 19:18"><a href=#chatlog__message-container-1517473686763081820>2026/06/19 19:18</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>じゃあなりすましかその人の勘違いかもな。特段伊崎にそういう記憶がないのであればいいや。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517474116993548348 class=chatlog__message-container data-message-id=1517474116993548348><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><div class=chatlog__reply-unknown>Original message was deleted or could not be loaded.</div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月19日 19:20"><a href=#chatlog__message-container-1517474116993548348>2026/06/19 19:20</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>気にかけてることか〜
+お前は誰？笑</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517474230101344307 class=chatlog__message-container data-message-id=1517474230101344307><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 19:20"><a href=#chatlog__message-container-1517474230101344307>2026/06/19 19:20</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>横槍なしにしたいな</span></div></div></div></div><div id=chatlog__message-container-1517474243393359992 class=chatlog__message-container data-message-id=1517474243393359992><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月19日 19:20">19:20</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ちょっとまってて</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517474846513041459 class=chatlog__message-container data-message-id=1517474846513041459><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/guilds/1481188394272030763/users/1475324726942629940/avatars/9dbf70b8051f5a2fa8529e1dc9563cb7.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(210,0,255) title=29hf data-user-id=1475324726942629940>るみなす</span> <span class=chatlog__timestamp title="2026年6月19日 19:23"><a href=#chatlog__message-container-1517474846513041459>2026/06/19 19:23</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve># あまつ、伊崎以外が会話した場合タイムアウトします</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517475105700188161 class=chatlog__message-container data-message-id=1517475105700188161><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src=https://cdn.discordapp.com/embed/avatars/3.png alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><div class=chatlog__reply-unknown>Original message was deleted or could not be loaded.</div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(157,0,0) title=abcdefg_tj data-user-id=1399672711088836660>うるの舎弟</span> <span class=chatlog__timestamp title="2026年6月19日 19:24"><a href=#chatlog__message-container-1517475105700188161>2026/06/19 19:24</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>お前死ねよ。
+伊崎の弟子のくせに師匠が恥ずかしくなるようなことばっかやんけお前。あまつにも伊崎にも失礼だからやめろよブス死ね</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517475689031270431 class=chatlog__message-container data-message-id=1517475689031270431><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/guilds/1481188394272030763/users/1475324726942629940/avatars/9dbf70b8051f5a2fa8529e1dc9563cb7.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(210,0,255) title=29hf data-user-id=1475324726942629940>るみなす</span> <span class=chatlog__timestamp title="2026年6月19日 19:26"><a href=#chatlog__message-container-1517475689031270431>2026/06/19 19:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ならこれで</span></div></div></div></div><div id=chatlog__message-container-1517475715648585748 class=chatlog__message-container data-message-id=1517475715648585748><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月19日 19:26">19:26</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>もうほかの人タイムアウトにします</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517484298377105651 class=chatlog__message-container data-message-id=1517484298377105651><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 20:00"><a href=#chatlog__message-container-1517484298377105651>2026/06/19 20:00</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>本当にあまつに添えないような形式になりそうで悪ぃんだけど
+
+あまつは本来の意味とは違う意味で言葉を扱うことについてどう思ってるよ？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517488464189456435 class=chatlog__message-container data-message-id=1517488464189456435><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 20:17"><a href=#chatlog__message-container-1517488464189456435>2026/06/19 20:17</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span></span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517489707238559877 class=chatlog__message-container data-message-id=1517489707238559877><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517484298377105651')"> 本当にあまつに添えないような形式になりそうで悪ぃんだけど
+
+あまつは本来の意味とは違う意味で言葉を扱うことについてどう思ってるよ？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月19日 20:22"><a href=#chatlog__message-container-1517489707238559877>2026/06/19 20:22</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>本来の意味とは違う形で言葉を扱うことか、まぁそれがテストセンターとかビジネスの場であったらペケつけられることはあるだろうけど、言語って流動性あるし、そういうもんでしょ？とは思うかな。まぁどういう間違え方してんのかにもよるけど。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517491821910036631 class=chatlog__message-container data-message-id=1517491821910036631><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517489707238559877')"> 本来の意味とは違う形で言葉を扱うことか、まぁそれがテストセンターとかビジネスの場であったらペケつけられることはあるだろうけど、言語って流動性あるし、そういうもんでしょ？とは思うかな。まぁどういう間違え方してんのかにもよるけど。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 20:30"><a href=#chatlog__message-container-1517491821910036631>2026/06/19 20:30</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ふーん、おーけ。
+少しの基準はなに？
+どこまでが許容でどこからが誤用とかあるの？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517494617543540786 class=chatlog__message-container data-message-id=1517494617543540786><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517491821910036631')"> ふーん、おーけ。
+少しの基準はなに？
+どこまでが許容でどこからが誤用とかあるの？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月19日 20:41"><a href=#chatlog__message-container-1517494617543540786>2026/06/19 20:41</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>えっと少しってどこから出てきたの？本来の意味と間違った意味のズレ具合が少しって話？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517495928561336431 class=chatlog__message-container data-message-id=1517495928561336431><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517494617543540786')"> えっと少しってどこから出てきたの？本来の意味と間違った意味のズレ具合が少しって話？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 20:47"><a href=#chatlog__message-container-1517495928561336431>2026/06/19 20:47</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ごめん、マジで目バグってた。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">違う形で言葉を扱うか〜〜
+</div></div>どのレベルの逸脱を「違う形」と呼ぶのか聞きたいわ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517498468086841426 class=chatlog__message-container data-message-id=1517498468086841426><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517495928561336431')"> ごめん、マジで目バグってた。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">違う形で言葉を扱うか〜〜
+</div></div>どのレベルの逸脱を「違う形」と呼ぶのか聞きたいわ。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月19日 20:57"><a href=#chatlog__message-container-1517498468086841426>2026/06/19 20:57</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>今は結構評価されてるって聞いたけど大丈夫か？しっかりしてくれ。
+
+そうだな〜。問いかけられて真っ先に浮かんだのは、役不足の誤用とか、さわりの誤用とか、姑息の誤用だな。ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。</span></div></div></div></div><div id=chatlog__message-container-1517498713839370383 class=chatlog__message-container data-message-id=1517498713839370383><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月19日 20:58">20:58</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。実際に集計したことはないから明確なことは言えないしね。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517499763342315640 class=chatlog__message-container data-message-id=1517499763342315640><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517498713839370383')"> こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。実際に集計したことはないから明確なことは言えないしね。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月19日 21:02"><a href=#chatlog__message-container-1517499763342315640>2026/06/19 21:02</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>一応正しい意味と誤用の意味載せた方がいい？調べたらわかる話ではあるが。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517505410444038174 class=chatlog__message-container data-message-id=1517505410444038174><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517498468086841426')"> 今は結構評価されてるって聞いたけど大丈夫か？しっかりしてくれ。
+
+そうだな〜。問いかけられて真っ先に浮かんだのは、役不足の誤用とか、さわりの誤用とか、姑息の誤用だな。ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月19日 21:24"><a href=#chatlog__message-container-1517505410444038174>2026/06/19 21:24</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>何が来るかなと思ったら
+単なる前提整理みたいなチンケな文か・・・
+
+例のその「役不足の誤用」とか「さわりの誤用」とかを、どのレベルで“逸脱扱い”にしてるのか先ず説明してくんねーか。。
+なんにせよ「感覚的になってしまうから付けにくい」だとか何の話だよって感じだし・・・
+別に明確な答えを聞いてる訳じゃないわけ。
+そりゃ「違う」「違わない」つーのも人の個人に拠るもんといったのは当たり前だし、マジで単純明快な答えでいいのね。
+なにを勘繰ったのか知らねーけど・・・
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+</div></div>お前は場面ごとに許容度が変わるみたいなこといってるわけしょ？
+
+だったら
+その“許容ラインのズレ”がどういった基準で発生するかの整理もぷりーず。</span> <span class=chatlog__edited-timestamp title="2026年6月19日 21:25">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517597827969056858 class=chatlog__message-container data-message-id=1517597827969056858><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月20日 3:31"><a href=#chatlog__message-container-1517597827969056858>2026/06/20 3:31</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>もっとも、あまつが前回紹介してたkainを思い出させるようなスタンスだけれども。
+
+あまつはあまつで、そんなスタンス向いてすらないっぽいし、やめた方がいいかもね♪
+俺もお前もプライド高いわけだし、知られたくないしょ？最強とも評価されてる一角のお方が、こ〜んな軽薄な文を打ってるだなんて、ね。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517717131993681930 class=chatlog__message-container data-message-id=1517717131993681930><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517505410444038174')"> 何が来るかなと思ったら
+単なる前提整理みたいなチンケな文か・・・
+
+例のその「役不足の誤用」とか「さわりの誤用」とかを、どのレベルで“逸脱扱い”にしてるのか先ず説明してくんねーか。。
+なんにせよ「感覚的になってしまうから付けにくい」だとか何の話だよって感じだし・・・
+別に明確な答えを聞いてる訳じゃないわけ。
+そりゃ「違う」「違わない」つーのも人の個人に拠るもんといったのは当たり前だし、マジで単純明快な答えでいいのね。
+なにを勘繰ったのか知らねーけど・・・
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+</div></div>お前は場面ごとに許容度が変わるみたいなこといってるわけしょ？
+
+だったら
+その“許容ラインのズレ”がどういった基準で発生するかの整理もぷりーず。 </span> <span class=chatlog__reply-edited-timestamp title="2026年6月19日 21:25">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月20日 11:26"><a href=#chatlog__message-container-1517717131993681930>2026/06/20 11:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>単なる前提整理みたいなチンケな文？w前提条件の整理すらついてないような漠然とした愚問に対しての返答になにを期待してんだ？wやっぱり色々と大丈夫じゃねぇみたいだな？wもしかして一方的にテキトーに質問ポンポン投げときゃあ、懇切丁寧に答えて貰えるのが当たり前だと思ってんのか？笑
+
+なーんで大して労力もかかってねぇよーな単なる質問に俺側が単純明快な答えをリスク背負って答えないといけねぇんだよ？w
+
+え？なにwこんな軽薄な文打ってんの知られたくないって？w俺が？w
+
+いやいやw全然知られてokなんだが！w
+
+はい、皆さん！w俺の書いた文は軽薄です！wマッジで軽薄です！wどうかご周知ください！w深くもなければ抽象的で労力のかかってない質問だったので、ついつい軽薄な文で相手してしまいました！w
+
+あのな？wこんな抽象的な質問を飛ばしておいて、単純明快な答えを出せってのがもうワガママだって知ろうぜwマジで俺からすればどんな回答を求めて質問してきてんのかも知らねぇし、別にその質問にわざわざ答えてやる義理も必要もねぇしw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">本当にあまつに添えないような形式になりそうで悪ぃんだけど
+</div></div>
+とか畏まってたお前はいずこへ？w
+
+「感覚的になってしまうから付けにくい」だとかなんの話だよ、とか抜かしてたけどwふっつーにこれが「どのレベルで逸脱扱いになんのか？」って質問に対する俺からの返答だよ。
+
+基準や定義は答えにくい 以上。
+
+
+役不足の誤用やら、さわりの誤用やらも参考書とかインターネットで「誤解されやすい語彙」として紹介されてたから引っ張ってきただけで、実際言語っつー流動性のある概念に対して、「ここからが誤用です！」なんて単純明快な線引きは俺からは出来ません！実際辞書に載ってるような昔からある言葉だって、時代とともに変化してきた意味を、編集者が時流に合わせてリサーチしたのを掲載させているに過ぎないし、メディアとしての強い影響度はあれど、それが絶対的な正解って訳でもない。そもそも言葉自体が人間が恣意的に創作できるアイテムだし、まずまず&quot;なにを以てして&quot;本来の意味&quot;として置くのかっつーそのテーマひとつとっても博士論文級のウェイトがある論点なんだよ。
+
+最後の質問に関しては答えれるから答えるけど、ビジネスの場面での会話と日常での会話にはフォーマルか、カジュアルかっつー違いがあって、言葉に対して求められる厳密さに違いがあるから、誤用に関する許容の度合いが違うってだけ。ただ俺から言わせれば、ビジネスの場で適切な言葉遣いをしましょうだなんて慣習は、なにを以てして適切な言語とするのかっつー根本的な諸前提よりも、むしろフォーマルにかしこまってるんですっつー演出としての言語機能を世論や情報媒体の影響を受けながら重視するって方面に傾いてると思ってるから、誤用に関する緻密なロジックや理屈は然程は意識されず、世の中や常識ではそうされてるからこう！くらいの強引さしかないと思ってる。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517717359991849000 class=chatlog__message-container data-message-id=1517717359991849000><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517597827969056858')"> もっとも、あまつが前回紹介してたkainを思い出させるようなスタンスだけれども。
+
+あまつはあまつで、そんなスタンス向いてすらないっぽいし、やめた方がいいかもね♪
+俺もお前もプライド高いわけだし、知られたくないしょ？最強とも評価されてる一角のお方が、こ〜んな軽薄な文を打ってるだなんて、ね。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月20日 11:26"><a href=#chatlog__message-container-1517717359991849000>2026/06/20 11:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>カインはむしろおでん式で、もっと質問責めしてくるようなスタンス。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517804636927561770 class=chatlog__message-container data-message-id=1517804636927561770><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517717131993681930')"> 単なる前提整理みたいなチンケな文？w前提条件の整理すらついてないような漠然とした愚問に対しての返答になにを期待してんだ？wやっぱり色々と大丈夫じゃねぇみたいだな？wもしかして一方的にテキトーに質問ポンポン投げときゃあ、懇切丁寧に答えて貰えるのが当たり前だと思ってんのか？笑
+
+なーんで大して労力もかかってねぇよーな単なる質問に俺側が単純明快な答えをリスク背負って答えないといけねぇんだよ？w
+
+え？なにwこんな軽薄な文打ってんの知られたくないって？w俺が？w
+
+いやいやw全然知られてokなんだが！w
+
+はい、皆さん！w俺の書いた文は軽薄です！wマッジで軽薄です！wどうかご周知ください！w深くもなければ抽象的で労力のかかってない質問だったので、ついつい軽薄な文で相手してしまいました！w
+
+あのな？wこんな抽象的な質問を飛ばしておいて、単純明快な答えを出せってのがもうワガママだって知ろうぜwマジで俺からすればどんな回答を求めて質問してきてんのかも知らねぇし、別にその質問にわざわざ答えてやる義理も必要もねぇしw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">本当にあまつに添えないような形式になりそうで悪ぃんだけど
+</div></div>
+とか畏まってたお前はいずこへ？w
+
+「感覚的になってしまうから付けにくい」だとかなんの話だよ、とか抜かしてたけどwふっつーにこれが「どのレベルで逸脱扱いになんのか？」って質問に対する俺からの返答だよ。
+
+基準や定義は答えにくい 以上。
+
+
+役不足の誤用やら、さわりの誤用やらも参考書とかインターネットで「誤解されやすい語彙」として紹介されてたから引っ張ってきただけで、実際言語っつー流動性のある概念に対して、「ここからが誤用です！」なんて単純明快な線引きは俺からは出来ません！実際辞書に載ってるような昔からある言葉だって、時代とともに変化してきた意味を、編集者が時流に合わせてリサーチしたのを掲載させているに過ぎないし、メディアとしての強い影響度はあれど、それが絶対的な正解って訳でもない。そもそも言葉自体が人間が恣意的に創作できるアイテムだし、まずまず&quot;なにを以てして&quot;本来の意味&quot;として置くのかっつーそのテーマひとつとっても博士論文級のウェイトがある論点なんだよ。
+
+最後の質問に関しては答えれるから答えるけど、ビジネスの場面での会話と日常での会話にはフォーマルか、カジュアルかっつー違いがあって、言葉に対して求められる厳密さに違いがあるから、誤用に関する許容の度合いが違うってだけ。ただ俺から言わせれば、ビジネスの場で適切な言葉遣いをしましょうだなんて慣習は、なにを以てして適切な言語とするのかっつー根本的な諸前提よりも、むしろフォーマルにかしこまってるんですっつー演出としての言語機能を世論や情報媒体の影響を受けながら重視するって方面に傾いてると思ってるから、誤用に関する緻密なロジックや理屈は然程は意識されず、世の中や常識ではそうされてるからこう！くらいの強引さしかないと思ってる。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月20日 17:13"><a href=#chatlog__message-container-1517804636927561770>2026/06/20 17:13</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>①「どのレベルの逸脱を“違う形”と呼ぶのか」という問いに対して
+・基準や定義は答えにくい
+
+②言語は流動的なものであり
+・「ここからが誤用です！」だなんて単純明快な線引きは出来ない
+
+といった二点についてお前に投げかけられてるわけで
+「感覚的になってしまうから付けにくい」と言うのであるのであれば
+上記の点について滞りなく説明なり補足なり、すべきだろ？って話をオレはしてるんですけど、お前手抜いてる？それとも弱くなった？w
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。
+</div></div>
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">実際に集計したことはないから明確なことは言えないしね。
+</div></div>
+この時点では「明確なことは言えない」といった話しかされてねーわけで。
+そういった節々に於いての
+
+・どの程度までなら言えるのか
+・どの程度から言えなくなるのか
+
+等といったものなんすけど。ついては、まるで説明されてないんだけど、なんで？w
+一応お前のことはスロースターターと捉えてオレは臨じてるわけだけど、にしてもお前の力量ならまじで酷えよ・・・w
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+</div></div>
+場面によって許容度が変わるって判断はしてるなら
+一体全体どーして
+その許容度を左右してる要素について説明しなかったんですか、ね？w
+とも応答する側面では思ってしまうわけ,何かしら然るべき補足をするべきだったんじゃないんですか、ね？
+とね。そーいったかんたんなおはなしも聞いときます。お前はマイペースな戦いでも望んでるわけなの？
+オレの見たかったあまつじゃねーんだけど。まったく。</span> <span class=chatlog__edited-timestamp title="2026年6月20日 18:19">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517807660244799550 class=chatlog__message-container data-message-id=1517807660244799550><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517717131993681930')"> 単なる前提整理みたいなチンケな文？w前提条件の整理すらついてないような漠然とした愚問に対しての返答になにを期待してんだ？wやっぱり色々と大丈夫じゃねぇみたいだな？wもしかして一方的にテキトーに質問ポンポン投げときゃあ、懇切丁寧に答えて貰えるのが当たり前だと思ってんのか？笑
+
+なーんで大して労力もかかってねぇよーな単なる質問に俺側が単純明快な答えをリスク背負って答えないといけねぇんだよ？w
+
+え？なにwこんな軽薄な文打ってんの知られたくないって？w俺が？w
+
+いやいやw全然知られてokなんだが！w
+
+はい、皆さん！w俺の書いた文は軽薄です！wマッジで軽薄です！wどうかご周知ください！w深くもなければ抽象的で労力のかかってない質問だったので、ついつい軽薄な文で相手してしまいました！w
+
+あのな？wこんな抽象的な質問を飛ばしておいて、単純明快な答えを出せってのがもうワガママだって知ろうぜwマジで俺からすればどんな回答を求めて質問してきてんのかも知らねぇし、別にその質問にわざわざ答えてやる義理も必要もねぇしw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">本当にあまつに添えないような形式になりそうで悪ぃんだけど
+</div></div>
+とか畏まってたお前はいずこへ？w
+
+「感覚的になってしまうから付けにくい」だとかなんの話だよ、とか抜かしてたけどwふっつーにこれが「どのレベルで逸脱扱いになんのか？」って質問に対する俺からの返答だよ。
+
+基準や定義は答えにくい 以上。
+
+
+役不足の誤用やら、さわりの誤用やらも参考書とかインターネットで「誤解されやすい語彙」として紹介されてたから引っ張ってきただけで、実際言語っつー流動性のある概念に対して、「ここからが誤用です！」なんて単純明快な線引きは俺からは出来ません！実際辞書に載ってるような昔からある言葉だって、時代とともに変化してきた意味を、編集者が時流に合わせてリサーチしたのを掲載させているに過ぎないし、メディアとしての強い影響度はあれど、それが絶対的な正解って訳でもない。そもそも言葉自体が人間が恣意的に創作できるアイテムだし、まずまず&quot;なにを以てして&quot;本来の意味&quot;として置くのかっつーそのテーマひとつとっても博士論文級のウェイトがある論点なんだよ。
+
+最後の質問に関しては答えれるから答えるけど、ビジネスの場面での会話と日常での会話にはフォーマルか、カジュアルかっつー違いがあって、言葉に対して求められる厳密さに違いがあるから、誤用に関する許容の度合いが違うってだけ。ただ俺から言わせれば、ビジネスの場で適切な言葉遣いをしましょうだなんて慣習は、なにを以てして適切な言語とするのかっつー根本的な諸前提よりも、むしろフォーマルにかしこまってるんですっつー演出としての言語機能を世論や情報媒体の影響を受けながら重視するって方面に傾いてると思ってるから、誤用に関する緻密なロジックや理屈は然程は意識されず、世の中や常識ではそうされてるからこう！くらいの強引さしかないと思ってる。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月20日 17:25"><a href=#chatlog__message-container-1517807660244799550>2026/06/20 17:25</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">軽薄です
+</div></div>ああそう。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">抽象的な質問を〜
+ワガママ〜
+</div></div>なにも、オレは〇〇は〇〇〇〇に沿って〇〇について答えて欲しいちゅってるわけじゃねーんだし。
+この局面、ただお前は単純に思う節々でもなんでも感覚的だろうとなんだろうとでも語っておけばよかったわけ。
+然り逆に
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どう呼んでるの？
+</div></div>といった話に応じて「明確に言えない」だの馬鹿げてるんじゃねーの？ともオレはなるわけ。
+なんたって、違い自体、前述した通り、人によって左右されるのは如く有る話なんだし、それに応じての「明確さ」を求めた提起をしたわけでもオレは無かったんすから。
+＜違う形をどう呼んでる？＞
+こういった質問に於いては抽象的もなにも
+・論争の場に於いては少しでもズレてたら〜オレはこう思うな〜
+といった返答で仮にお前がしてよーが、なにしよーが、具体性を孕んだ質問を飛ばしたわけでもオレはなかったんだから、その場その場でお前なりの主観とやらを語っても続いてリスク背負う云々もなにもノーリスクでしかないわけだしな。やっぱり独り歩きしてるよねお前。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">辞書〜
+絶対的な解釈でも〜
+</div></div>「どう思ってる」から派生した「お前がどう読んでるか」といった話に「絶対性」やら「辞書」やら,,,
+まじでとち狂ってんじゃねーの、w</span> <span class=chatlog__edited-timestamp title="2026年6月20日 17:59">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517808156917502063 class=chatlog__message-container data-message-id=1517808156917502063><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517717359991849000')"> カインはむしろおでん式で、もっと質問責めしてくるようなスタンス。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月20日 17:27"><a href=#chatlog__message-container-1517808156917502063>2026/06/20 17:27</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>そうなんだ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517812233147781180 class=chatlog__message-container data-message-id=1517812233147781180><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月20日 17:43"><a href=#chatlog__message-container-1517812233147781180>2026/06/20 17:43</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>こんな頭使わず脳死で出来るようなクソ論争を望んでるわけでもオレはないし。
+
+簡潔に質しておく。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どこから誤用か客観的に定義してくれ
+</div></div>なんてのはオレは言ってない。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">お前自身はどの辺から違う形と見てるの
+</div></div>というのがオレの質問。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">感覚的になってしまうから〜
+</div></div>故になにも、
+<strong> 美人の基準は感覚的だけど、俺は目鼻立ちが整ってる人をそう呼ぶ </strong>
+みたいな話であろうと、そう畏まって正座しなかろうが、余裕で十分だったわけ。</span> <span class=chatlog__edited-timestamp title="2026年6月20日 18:06">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517889534329884873 class=chatlog__message-container data-message-id=1517889534329884873><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517804636927561770')"> ①「どのレベルの逸脱を“違う形”と呼ぶのか」という問いに対して
+・基準や定義は答えにくい
+
+②言語は流動的なものであり
+・「ここからが誤用です！」だなんて単純明快な線引きは出来ない
+
+といった二点についてお前に投げかけられてるわけで
+「感覚的になってしまうから付けにくい」と言うのであるのであれば
+上記の点について滞りなく説明なり補足なり、すべきだろ？って話をオレはしてるんですけど、お前手抜いてる？それとも弱くなった？w
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。
+</div></div>
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">実際に集計したことはないから明確なことは言えないしね。
+</div></div>
+この時点では「明確なことは言えない」といった話しかされてねーわけで。
+そういった節々に於いての
+
+・どの程度までなら言えるのか
+・どの程度から言えなくなるのか
+
+等といったものなんすけど。ついては、まるで説明されてないんだけど、なんで？w
+一応お前のことはスロースターターと捉えてオレは臨じてるわけだけど、にしてもお前の力量ならまじで酷えよ・・・w
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+</div></div>
+場面によって許容度が変わるって判断はしてるなら
+一体全体どーして
+その許容度を左右してる要素について説明しなかったんですか、ね？w
+とも応答する側面では思ってしまうわけ,何かしら然るべき補足をするべきだったんじゃないんですか、ね？
+とね。そーいったかんたんなおはなしも聞いときます。お前はマイペースな戦いでも望んでるわけなの？
+オレの見たかったあまつじゃねーんだけど。まったく。 </span> <span class=chatlog__reply-edited-timestamp title="2026年6月20日 18:19">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月20日 22:51"><a href=#chatlog__message-container-1517889534329884873>2026/06/20 22:51</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">上記の点について滞りなく説明なり補足なり、すべきだろ？って話をオレはしてるんですけど、お前手抜いてる？それとも弱くなった？w
+</div></div>
+まずお前がその話をしてる箇所はどこにあるの？「上記の点について滞りなく説明、補足すべきだ」って話はいつしたわけ？俺は、お前からどのレベルで逸脱扱いになるのかって趣旨の問いを再三求められていたって認識してたんだけど。
+
+それとも「上記の点について滞りなく説明なり補足なりすべきだろって話をしてる」ってのは、今俺が返してる6/20の17:13時点でのお前のレスではじめて伝えたかったこと？イマイチお前がなにを言いたいのか見えてこないんだけど。
+
+解釈が有耶無耶なままだから暫定的に話すけど、なんで俺が上記の点について滞りなく説明なり補足すべきなのか一切分からん。わざわざお前の愚問を断るだけのことに、なんでこっちがいちいち気遣ってあれこれ事情を説明しなきゃいけねぇ道理があんだよって感じだし、前にも言った通り俺は別にお前の質問に対して答えてやる義理も必要も感じてない。それに準じて答えないという判断をすることも当然、責任を追及される事柄ではないと思ってる。
+
+しかも最低限の説明は俺してやったよな？本来の言葉の意味ってのが博士論文級のウェイトを持つテーマで突き止められるようなものじゃないし、世の中に誤用だと扱われてる言葉はあれど、それは世間や情報媒体の影響を著しく受けた事物を俺（俺達）が参照してそういうものとして扱っているに過ぎない。ただ流布した情報がそれだったというだけで、俺個人が基準や定義を設けて判断している訳でもなければ、そこにある情報を捉えて理解しているだけに過ぎないから、「どこからが誤用で、どこからが誤用じゃないのか」ってお前の質問には答えにくい（≒答えないという判断）って論旨だけど、これで十分だろ。だいぶ良心的に返してやった方だと思うよ。
+
+全体的に俺が説明、補足すべきことをしていないって言いたげだけど、現状お前があれこれ取り上げてる内容に関しては、俺側から特に説明、補足する義務も必要も義理もなかったなって思うから、それで弱いだのなんだの吠えられても、駄々こねてる子どもの戯言くらいに思っとくわ。
+
+俺がお前への指摘（咎めるような内容）としていれた意見や予め共有された論題に関しては、論争に於ける立論責任はあると思うよ。でも今回の質問って違うよね。いきなりお前から切り出されたに過ぎない取るに足らん質問だよね。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517889609281966111 class=chatlog__message-container data-message-id=1517889609281966111><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517889534329884873')"> <div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">上記の点について滞りなく説明なり補足なり、すべきだろ？って話をオレはしてるんですけど、お前手抜いてる？それとも弱くなった？w
+</div></div>
+まずお前がその話をしてる箇所はどこにあるの？「上記の点について滞りなく説明、補足すべきだ」って話はいつしたわけ？俺は、お前からどのレベルで逸脱扱いになるのかって趣旨の問いを再三求められていたって認識してたんだけど。
+
+それとも「上記の点について滞りなく説明なり補足なりすべきだろって話をしてる」ってのは、今俺が返してる6/20の17:13時点でのお前のレスではじめて伝えたかったこと？イマイチお前がなにを言いたいのか見えてこないんだけど。
+
+解釈が有耶無耶なままだから暫定的に話すけど、なんで俺が上記の点について滞りなく説明なり補足すべきなのか一切分からん。わざわざお前の愚問を断るだけのことに、なんでこっちがいちいち気遣ってあれこれ事情を説明しなきゃいけねぇ道理があんだよって感じだし、前にも言った通り俺は別にお前の質問に対して答えてやる義理も必要も感じてない。それに準じて答えないという判断をすることも当然、責任を追及される事柄ではないと思ってる。
+
+しかも最低限の説明は俺してやったよな？本来の言葉の意味ってのが博士論文級のウェイトを持つテーマで突き止められるようなものじゃないし、世の中に誤用だと扱われてる言葉はあれど、それは世間や情報媒体の影響を著しく受けた事物を俺（俺達）が参照してそういうものとして扱っているに過ぎない。ただ流布した情報がそれだったというだけで、俺個人が基準や定義を設けて判断している訳でもなければ、そこにある情報を捉えて理解しているだけに過ぎないから、「どこからが誤用で、どこからが誤用じゃないのか」ってお前の質問には答えにくい（≒答えないという判断）って論旨だけど、これで十分だろ。だいぶ良心的に返してやった方だと思うよ。
+
+全体的に俺が説明、補足すべきことをしていないって言いたげだけど、現状お前があれこれ取り上げてる内容に関しては、俺側から特に説明、補足する義務も必要も義理もなかったなって思うから、それで弱いだのなんだの吠えられても、駄々こねてる子どもの戯言くらいに思っとくわ。
+
+俺がお前への指摘（咎めるような内容）としていれた意見や予め共有された論題に関しては、論争に於ける立論責任はあると思うよ。でも今回の質問って違うよね。いきなりお前から切り出されたに過ぎない取るに足らん質問だよね。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月20日 22:51"><a href=#chatlog__message-container-1517889609281966111>2026/06/20 22:51</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>なんか未だに理解してんのか怪しいから言うけど、単純明快でいいよ！ほんっとにふわふわしてる状態でもいいからさ！言葉本来の意味ってのは、こういうニュアンスで使ってるんだけど、これを踏まえてとりあえずあまつが自分の思ったままに書いてくれよな！っつー諸々の前置きがちゃんと言語として表現されてれば俺も答えにくいな〜とはならなかったかもしれねぇし、答えてやったかもしれねぇな？まぁ勿論それはそれとして答える義務がないのはそのままな訳だが。
+
+で、じゃあ実際お前から送られてきた質問がどんなだったのか？って遡った時に、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">違う形で言葉を扱うか〜〜
+どのレベルの逸脱を「違う形」と呼ぶのか聞きたいわ。
+</div></div>
+コレだろ？wいくらお前が単純明快でいいから！とかふわふわしててもいいから！とか、そういった意図を抱えた状態でこれを書いていようが、読み手の俺にはそんなお前の気持ちまでは伝わらねぇし、ただ漠然と抽象的な質問をぶつけられたって事実がそこにあるだけなんだわ。
+
+つーか、もっと言えばそれより後の話になるけど「単純明快でいい」とか言われて、そんな簡単に答えれる質問でもねぇよ！って余計に答えにくくなってるからな？まぁそれもなんでかっつーと諸前提や前置きが言語化されておらず、俺の解釈に委ねる幅がデカすぎたことが原因だろうが。
+
+で、俺は自分なりに解釈した結果、「明確なことは言えないし、答えにくい」っつー判断を降した訳だけど、この判断（ひいては解釈）のなにがおかしいわけ？後からになってお前が、あぁだこぅだとハードル下げようが、その時点に於ける俺目線での解釈上、回答のハードルって高かった訳だし、そう捉えることも順当だと思うぞ。
+
+実際、論争や喧嘩凸の場、ことさら文面の環境において俺が戦ってきたフィールドって些細な言葉のミスや数個の反例で雌雄が決する場面って少なくなかったし、整合性や真理を追究して議論したがる連中だって数多くいたわけ。逆にかくいうお前だってそういう連中を見てきたはずだし、自分の質問に対してもうちょっとどう捉えられるかは考えられたんじゃねぇのか？それをあとからになって、やれ勘繰ってるだの、やれ簡単な質問だの、吠え散らかそうが、後の祭りでしかねぇだろ。
+
+そもそも、いくら主観で答えようがノーリスクなんてことねぇと俺は思ってるしな。質問責めだとかで破綻され得る意見を極力避けること自体がリスクマネジメントとして成立する訳だけど、その主観上とやらで構成された意見だって紛れもなく言説になり得る訳だし、ものの次第では整合性が取れなければ指摘されて然るべきだとも思うしね。
+
+まぁ、別にどう思われてもいいけどさ、俺は文面喧嘩するなら余程相手から親切な前置きでもない限り、曖昧な質問には曖昧で形で返答するし、相手からのレスは基本攻撃として捉えるよ。それが些細な契機作りの話題だろうが質問だろうが、関係なくそう。直接的な罵詈雑言や咎めでなかったとしても、フリートークって、そこから派生させて対立する流れで成立してるんだから。如何に些末な事柄からでも平気で本論になり得る可能性を秘めてるものだし、それが定石まであるでしょ。取り敢えずマッジで今回俺に落ち度が見当たらないから改めてそれを指摘するならちゃんと立論しろ。それとお前文章読みにくい。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517898048813138010 class=chatlog__message-container data-message-id=1517898048813138010><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517812233147781180')"> こんな頭使わず脳死で出来るようなクソ論争を望んでるわけでもオレはないし。
+
+簡潔に質しておく。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どこから誤用か客観的に定義してくれ
+</div></div>なんてのはオレは言ってない。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">お前自身はどの辺から違う形と見てるの
+</div></div>というのがオレの質問。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">感覚的になってしまうから〜
+</div></div>故になにも、
+<strong> 美人の基準は感覚的だけど、俺は目鼻立ちが整ってる人をそう呼ぶ </strong>
+みたいな話であろうと、そう畏まって正座しなかろうが、余裕で十分だったわけ。 </span> <span class=chatlog__reply-edited-timestamp title="2026年6月20日 18:06">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月20日 23:24"><a href=#chatlog__message-container-1517898048813138010>2026/06/20 23:24</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>おん、ならお前が俺に求めてきた質問への回答例も書いてくれ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517899897972723774 class=chatlog__message-container data-message-id=1517899897972723774><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月20日 23:32"><a href=#chatlog__message-container-1517899897972723774>2026/06/20 23:32</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ざっと読んだけど。。
+これがお前の全力だってんなら、この論点負ける気ねーわ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1517910828479942907 class=chatlog__message-container data-message-id=1517910828479942907><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517889534329884873')"> <div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">上記の点について滞りなく説明なり補足なり、すべきだろ？って話をオレはしてるんですけど、お前手抜いてる？それとも弱くなった？w
+</div></div>
+まずお前がその話をしてる箇所はどこにあるの？「上記の点について滞りなく説明、補足すべきだ」って話はいつしたわけ？俺は、お前からどのレベルで逸脱扱いになるのかって趣旨の問いを再三求められていたって認識してたんだけど。
+
+それとも「上記の点について滞りなく説明なり補足なりすべきだろって話をしてる」ってのは、今俺が返してる6/20の17:13時点でのお前のレスではじめて伝えたかったこと？イマイチお前がなにを言いたいのか見えてこないんだけど。
+
+解釈が有耶無耶なままだから暫定的に話すけど、なんで俺が上記の点について滞りなく説明なり補足すべきなのか一切分からん。わざわざお前の愚問を断るだけのことに、なんでこっちがいちいち気遣ってあれこれ事情を説明しなきゃいけねぇ道理があんだよって感じだし、前にも言った通り俺は別にお前の質問に対して答えてやる義理も必要も感じてない。それに準じて答えないという判断をすることも当然、責任を追及される事柄ではないと思ってる。
+
+しかも最低限の説明は俺してやったよな？本来の言葉の意味ってのが博士論文級のウェイトを持つテーマで突き止められるようなものじゃないし、世の中に誤用だと扱われてる言葉はあれど、それは世間や情報媒体の影響を著しく受けた事物を俺（俺達）が参照してそういうものとして扱っているに過ぎない。ただ流布した情報がそれだったというだけで、俺個人が基準や定義を設けて判断している訳でもなければ、そこにある情報を捉えて理解しているだけに過ぎないから、「どこからが誤用で、どこからが誤用じゃないのか」ってお前の質問には答えにくい（≒答えないという判断）って論旨だけど、これで十分だろ。だいぶ良心的に返してやった方だと思うよ。
+
+全体的に俺が説明、補足すべきことをしていないって言いたげだけど、現状お前があれこれ取り上げてる内容に関しては、俺側から特に説明、補足する義務も必要も義理もなかったなって思うから、それで弱いだのなんだの吠えられても、駄々こねてる子どもの戯言くらいに思っとくわ。
+
+俺がお前への指摘（咎めるような内容）としていれた意見や予め共有された論題に関しては、論争に於ける立論責任はあると思うよ。でも今回の質問って違うよね。いきなりお前から切り出されたに過ぎない取るに足らん質問だよね。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 0:15"><a href=#chatlog__message-container-1517910828479942907>2026/06/21 0:15</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">まずお前がその話をしてる箇所はどこにあるの？「上記の点について滞りなく説明、補足すべきだ」って話はいつしたわけ？
+</div></div>オレは「説明しろ」と明示的に書いたわけではないです。
+ただ然し、オマエ自身が「感覚的だから付けにくい」「明確なことは言えない」といった様な留保を置いてる以上、その留保の中身を説明する責任は発生するわけなのはお解りだろうか？w
+勿論必ずしも全てを事前に説明しろといった極論は言わないわけだけど「答えにくい」とだけ言い肝心の理由や射程を放置してる状況下があるなら、じゃあどこまでなら答えられるんだよって話にオレはならざるを得ないわけ。
+言うまでも無く自ずと提示した留保や前提の中身を問われるのも、踏まえて当たり前な行為でしかねーわけだよ。
+またまたなにやら勘繰ってるご様子でして、本当に困っちゃいますよ。
+延いてオレがお前の「答えにくい」に対して説明不足を指摘したのは、その当たり前な確認を避けてるお前に作為的なナニカを感じたからなわけね。
+違った？あと繋がったか？アホ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">なんでオレが上記の点について滞りなく説明なり補足すべきなのか一切分からん〜〜
+</div></div>結果から言えば分からんで済む話じゃないよ。
+質問に答える義務がないといった話と自ずと出した説明の不足を指摘される話が別問題なのはご存知だろうか？
+其れは他方を立てれば他方が立たないというだけの話ながらも「答えない自由がある」事と「説明不足を指摘されない」事が同義ではない事なんてのは甚だ明らか自明なわけだから。
+だいたい、お前自身が理由を述べるといった選択肢を取ってる点で、その理由の中身を問われる余地も認めるといった姿勢をとってるわけで。
+これ、説明責任の発生を意味する行動だということはお前自身も認めてる認識じゃないわけ？w
+
+【注】あくまでそれは「答えない」という判断を支える理由として機能していることを前提にしてるわけで、仮にその理由の中身が曖昧だったり射程不明だったりするのであれば、当たり前とは言えないかもしれないけど。
+
+ちなみに十分な説明だったってどっから持ってきたの？当然でしょみたいな面して言わずに教えてくれよ。
+ついでに蛇足予備だけど、義務がナイといった所をここに繋げようとしてるようだが、義務がないことと説明不足でないことはまったく相反してないからね。
+説明する義務はなくても説明不足な文になることなんてすご〜く自然なことだしね。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">本来の言葉の意味ってのが博士論文級のウェイトを持つテーマで〜
+</div></div>率直に聞きたいんだけど、お前これずっと「本来の意味とは何か」の話してるよね。
+オレもそれには同意してるんだけど、思いっ切りオレが聞いてたのは「お前自身はどの辺から違う形と見てるのか」だったわけよね？どういうわけ？
+マジで湧いてんのか？お前。
+そもそもオレの質問を見てもらっていいですか・・・・？？？「どこから誤用か客観的に定義しろ」だなんてのはご覧の通り一言も言ってないわけだし。
+これといっては、どう考えても主観の話他ならねーよ
+客観基準そのものは曖昧であったとしても、主観上どう見てるかを語ることは別に相反しないわけだし。それ踏まえて
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">・お前は最初から客観基準の話として読んでいたのか。 
+・質問の射程を読み違えたまま延々と客観の話をしてたのか
+</div></div>もはや自明すぎるわけだし。
+後者とするなら、オレの質問への応答としては噛み合ってないと言えてしまうし
+仮に前者であったとしても、その解釈が妥当だったのかといったポイントあるがゆえに先にも言った通り「俺はどう思う」を答えることと「客観基準を定義する」ことは両立しない別問題になるよ。
+わざわざ博士論文持ち出すまでもなく・・・w
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">今回の質問は違うわけすわ。いきなりお前から切り出されたに過ぎない取るに足らん質問だよね。
+</div></div>（あまつの解釈上w）取るに足らん質問だったならば、事前に,
+・その質問に答える意思がないこと
+・その上で話を広げるつもりもないこと
+・しかしながら理由だけは述べること、
+これらを明らかに提示するべきだったわけだよ。
+ただ、ここまで読んで明らかである様に。
+実際には理由を語り、客観を展開し、場面ごとの許容度の話までしている有様なわけだし。</span> <span class=chatlog__edited-timestamp title="2026年6月21日 15:18">(edited)</span></div></div></div></div><div id=chatlog__message-container-1517910868585615592 class=chatlog__message-container data-message-id=1517910868585615592><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 0:15">0:15</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>取るに足らん質問を施し句に切り捨てる態度と長々と応答している実態は明らかに噛み合ってないわけで。これ似てまだどーいった言い分で？</span> <span class=chatlog__edited-timestamp title="2026年6月21日 0:21">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518019010547941396 class=chatlog__message-container data-message-id=1518019010547941396><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517889609281966111')"> なんか未だに理解してんのか怪しいから言うけど、単純明快でいいよ！ほんっとにふわふわしてる状態でもいいからさ！言葉本来の意味ってのは、こういうニュアンスで使ってるんだけど、これを踏まえてとりあえずあまつが自分の思ったままに書いてくれよな！っつー諸々の前置きがちゃんと言語として表現されてれば俺も答えにくいな〜とはならなかったかもしれねぇし、答えてやったかもしれねぇな？まぁ勿論それはそれとして答える義務がないのはそのままな訳だが。
+
+で、じゃあ実際お前から送られてきた質問がどんなだったのか？って遡った時に、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">違う形で言葉を扱うか〜〜
+どのレベルの逸脱を「違う形」と呼ぶのか聞きたいわ。
+</div></div>
+コレだろ？wいくらお前が単純明快でいいから！とかふわふわしててもいいから！とか、そういった意図を抱えた状態でこれを書いていようが、読み手の俺にはそんなお前の気持ちまでは伝わらねぇし、ただ漠然と抽象的な質問をぶつけられたって事実がそこにあるだけなんだわ。
+
+つーか、もっと言えばそれより後の話になるけど「単純明快でいい」とか言われて、そんな簡単に答えれる質問でもねぇよ！って余計に答えにくくなってるからな？まぁそれもなんでかっつーと諸前提や前置きが言語化されておらず、俺の解釈に委ねる幅がデカすぎたことが原因だろうが。
+
+で、俺は自分なりに解釈した結果、「明確なことは言えないし、答えにくい」っつー判断を降した訳だけど、この判断（ひいては解釈）のなにがおかしいわけ？後からになってお前が、あぁだこぅだとハードル下げようが、その時点に於ける俺目線での解釈上、回答のハードルって高かった訳だし、そう捉えることも順当だと思うぞ。
+
+実際、論争や喧嘩凸の場、ことさら文面の環境において俺が戦ってきたフィールドって些細な言葉のミスや数個の反例で雌雄が決する場面って少なくなかったし、整合性や真理を追究して議論したがる連中だって数多くいたわけ。逆にかくいうお前だってそういう連中を見てきたはずだし、自分の質問に対してもうちょっとどう捉えられるかは考えられたんじゃねぇのか？それをあとからになって、やれ勘繰ってるだの、やれ簡単な質問だの、吠え散らかそうが、後の祭りでしかねぇだろ。
+
+そもそも、いくら主観で答えようがノーリスクなんてことねぇと俺は思ってるしな。質問責めだとかで破綻され得る意見を極力避けること自体がリスクマネジメントとして成立する訳だけど、その主観上とやらで構成された意見だって紛れもなく言説になり得る訳だし、ものの次第では整合性が取れなければ指摘されて然るべきだとも思うしね。
+
+まぁ、別にどう思われてもいいけどさ、俺は文面喧嘩するなら余程相手から親切な前置きでもない限り、曖昧な質問には曖昧で形で返答するし、相手からのレスは基本攻撃として捉えるよ。それが些細な契機作りの話題だろうが質問だろうが、関係なくそう。直接的な罵詈雑言や咎めでなかったとしても、フリートークって、そこから派生させて対立する流れで成立してるんだから。如何に些末な事柄からでも平気で本論になり得る可能性を秘めてるものだし、それが定石まであるでしょ。取り敢えずマッジで今回俺に落ち度が見当たらないから改めてそれを指摘するならちゃんと立論しろ。それとお前文章読みにくい。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 7:25"><a href=#chatlog__message-container-1518019010547941396>2026/06/21 7:25</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>書こうと思ったら寝てたわ</span></div></div></div></div><div id=chatlog__message-container-1518019134112137451 class=chatlog__message-container data-message-id=1518019134112137451><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 7:26">7:26</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>夕方前にはかくわ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518031721193537627 class=chatlog__message-container data-message-id=1518031721193537627><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1517889609281966111')"> なんか未だに理解してんのか怪しいから言うけど、単純明快でいいよ！ほんっとにふわふわしてる状態でもいいからさ！言葉本来の意味ってのは、こういうニュアンスで使ってるんだけど、これを踏まえてとりあえずあまつが自分の思ったままに書いてくれよな！っつー諸々の前置きがちゃんと言語として表現されてれば俺も答えにくいな〜とはならなかったかもしれねぇし、答えてやったかもしれねぇな？まぁ勿論それはそれとして答える義務がないのはそのままな訳だが。
+
+で、じゃあ実際お前から送られてきた質問がどんなだったのか？って遡った時に、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">違う形で言葉を扱うか〜〜
+どのレベルの逸脱を「違う形」と呼ぶのか聞きたいわ。
+</div></div>
+コレだろ？wいくらお前が単純明快でいいから！とかふわふわしててもいいから！とか、そういった意図を抱えた状態でこれを書いていようが、読み手の俺にはそんなお前の気持ちまでは伝わらねぇし、ただ漠然と抽象的な質問をぶつけられたって事実がそこにあるだけなんだわ。
+
+つーか、もっと言えばそれより後の話になるけど「単純明快でいい」とか言われて、そんな簡単に答えれる質問でもねぇよ！って余計に答えにくくなってるからな？まぁそれもなんでかっつーと諸前提や前置きが言語化されておらず、俺の解釈に委ねる幅がデカすぎたことが原因だろうが。
+
+で、俺は自分なりに解釈した結果、「明確なことは言えないし、答えにくい」っつー判断を降した訳だけど、この判断（ひいては解釈）のなにがおかしいわけ？後からになってお前が、あぁだこぅだとハードル下げようが、その時点に於ける俺目線での解釈上、回答のハードルって高かった訳だし、そう捉えることも順当だと思うぞ。
+
+実際、論争や喧嘩凸の場、ことさら文面の環境において俺が戦ってきたフィールドって些細な言葉のミスや数個の反例で雌雄が決する場面って少なくなかったし、整合性や真理を追究して議論したがる連中だって数多くいたわけ。逆にかくいうお前だってそういう連中を見てきたはずだし、自分の質問に対してもうちょっとどう捉えられるかは考えられたんじゃねぇのか？それをあとからになって、やれ勘繰ってるだの、やれ簡単な質問だの、吠え散らかそうが、後の祭りでしかねぇだろ。
+
+そもそも、いくら主観で答えようがノーリスクなんてことねぇと俺は思ってるしな。質問責めだとかで破綻され得る意見を極力避けること自体がリスクマネジメントとして成立する訳だけど、その主観上とやらで構成された意見だって紛れもなく言説になり得る訳だし、ものの次第では整合性が取れなければ指摘されて然るべきだとも思うしね。
+
+まぁ、別にどう思われてもいいけどさ、俺は文面喧嘩するなら余程相手から親切な前置きでもない限り、曖昧な質問には曖昧で形で返答するし、相手からのレスは基本攻撃として捉えるよ。それが些細な契機作りの話題だろうが質問だろうが、関係なくそう。直接的な罵詈雑言や咎めでなかったとしても、フリートークって、そこから派生させて対立する流れで成立してるんだから。如何に些末な事柄からでも平気で本論になり得る可能性を秘めてるものだし、それが定石まであるでしょ。取り敢えずマッジで今回俺に落ち度が見当たらないから改めてそれを指摘するならちゃんと立論しろ。それとお前文章読みにくい。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 8:16"><a href=#chatlog__message-container-1518031721193537627>2026/06/21 8:16</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>にしても“単純明快でいい”なんといった前置きすら読み飛ばしてる辺り、オレはレスを一体誰に向けて書いてるんですかねとしかて言わざるを得ないよw
+
+本題へ行くけど、もちろんお前の言うとおり義務がないという形で回答を拒否すること自体はありうる。
+むしろそれには極自然な形式的に成立してるだろうな。
+た
+だ
+し、それはオレの批点としてあげたポイントとはまた別問題で、オレが言ってるのはあくまで態度についてなわけだ。
+ずばるところ、主観で答えられる余地があるにも関わらず「構造的に無理」みたいな話へとすり替えて、レンジの提示すら避ける消極的あるいは受動的かつ回避的な思考態度のこと。
+又、これは、すでに投下されたやり取りに対する指摘としてあるわけで、お前がここでいくら「義務はないから答えない」と言ったところで、オレは一層に困ってしまうし、投げれる返答としたら「ああはい」としか言いようがねーw
+
+と、思った矢先…w
+どうやら、お前の言いたいところは未だあるらしい。
+なのでそこについて返していこｯ♪
+
+うむうむ、、？お前のレスをいくら読んでも、実際どこにそのような“主観提示不能”だといった様な必然があるのか一切出てこないんだが、これは一体どうすればいいわけ？どうすりゃいいんだ？もちろんオレのレスをいくら読んでも同様。
+まさか「博士論文級」とかいう逃げワードにまつわる話？え、嘘でしょ？w
+ガチのガチのガチで有り得ん程きな臭くなってきた此スレであるが、もう少し読み進めてみるかw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">単純明快〜〜
+抽象的〜〜
+</div></div>
+お前が一体全体どのレベルの“抽象”を無理といった風に見たのか、それをオレに聞かせて貰っていいですか？^^
+それポイ事を書いてるのは分かるけど、マジで根拠足りえないようなクソ内容ばっかりを尺長く語られてもラチあかねーわけだし、オレから1つ助言しておくけど。
+このスレを読んでいるギャラリーも、もちろん当事者であるオレも、主観レンジを一切出していないのが正当な必然だとは思わないだろう。
+しかしそれよりも大きなポイントは批点となった問題のやり取りが曰く“主観の話”として提示されていたということ、だ。
+主観の話は文字通り個人の見え方を出すものであるのは当然だろ？
+それをもって「曖昧だから出せない」としながら同時に「場面で変わる」とだけ言うのはとんでもない中途半端であるわけ。
+それじゃあまるで結論だけ避けた言い換えになるからね
+言い換えれば、主観を語る気がありながら語っていないといった姿勢であったともオレや第三者は取れうるわけだしな。
+
+お前曰くそのような“曖昧だから回避”といった事が合理的処置であるらしいけど
+其れを真摯真面目に言っているのであれば完全にロジックの省略以外の何者でもねーよ。
+到底“説明不能”とはならない領域を説明不能みたく扱っているだけだよバカ。
+もっともお前の目的を考えればこれ以上やっても「義務ない」で終わるんじゃないかとオレは思うがw
+
+あまつさえ
+
+仮にも“曖昧だから答えられない”で締め切られている時点でホントおわりだよ。
+曖昧だから答えないっちゅーのは文字通り責任放棄ですよ。
+決めきれないから答えないというのはとんでもない思考停止である。
+それじゃあまるで最初から会話していないのと同然じゃんさ？上手くギャラリー握って変換すんなら
+<ul><li>あまつは主観の質問を制度論に変換して逃げているわけだ。 *</li></ul>そーなるよ。終わるよ。
+極度な他責思考なのか良くわかんねーけど、関するなら【1＋1】は【なに？】といった誰でも答えうる様な話を【2以外にも3がある】【2以外にも4がある】といったハチャメチャな返答で返してる時点でオーディエンスから見てもクエッションマーケにしかならねーわけだよ。
+
+ただの拒否応答ちゅー風にしか映りもしねーわけ。</span> <span class=chatlog__edited-timestamp title="2026年6月21日 22:20">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518035401196048594 class=chatlog__message-container data-message-id=1518035401196048594><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 8:30"><a href=#chatlog__message-container-1518035401196048594>2026/06/21 8:30</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あまつ曰くそのような“曖昧性の強調”こそが回答不能を正当化する十分な理由であったと言えるらしいらしいし。
+諸含めて呆れるくらい本当にアホだと思うわ。
+
+周回遅れも同じことも再三くちゃらせるのも勘弁して欲しい。ぶっつけ喧嘩界隈に基づいても共通してコレは言えることだと思うしな。
+
+A「1＋1の答えをどう呼んでるか(あまつが)教えてほしい」
+
+B「それは場面による。文脈によっては「3」にもなる！記号として扱う場合もあるし、絶対的に固定された呼び方があるわけじゃないから答えにくい！」
+
+A「いやいや、“3”って答えでいいだろ。なんで急に文脈の話してんの？」
+
+こうにしかならない。
+回答で危機瀕するといった話も許容した上でも言うけど
+
+A「Bはなんだと思ってる〜？なんだと呼んでるー？」
+
+〜以下略〜
+
+B「曖昧だから！！あと、ミスをした際には突っかられるから！」
+
+逆に言わせて貰うなら
+そもそも、沿って答えねーほうがおかしいと思うわけ
+何故かというと、ミスも何もオレは【定義教えてほしい】といったわけでも無ければ、お前【独自】の意見を求めてたまでなわけなんだから。
+
+A「1＋1の答えなんだと思う？どう呼んでる？」
+
+B「3よんでるね」
+
+といっても客観的に添えた話でなくともオレはオレでいいわけだし、そう汲み取った方が視点別に自然なわけ。
+そこで仮に【A】が突っ込んで来たなら来たらで、オマエは「独自な意見」を求めてたんじゃねーの？と切り返すこともお前の手段として往々に取れるわけだし。
+
+不自然性、自然性に準じても紛れもなくお前のやってる事のがおかしいよ。
+それこそ勘繰りすぎってやつだ。
+
+つーか、やっぱオレらズレあってるよな
+立論するまでも無く、そろそろ切り上げでいいでしょ。もうある程度あまつの力量も知れたしおれはいいや</span> <span class=chatlog__edited-timestamp title="2026年6月21日 9:41">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518138913347211295 class=chatlog__message-container data-message-id=1518138913347211295><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:22"><a href=#chatlog__message-container-1518138913347211295>2026/06/21 15:22</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>互いの立場まとめたいな1度</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518139875734589501 class=chatlog__message-container data-message-id=1518139875734589501><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><div class=chatlog__reply-unknown>Original message was deleted or could not be loaded.</div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:25"><a href=#chatlog__message-container-1518139875734589501>2026/06/21 15:25</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あまって</span></div></div></div></div><div id=chatlog__message-container-1518139882902523965 class=chatlog__message-container data-message-id=1518139882902523965><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:25">15:25</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>せんといて</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518139892494897172 class=chatlog__message-container data-message-id=1518139892494897172><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/guilds/1481188394272030763/users/1475324726942629940/avatars/9dbf70b8051f5a2fa8529e1dc9563cb7.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(210,0,255) title=29hf data-user-id=1475324726942629940>るみなす</span> <span class=chatlog__timestamp title="2026年6月21日 15:25"><a href=#chatlog__message-container-1518139892494897172>2026/06/21 15:25</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>わろた</span></div></div></div></div><div id=chatlog__message-container-1518139899373682698 class=chatlog__message-container data-message-id=1518139899373682698><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:25">15:25</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>なんで</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518139934018371585 class=chatlog__message-container data-message-id=1518139934018371585><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:26"><a href=#chatlog__message-container-1518139934018371585>2026/06/21 15:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ちょ、整理</span></div></div></div></div><div id=chatlog__message-container-1518139939437416468 class=chatlog__message-container data-message-id=1518139939437416468><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:26">15:26</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>たのんでる</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518139952729423942 class=chatlog__message-container data-message-id=1518139952729423942><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/guilds/1481188394272030763/users/1475324726942629940/avatars/9dbf70b8051f5a2fa8529e1dc9563cb7.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(210,0,255) title=29hf data-user-id=1475324726942629940>るみなす</span> <span class=chatlog__timestamp title="2026年6月21日 15:26"><a href=#chatlog__message-container-1518139952729423942>2026/06/21 15:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>そゆこと</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518139966520295485 class=chatlog__message-container data-message-id=1518139966520295485><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:26"><a href=#chatlog__message-container-1518139966520295485>2026/06/21 15:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>うん</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518140035600351382 class=chatlog__message-container data-message-id=1518140035600351382><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月21日 15:26"><a href=#chatlog__message-container-1518140035600351382>2026/06/21 15:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>なんの整理？俺ら以外の書き込み要らねぇよ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518140058786332792 class=chatlog__message-container data-message-id=1518140058786332792><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518140035600351382')"> なんの整理？俺ら以外の書き込み要らねぇよ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:26"><a href=#chatlog__message-container-1518140058786332792>2026/06/21 15:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>そうか？</span></div></div></div></div><div id=chatlog__message-container-1518140084640026836 class=chatlog__message-container data-message-id=1518140084640026836><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:26">15:26</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>おれズレあってる気がして</span></div></div></div></div><div id=chatlog__message-container-1518140104101859428 class=chatlog__message-container data-message-id=1518140104101859428><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:26">15:26</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>どうしても気になるんだが</span></div></div></div></div><div id=chatlog__message-container-1518140383060561970 class=chatlog__message-container data-message-id=1518140383060561970><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:27">15:27</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>これ以上進めても平行線になると思ってるし
+できればここら辺で続けるなら続けるで整理でもしときたいんだが。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518140460571557888 class=chatlog__message-container data-message-id=1518140460571557888><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src=https://cdn.discordapp.com/embed/avatars/1.png alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518140383060561970')"> これ以上進めても平行線になると思ってるし
+できればここら辺で続けるなら続けるで整理でもしときたいんだが。 </span></div></div><div class=chatlog__header><span class=chatlog__author title=kaduguduchi data-user-id=1518138273656995931>カヅグヅチ</span> <span class=chatlog__timestamp title="2026年6月21日 15:28"><a href=#chatlog__message-container-1518140460571557888>2026/06/21 15:28</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>お前がしたら？もしかして自信ないの？</span></div></div></div></div><div id=chatlog__message-container-1518140534198370519 class=chatlog__message-container data-message-id=1518140534198370519><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:28">15:28</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>門に頼むなよ気持ちわりーやつ<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129315;"
+    title="rofl"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f923.svg"></span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518140590858960978 class=chatlog__message-container data-message-id=1518140590858960978><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src=https://cdn.discordapp.com/embed/avatars/1.png alt=Avatar loading=lazy><div class=chatlog__reply-author title=kaduguduchi>カヅグヅチ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518140460571557888')"> お前がしたら？もしかして自信ないの？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:28"><a href=#chatlog__message-container-1518140590858960978>2026/06/21 15:28</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>カヅのパチモンか。</span></div></div></div></div><div id=chatlog__message-container-1518140623645970502 class=chatlog__message-container data-message-id=1518140623645970502><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:28">15:28</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ﾏﾃﾝﾛｰ辞めようなw</span></div></div></div></div><div id=chatlog__message-container-1518140919126163637 class=chatlog__message-container data-message-id=1518140919126163637><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月21日 15:30">15:30</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>カヅと仲良いから分かるんだよ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518141017730187395 class=chatlog__message-container data-message-id=1518141017730187395><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518140383060561970')"> これ以上進めても平行線になると思ってるし
+できればここら辺で続けるなら続けるで整理でもしときたいんだが。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:30"><a href=#chatlog__message-container-1518141017730187395>2026/06/21 15:30</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span> いいか？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518141794607697921 class=chatlog__message-container data-message-id=1518141794607697921><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月21日 15:33"><a href=#chatlog__message-container-1518141794607697921>2026/06/21 15:33</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>部外者は不要。一旦ステイしろ。
+黙って俺のレスを待て。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518142372481859604 class=chatlog__message-container data-message-id=1518142372481859604><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 15:35"><a href=#chatlog__message-container-1518142372481859604>2026/06/21 15:35</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>何ムキになってんだか。。
+まあいいや、ほんなら待つよ</span></div><div class=chatlog__reactions><div class=chatlog__reaction title=thumbsup><img class="chatlog__emoji chatlog__emoji--small" alt=👍 src=https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44d.svg loading=lazy> <span class=chatlog__reaction-count>1</span></div></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518164816135458847 class=chatlog__message-container data-message-id=1518164816135458847><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月21日 17:04"><a href=#chatlog__message-container-1518164816135458847>2026/06/21 17:04</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ハッキリ言ってこの喧嘩がレベル高いとか沸いてるオーディエンスはマジで見る目ねぇよ。悪いけど正直伊崎は強くない。こいつとはピグパで何回も喧嘩してきたし、弱小ピグパ喧嘩界隈の環境ですら中層レベルだったっつー実態を知ってるから、今の文盲共の大袈裟なお神輿ムードはアホらしくて仕方がねぇわ。伊崎の文章が分かりにくいのって決してコイツが崇高で豊富な語彙力を誇示してるからって訳じゃなくて、ただただコイツが文字を書くセンスもねぇ癖にイキった言葉遣いしてっからごちゃごちゃになってるだけだからな？「ずばるところ」「と思った矛先」「主観提示不能」、ほんとどこの国の言語ですか？って感じ。影で後ろ指さされて笑われてんのは伊崎だけじゃなくて、この馬鹿げた評価をしてしまった鑑識眼のないお前らもだからな？...でもしょうがないよな。文面喧嘩っていまや古参の影を追いかける気持ちの悪い信者しかほぼやらなくなっちまったから。そもそもこの喧嘩がまだ終わってない段階で、論点整理っつーそれすら喧嘩の実力や立ち回りとしての評価対象になるフェーズを部外者にやらせようとするとか、終わってるだろ。カヅクヅチが偽物か本物か知らねぇけど、カヅの言ってた「自分でやれよ」って伊崎に対する指摘が正論だろ。マジで。
+
+で、本題に入るけど
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺は説明しろって明示的に書いたわけではないです
+</div></div>
+じゃあ何？お前は前以て指摘している訳でもないのに、「俺は上記の点について滞りなく説明なり補足なりすべきだって話をしているんですけど、お前弱くなかった？」とか言ってたわけ？それとも明示的にではなく、ちゃんと読解すればそう汲み取れる内容が事前にあったってこと？ぶっちゃけそれすらも見当たらねぇけどな。で、結局言いたかったことは、
+
+「感覚的になるから言えない」「明確なことは言えない」っつースタンスをとるなら、それ相応の説明をする責任があるって話だったわけね。
+
+で、もっと言えば「どのレベルの逸脱を違う形として扱ってるのか？」って質問の次の返答の段階で、「答えにくい」とか書くならその理由の説明、補足をする責任があったって具合でしょ？
+
+アホらしっ。
+これが担ぎあげられた神輿の実態かよ。
+
+で、その責任があるっつー根拠になってる部分もお粗末で、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">言うまでも無く自ずと提示した留保や前提の中身を問われるのも、踏まえて当たり前な行為でしかねーわけだよ。
+</div></div>
+要約すれば、どこまでなら答えられるの？って聞かれんのなんて当たり前なんだから、事前に答えておいて然るべきものでしょって感じだろ？
+
+いや、別にそう聞かれる以外にも無数に自然な展開ってあるし、ただただ自然な展開の中でお前が「どこまでなら言えるのか」等の観点にフォーカスしただけでしょ。
+
+実際俺がお前から質問されて次レスで投げた返答文持ってくるけど、これだぜ？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">今は結構評価されてるって聞いたけど大丈夫か？しっかりしてくれ。
+そうだな〜。問いかけられて真っ先に浮かんだのは、役不足の誤用とか、さわりの誤用とか、姑息の誤用だな。ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。実際に集計したことはないから明確なことは言えないしね。
+</div></div>
+いくらでも拾える要素あるじゃねぇか。お前がこれは聞かれるのが当たり前だっ！って指摘してきた以外に想定し得る展開例あげてみよーか？
+
+例えば、&quot;誤解されやすい類の誤用&quot;って一文の文脈における機能的意味への質問とか、集計したら逆に明確なこと言えんのか？って質問とか、ビジネスの場面とspiって試験の場面における乖離に対する指摘とか、もっというなら「答えにくい」って断られたのを聞いて、断捨離で冒頭の煽りにフォーカス当てるやつもいるかもな？
+
+「大丈夫か？とか煽ってきてるけど、誤読くらい誰にでもあるくね？喧嘩の場においてそれほどマイナスになりませんけどー？」
+
+こんな感じでカウンター狙うやつだっているだろうよ？
+
+まぁ、挙げればキリがねぇって話。そんなのいちいち前以て潰してたら、更にそのリスクヘッジ、...の更にそのまたリスクヘッジ...って無限後退でいつまでも文章は完結しねぇし、それをどこまで問題視して扱うのかなんて各人のスタンス次第なんだから、俺がそこで懇切丁寧に理由やら補足やらを書き足す必要ねぇだろ。あほか？まじのあほなのか？
+
+ましてや、あの段階に於いて俺も伊崎も特定のテーマで対立点が出来上がってた訳でもねぇじゃん。ただ伊崎から一方的に話題切り出されてただけなんだから、その話題に束縛される度合いだって低い。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518164932879974571 class=chatlog__message-container data-message-id=1518164932879974571><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518164816135458847')"> ハッキリ言ってこの喧嘩がレベル高いとか沸いてるオーディエンスはマジで見る目ねぇよ。悪いけど正直伊崎は強くない。こいつとはピグパで何回も喧嘩してきたし、弱小ピグパ喧嘩界隈の環境ですら中層レベルだったっつー実態を知ってるから、今の文盲共の大袈裟なお神輿ムードはアホらしくて仕方がねぇわ。伊崎の文章が分かりにくいのって決してコイツが崇高で豊富な語彙力を誇示してるからって訳じゃなくて、ただただコイツが文字を書くセンスもねぇ癖にイキった言葉遣いしてっからごちゃごちゃになってるだけだからな？「ずばるところ」「と思った矛先」「主観提示不能」、ほんとどこの国の言語ですか？って感じ。影で後ろ指さされて笑われてんのは伊崎だけじゃなくて、この馬鹿げた評価をしてしまった鑑識眼のないお前らもだからな？...でもしょうがないよな。文面喧嘩っていまや古参の影を追いかける気持ちの悪い信者しかほぼやらなくなっちまったから。そもそもこの喧嘩がまだ終わってない段階で、論点整理っつーそれすら喧嘩の実力や立ち回りとしての評価対象になるフェーズを部外者にやらせようとするとか、終わってるだろ。カヅクヅチが偽物か本物か知らねぇけど、カヅの言ってた「自分でやれよ」って伊崎に対する指摘が正論だろ。マジで。
+
+で、本題に入るけど
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺は説明しろって明示的に書いたわけではないです
+</div></div>
+じゃあ何？お前は前以て指摘している訳でもないのに、「俺は上記の点について滞りなく説明なり補足なりすべきだって話をしているんですけど、お前弱くなかった？」とか言ってたわけ？それとも明示的にではなく、ちゃんと読解すればそう汲み取れる内容が事前にあったってこと？ぶっちゃけそれすらも見当たらねぇけどな。で、結局言いたかったことは、
+
+「感覚的になるから言えない」「明確なことは言えない」っつースタンスをとるなら、それ相応の説明をする責任があるって話だったわけね。
+
+で、もっと言えば「どのレベルの逸脱を違う形として扱ってるのか？」って質問の次の返答の段階で、「答えにくい」とか書くならその理由の説明、補足をする責任があったって具合でしょ？
+
+アホらしっ。
+これが担ぎあげられた神輿の実態かよ。
+
+で、その責任があるっつー根拠になってる部分もお粗末で、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">言うまでも無く自ずと提示した留保や前提の中身を問われるのも、踏まえて当たり前な行為でしかねーわけだよ。
+</div></div>
+要約すれば、どこまでなら答えられるの？って聞かれんのなんて当たり前なんだから、事前に答えておいて然るべきものでしょって感じだろ？
+
+いや、別にそう聞かれる以外にも無数に自然な展開ってあるし、ただただ自然な展開の中でお前が「どこまでなら言えるのか」等の観点にフォーカスしただけでしょ。
+
+実際俺がお前から質問されて次レスで投げた返答文持ってくるけど、これだぜ？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">今は結構評価されてるって聞いたけど大丈夫か？しっかりしてくれ。
+そうだな〜。問いかけられて真っ先に浮かんだのは、役不足の誤用とか、さわりの誤用とか、姑息の誤用だな。ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。実際に集計したことはないから明確なことは言えないしね。
+</div></div>
+いくらでも拾える要素あるじゃねぇか。お前がこれは聞かれるのが当たり前だっ！って指摘してきた以外に想定し得る展開例あげてみよーか？
+
+例えば、&quot;誤解されやすい類の誤用&quot;って一文の文脈における機能的意味への質問とか、集計したら逆に明確なこと言えんのか？って質問とか、ビジネスの場面とspiって試験の場面における乖離に対する指摘とか、もっというなら「答えにくい」って断られたのを聞いて、断捨離で冒頭の煽りにフォーカス当てるやつもいるかもな？
+
+「大丈夫か？とか煽ってきてるけど、誤読くらい誰にでもあるくね？喧嘩の場においてそれほどマイナスになりませんけどー？」
+
+こんな感じでカウンター狙うやつだっているだろうよ？
+
+まぁ、挙げればキリがねぇって話。そんなのいちいち前以て潰してたら、更にそのリスクヘッジ、...の更にそのまたリスクヘッジ...って無限後退でいつまでも文章は完結しねぇし、それをどこまで問題視して扱うのかなんて各人のスタンス次第なんだから、俺がそこで懇切丁寧に理由やら補足やらを書き足す必要ねぇだろ。あほか？まじのあほなのか？
+
+ましてや、あの段階に於いて俺も伊崎も特定のテーマで対立点が出来上がってた訳でもねぇじゃん。ただ伊崎から一方的に話題切り出されてただけなんだから、その話題に束縛される度合いだって低い。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月21日 17:05"><a href=#chatlog__message-container-1518164932879974571>2026/06/21 17:05</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>で、なんかマジで未だに理解してなさそうだけど、別に俺自身「質問に答える義務」と「答えない理由を説明、補足する義務」は分けた上で、どっちもありませんって言ってるからね？
+
+前レスの引用な、これ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">解釈が有耶無耶なままだから暫定的に話すけど、なんで俺が上記の点について滞りなく説明なり補足すべきなのか一切分からん。わざわざお前の愚問を断るだけのことに、なんでこっちがいちいち気遣ってあれこれ事情を説明しなきゃいけねぇ道理があんだよって感じだし、前にも言った通り俺は別にお前の質問に対して答えてやる義理も必要も感じてない。それに準じて答えないという判断をすることも当然、責任を追及される事柄ではないと思ってる。
+</div></div>
+ここちゃんと読んだワケ？答える必要のない質問に答えないって判断をする、つまりは「答えにくい」って返答をすんのに、いちいち事情や理由を説明しないといけないっつー責任が生じる道理がないって言ってるんだけど。
+
+例えるならよーわからん宗教の勧誘に対して、断る判断をすんのに、その事情や理由をいちいち説明する責任なんてないだろ。ただ「入りません」の一言でいいって言ってんのよ。これ分からないかな？
+
+そこで別に理由に関して説明が不足してようが、補足がなかろうが、そこまで答えなきゃいけない道理なんてどこにもないんだよ。
+
+コレが仕事を休むとかの話ならまだ義務があるってのは分かるよ？仕事って金銭貰って決まった日に出社することになってるんだから、それを休むってなれば理由は必要かもね？
+
+でもそれは仕事にいくって義務が入社する時の契約の中であるからでしょ。その辺、ちゃんと分かってんのか？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">質問に答える義務がないといった話と自ずと出した説明の不足を指摘される話が別問題なのはご存知だろうか？
+</div></div>
+とか今も尚、言ってるけど、俺ずーっと別問題なの前提で主張してるよね。ほんと伊崎の世界では何が見えてんの？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">だいたい、お前自身が理由を述べるといった選択肢を取ってる点で、その理由の中身を問われる余地も認めるといった姿勢をとってるわけで。これ、説明責任の発生を意味する行動だということはお前自身も認めてる認識じゃないわけ？w
+</div></div>
+これ、すんごい馬鹿じゃない？
+宗教勧誘で断ってその理由を聞かれる余地はあります。でもだからといって、その理由を答えるっつー義務とはまた別だよね？？？いい加減にしてくんない？その質問が想定されることと、その質問に（予め）対応しなくちゃいけないことが別問題なのご存知ないのかな？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content"> 率直に聞きたいんだけど、お前これずっと「本来の意味とは何か」の話してるよね。オレもそれには同意してるんだけど、思いっ切りオレが聞いてたのは「お前自身はどの辺から違う形と見てるのか」だったわけよね？どういうわけ？マジで湧いてんのか？お前。
+</div></div>
+ここも短絡的な思考してるから分からねぇんだろうな。そもそも今回の話って、「言葉を本来の意味と違った使い方をすることについて」って軸で話してた訳だろ？で、お前の言う「どこまでの逸脱か」ってのも、なにからから逸脱してるのかを遡れば、本来の意味からの逸脱な訳じゃん。で、その肝心の&quot;本来の意味&quot;ってのがあまりにも難解なテーマだから、前提がぼやけてて、俺が答えにくくなる一因を作ってるわけでしょ？マッジでいい加減にしてくんねぇか？何で俺こんなことで頭湧いてるのか？って煽られないといけないんだよ、可哀想すぎて草だわ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518165735250198568 class=chatlog__message-container data-message-id=1518165735250198568><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518164932879974571')"> で、なんかマジで未だに理解してなさそうだけど、別に俺自身「質問に答える義務」と「答えない理由を説明、補足する義務」は分けた上で、どっちもありませんって言ってるからね？
+
+前レスの引用な、これ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">解釈が有耶無耶なままだから暫定的に話すけど、なんで俺が上記の点について滞りなく説明なり補足すべきなのか一切分からん。わざわざお前の愚問を断るだけのことに、なんでこっちがいちいち気遣ってあれこれ事情を説明しなきゃいけねぇ道理があんだよって感じだし、前にも言った通り俺は別にお前の質問に対して答えてやる義理も必要も感じてない。それに準じて答えないという判断をすることも当然、責任を追及される事柄ではないと思ってる。
+</div></div>
+ここちゃんと読んだワケ？答える必要のない質問に答えないって判断をする、つまりは「答えにくい」って返答をすんのに、いちいち事情や理由を説明しないといけないっつー責任が生じる道理がないって言ってるんだけど。
+
+例えるならよーわからん宗教の勧誘に対して、断る判断をすんのに、その事情や理由をいちいち説明する責任なんてないだろ。ただ「入りません」の一言でいいって言ってんのよ。これ分からないかな？
+
+そこで別に理由に関して説明が不足してようが、補足がなかろうが、そこまで答えなきゃいけない道理なんてどこにもないんだよ。
+
+コレが仕事を休むとかの話ならまだ義務があるってのは分かるよ？仕事って金銭貰って決まった日に出社することになってるんだから、それを休むってなれば理由は必要かもね？
+
+でもそれは仕事にいくって義務が入社する時の契約の中であるからでしょ。その辺、ちゃんと分かってんのか？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">質問に答える義務がないといった話と自ずと出した説明の不足を指摘される話が別問題なのはご存知だろうか？
+</div></div>
+とか今も尚、言ってるけど、俺ずーっと別問題なの前提で主張してるよね。ほんと伊崎の世界では何が見えてんの？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">だいたい、お前自身が理由を述べるといった選択肢を取ってる点で、その理由の中身を問われる余地も認めるといった姿勢をとってるわけで。これ、説明責任の発生を意味する行動だということはお前自身も認めてる認識じゃないわけ？w
+</div></div>
+これ、すんごい馬鹿じゃない？
+宗教勧誘で断ってその理由を聞かれる余地はあります。でもだからといって、その理由を答えるっつー義務とはまた別だよね？？？いい加減にしてくんない？その質問が想定されることと、その質問に（予め）対応しなくちゃいけないことが別問題なのご存知ないのかな？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content"> 率直に聞きたいんだけど、お前これずっと「本来の意味とは何か」の話してるよね。オレもそれには同意してるんだけど、思いっ切りオレが聞いてたのは「お前自身はどの辺から違う形と見てるのか」だったわけよね？どういうわけ？マジで湧いてんのか？お前。
+</div></div>
+ここも短絡的な思考してるから分からねぇんだろうな。そもそも今回の話って、「言葉を本来の意味と違った使い方をすることについて」って軸で話してた訳だろ？で、お前の言う「どこまでの逸脱か」ってのも、なにからから逸脱してるのかを遡れば、本来の意味からの逸脱な訳じゃん。で、その肝心の&quot;本来の意味&quot;ってのがあまりにも難解なテーマだから、前提がぼやけてて、俺が答えにくくなる一因を作ってるわけでしょ？マッジでいい加減にしてくんねぇか？何で俺こんなことで頭湧いてるのか？って煽られないといけないんだよ、可哀想すぎて草だわ。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月21日 17:08"><a href=#chatlog__message-container-1518165735250198568>2026/06/21 17:08</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">そもそもオレの質問を見てもらっていいですか・・・・？？？「どこから誤用か客観的に定義しろ」だなんてのはご覧の通り一言も言ってないわけだし。これといっては、どう考えても主観の話他ならねーよ
+</div></div>
+どう考えても主観の話他ならない...?wwいや、広義で言えば俺も主観で解釈してるんだけどさ、多分お前の言ってる主観って、個人的な感想や感覚的に寄った主観のことだよね？なら普通にこの質問だけでは主観の話だって一意的に限定できないわw悪いけど。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どのレベルの逸脱を「違う形」と呼ぶのか聞きたいわ。
+</div></div>
+って質問だけで、それを&quot;主観&quot;で答えろ！って意味は一意的に読み取れないかなw少なくとも俺は論理的な返答を求めてると解釈して、感覚的になるから答えにくいと返したしね笑 しかも「あまつがどう思うのか」を聞いてるのは、「本来の意味とは違った言葉の使い方をすること」に対してだし、前の話だね。更にさらにもっといえば、&quot;思う&quot;には個人的な判断や推量のニュアンスもあるから、普通に持論を引き出す際の質問にも使えますしね。
+
+
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">にしても“単純明快でいい”なんといった前置きすら読み飛ばしてる辺り、オレはレスを一体誰に向けて書いてるんですかねとしかて言わざるを得ないよw
+</div></div>
+は？^_^ 
+何処で読み飛ばしてたのかな？<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128517;"
+    title="sweat_smile"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f605.svg">
+
+&gt;と、思った矛先…w
+
+でたよw 思った矢先 じゃなく矛先？w
+初めて聞いたわ。
+
+それを其れって書くのもそうだけど、
+お前の文章 カッコよすぎーw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content"> うむうむ、、？お前のレスをいくら読んでも、実際どこにそのような“主観提示不能”だといった様な必然があるのか一切出てこないんだが、これは一体どうすればいいわけ？どうすりゃいいんだ？もちろんオレのレスをいくら読んでも同様。まさか「博士論文級」とかいう逃げワードにまつわる話？え、嘘でしょ？w
+</div></div>
+はぁw主観提示不能は、主観で答えることが出来ない性質って意味かな？w仮にその意味であってるなら、はなっから俺は別に主観ですら答えられないとは言ってないよおバカさん。もっといえば、主観で答えろっつーお前の文意通りの解釈に対しても否定はしてないよ。飽くまで俺が当時、感覚ではなく、論理的な返答を求めてると解釈した上で、&quot;論理的には答えにくい&quot;って答えをだして共有しただけね。
+
+仮に構造的に感覚で答えることのできる質問だろうが、それに対する解釈として論理的な答えを必要としているって読み解くことのなにがおかしいのかな？多様な解釈ができる質問で、ただお前の文意と俺のした解釈が食い違ってたってだけの話で、俺に指摘入れんのは悪手じゃないのかな？w</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518215447949082624 class=chatlog__message-container data-message-id=1518215447949082624><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518164816135458847')"> ハッキリ言ってこの喧嘩がレベル高いとか沸いてるオーディエンスはマジで見る目ねぇよ。悪いけど正直伊崎は強くない。こいつとはピグパで何回も喧嘩してきたし、弱小ピグパ喧嘩界隈の環境ですら中層レベルだったっつー実態を知ってるから、今の文盲共の大袈裟なお神輿ムードはアホらしくて仕方がねぇわ。伊崎の文章が分かりにくいのって決してコイツが崇高で豊富な語彙力を誇示してるからって訳じゃなくて、ただただコイツが文字を書くセンスもねぇ癖にイキった言葉遣いしてっからごちゃごちゃになってるだけだからな？「ずばるところ」「と思った矛先」「主観提示不能」、ほんとどこの国の言語ですか？って感じ。影で後ろ指さされて笑われてんのは伊崎だけじゃなくて、この馬鹿げた評価をしてしまった鑑識眼のないお前らもだからな？...でもしょうがないよな。文面喧嘩っていまや古参の影を追いかける気持ちの悪い信者しかほぼやらなくなっちまったから。そもそもこの喧嘩がまだ終わってない段階で、論点整理っつーそれすら喧嘩の実力や立ち回りとしての評価対象になるフェーズを部外者にやらせようとするとか、終わってるだろ。カヅクヅチが偽物か本物か知らねぇけど、カヅの言ってた「自分でやれよ」って伊崎に対する指摘が正論だろ。マジで。
+
+で、本題に入るけど
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺は説明しろって明示的に書いたわけではないです
+</div></div>
+じゃあ何？お前は前以て指摘している訳でもないのに、「俺は上記の点について滞りなく説明なり補足なりすべきだって話をしているんですけど、お前弱くなかった？」とか言ってたわけ？それとも明示的にではなく、ちゃんと読解すればそう汲み取れる内容が事前にあったってこと？ぶっちゃけそれすらも見当たらねぇけどな。で、結局言いたかったことは、
+
+「感覚的になるから言えない」「明確なことは言えない」っつースタンスをとるなら、それ相応の説明をする責任があるって話だったわけね。
+
+で、もっと言えば「どのレベルの逸脱を違う形として扱ってるのか？」って質問の次の返答の段階で、「答えにくい」とか書くならその理由の説明、補足をする責任があったって具合でしょ？
+
+アホらしっ。
+これが担ぎあげられた神輿の実態かよ。
+
+で、その責任があるっつー根拠になってる部分もお粗末で、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">言うまでも無く自ずと提示した留保や前提の中身を問われるのも、踏まえて当たり前な行為でしかねーわけだよ。
+</div></div>
+要約すれば、どこまでなら答えられるの？って聞かれんのなんて当たり前なんだから、事前に答えておいて然るべきものでしょって感じだろ？
+
+いや、別にそう聞かれる以外にも無数に自然な展開ってあるし、ただただ自然な展開の中でお前が「どこまでなら言えるのか」等の観点にフォーカスしただけでしょ。
+
+実際俺がお前から質問されて次レスで投げた返答文持ってくるけど、これだぜ？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">今は結構評価されてるって聞いたけど大丈夫か？しっかりしてくれ。
+そうだな〜。問いかけられて真っ先に浮かんだのは、役不足の誤用とか、さわりの誤用とか、姑息の誤用だな。ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。実際に集計したことはないから明確なことは言えないしね。
+</div></div>
+いくらでも拾える要素あるじゃねぇか。お前がこれは聞かれるのが当たり前だっ！って指摘してきた以外に想定し得る展開例あげてみよーか？
+
+例えば、&quot;誤解されやすい類の誤用&quot;って一文の文脈における機能的意味への質問とか、集計したら逆に明確なこと言えんのか？って質問とか、ビジネスの場面とspiって試験の場面における乖離に対する指摘とか、もっというなら「答えにくい」って断られたのを聞いて、断捨離で冒頭の煽りにフォーカス当てるやつもいるかもな？
+
+「大丈夫か？とか煽ってきてるけど、誤読くらい誰にでもあるくね？喧嘩の場においてそれほどマイナスになりませんけどー？」
+
+こんな感じでカウンター狙うやつだっているだろうよ？
+
+まぁ、挙げればキリがねぇって話。そんなのいちいち前以て潰してたら、更にそのリスクヘッジ、...の更にそのまたリスクヘッジ...って無限後退でいつまでも文章は完結しねぇし、それをどこまで問題視して扱うのかなんて各人のスタンス次第なんだから、俺がそこで懇切丁寧に理由やら補足やらを書き足す必要ねぇだろ。あほか？まじのあほなのか？
+
+ましてや、あの段階に於いて俺も伊崎も特定のテーマで対立点が出来上がってた訳でもねぇじゃん。ただ伊崎から一方的に話題切り出されてただけなんだから、その話題に束縛される度合いだって低い。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月21日 20:26"><a href=#chatlog__message-container-1518215447949082624>2026/06/21 20:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content"> 最初の前触れ
+</div></div>矛先▶︎矢先
+ずばるところ云々は愛用フレーズです、魔の手を差し伸べたようで申し訳ない。
+
+後の話についてはオレの予期通り殆どズレてると分かったし、最早適当に返すことになるわけだが
+了承ください。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">じゃあ何？
+明示的に〜
+</div></div>「答えにくい」「感覚的になるから言えない」「明確には言えない」といった「全部は言えねーけど、何かしらの理由はある」状態を示していたことを加味した上での「何かしら」を追求した言及だよ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">説明をする責任があるって話だったわけね
+</div></div>上記則った上で、会話として“追加で聞かれるのが自然”になると述べたのみ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">責任があった〜
+</div></div>義務の話云々に基いてないからね。
+要は「答えにくい」と言ったならば、その理由くらい説明する責任があるだろ、こんだけ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺がそこで懇切丁寧に理由やら補足やらを書き足す必要ねぇだろ
+</div></div>上記参照通り「そのスタンス(明確に言えない立場)なら普通そこまで(言える立場)はセットで出すだろ」といった整合性の話です。
+要は“曖昧という言葉を使ったならばならばで説明の対象になるよね？”といった話なわけ。はいおわり。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺は「質問に答える義務」と「理由を説明する義務」は分け
+た上でどっちもない
+</div></div>何を申したいのかよくわかんねーけど。
+「義務がないこと」と「説明が不十分に見えること」は別だよね、といった事をオレは説明してるだけ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">宗教の例
+とか今も尚〜
+</div></div>あまつ「明確には無理」
+伊崎「どの程度までなら言えるわけ？」
+これでハッキリわかる？「上手く説明できない」といったお前のスタンスに応じて「どこまでなら？」といってるだけ。
+言っちゃ悪いけど、見切り発車も良いところだし、煽ってるだけのウチが華なんだろうな。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">ここも短絡的な〜
+本来の意味から逸脱なわけじゃん
+</div></div>ちゃんと何から何迄と言うくらいに見れてるわけ？
+オレが言ってるのは「本来の意味からの逸脱かどうか」でなくて“お前がどの基準でそれを逸脱と見なしてるのか”といった話でしかないわけ。
+好い加減分かってほしい所存。
+「本来の意味」そのものを決めろだの教えろだの言ってるわけじゃないちゅーの。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">あまつはどう呼んでる？
+</div></div>なんすからあ。
+例えば同じ誤用でも「これは許容範囲だよね」と思うラインと「それはもう別の意味だろ」と思うラインが人によって違うだろう。
+その“線の引き方”をオレは聞いてるわけ。
+お前の言葉を借りると何から何までオレはハナから一貫してるさ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">一意的に限定できないわw
+</div></div><strong> 「客観的に1個の正解があるといった話じゃなくて、どう見なすかは人それぞれの判断になる」 </strong>
+要は見方といった意味で主観と言ってるだけで、別に「個人的な気分とか感覚で〜」といった意味に限定してるわけじゃないからね^^
+もって言わなくとも十分わかると思うけど。
+オレの質問の本質は<strong> お前はその“だいたいの線”をどこに置いてるのか </strong>なわけ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">この質問じゃ一意とは捉えれないかなw
+</div></div>そーなんやな、了解。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">悪手じゃないのかな？
+</div></div>多義的だからこそ、最も軽い読み（主観レンジ提示）が優先される状況だろ。。
+
+長文喧嘩よりチャット喧嘩の方が向いてるよお前。
+長文に於いての論理性だったり読解力だったり、諸共そこらの奴らと遜色ないと思ったわ。</span> <span class=chatlog__edited-timestamp title="2026年6月21日 20:32">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518489516044849284 class=chatlog__message-container data-message-id=1518489516044849284><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1106926012522041435/08dffbc462b6b410280a4423f2e5a799.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518164816135458847')"> ハッキリ言ってこの喧嘩がレベル高いとか沸いてるオーディエンスはマジで見る目ねぇよ。悪いけど正直伊崎は強くない。こいつとはピグパで何回も喧嘩してきたし、弱小ピグパ喧嘩界隈の環境ですら中層レベルだったっつー実態を知ってるから、今の文盲共の大袈裟なお神輿ムードはアホらしくて仕方がねぇわ。伊崎の文章が分かりにくいのって決してコイツが崇高で豊富な語彙力を誇示してるからって訳じゃなくて、ただただコイツが文字を書くセンスもねぇ癖にイキった言葉遣いしてっからごちゃごちゃになってるだけだからな？「ずばるところ」「と思った矛先」「主観提示不能」、ほんとどこの国の言語ですか？って感じ。影で後ろ指さされて笑われてんのは伊崎だけじゃなくて、この馬鹿げた評価をしてしまった鑑識眼のないお前らもだからな？...でもしょうがないよな。文面喧嘩っていまや古参の影を追いかける気持ちの悪い信者しかほぼやらなくなっちまったから。そもそもこの喧嘩がまだ終わってない段階で、論点整理っつーそれすら喧嘩の実力や立ち回りとしての評価対象になるフェーズを部外者にやらせようとするとか、終わってるだろ。カヅクヅチが偽物か本物か知らねぇけど、カヅの言ってた「自分でやれよ」って伊崎に対する指摘が正論だろ。マジで。
+
+で、本題に入るけど
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺は説明しろって明示的に書いたわけではないです
+</div></div>
+じゃあ何？お前は前以て指摘している訳でもないのに、「俺は上記の点について滞りなく説明なり補足なりすべきだって話をしているんですけど、お前弱くなかった？」とか言ってたわけ？それとも明示的にではなく、ちゃんと読解すればそう汲み取れる内容が事前にあったってこと？ぶっちゃけそれすらも見当たらねぇけどな。で、結局言いたかったことは、
+
+「感覚的になるから言えない」「明確なことは言えない」っつースタンスをとるなら、それ相応の説明をする責任があるって話だったわけね。
+
+で、もっと言えば「どのレベルの逸脱を違う形として扱ってるのか？」って質問の次の返答の段階で、「答えにくい」とか書くならその理由の説明、補足をする責任があったって具合でしょ？
+
+アホらしっ。
+これが担ぎあげられた神輿の実態かよ。
+
+で、その責任があるっつー根拠になってる部分もお粗末で、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">言うまでも無く自ずと提示した留保や前提の中身を問われるのも、踏まえて当たり前な行為でしかねーわけだよ。
+</div></div>
+要約すれば、どこまでなら答えられるの？って聞かれんのなんて当たり前なんだから、事前に答えておいて然るべきものでしょって感じだろ？
+
+いや、別にそう聞かれる以外にも無数に自然な展開ってあるし、ただただ自然な展開の中でお前が「どこまでなら言えるのか」等の観点にフォーカスしただけでしょ。
+
+実際俺がお前から質問されて次レスで投げた返答文持ってくるけど、これだぜ？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">今は結構評価されてるって聞いたけど大丈夫か？しっかりしてくれ。
+そうだな〜。問いかけられて真っ先に浮かんだのは、役不足の誤用とか、さわりの誤用とか、姑息の誤用だな。ビジネスの場面なら（それこそspiとか）間違えたら減点されると思うけど、普段の日常会話なら軽く流すかな。喧嘩なら軽く触れる。
+こういうのって割かし誤解されやすい類だとは思うんだけど、その基準や定義ってどうしても感覚的になってしまうから付けにくい。実際に集計したことはないから明確なことは言えないしね。
+</div></div>
+いくらでも拾える要素あるじゃねぇか。お前がこれは聞かれるのが当たり前だっ！って指摘してきた以外に想定し得る展開例あげてみよーか？
+
+例えば、&quot;誤解されやすい類の誤用&quot;って一文の文脈における機能的意味への質問とか、集計したら逆に明確なこと言えんのか？って質問とか、ビジネスの場面とspiって試験の場面における乖離に対する指摘とか、もっというなら「答えにくい」って断られたのを聞いて、断捨離で冒頭の煽りにフォーカス当てるやつもいるかもな？
+
+「大丈夫か？とか煽ってきてるけど、誤読くらい誰にでもあるくね？喧嘩の場においてそれほどマイナスになりませんけどー？」
+
+こんな感じでカウンター狙うやつだっているだろうよ？
+
+まぁ、挙げればキリがねぇって話。そんなのいちいち前以て潰してたら、更にそのリスクヘッジ、...の更にそのまたリスクヘッジ...って無限後退でいつまでも文章は完結しねぇし、それをどこまで問題視して扱うのかなんて各人のスタンス次第なんだから、俺がそこで懇切丁寧に理由やら補足やらを書き足す必要ねぇだろ。あほか？まじのあほなのか？
+
+ましてや、あの段階に於いて俺も伊崎も特定のテーマで対立点が出来上がってた訳でもねぇじゃん。ただ伊崎から一方的に話題切り出されてただけなんだから、その話題に束縛される度合いだって低い。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(0,141,91) title=haruru_1002 data-user-id=1106926012522041435>はる@</span> <span class=chatlog__timestamp title="2026年6月22日 14:35"><a href=#chatlog__message-container-1518489516044849284>2026/06/22 14:35</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>多分おれの事だな。あと、途中で出てきたカヅグヅチさんは偽物で、かいさいだと思います。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518490495343661077 class=chatlog__message-container data-message-id=1518490495343661077><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518215447949082624')"> <div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content"> 最初の前触れ
+</div></div>矛先▶︎矢先
+ずばるところ云々は愛用フレーズです、魔の手を差し伸べたようで申し訳ない。
+
+後の話についてはオレの予期通り殆どズレてると分かったし、最早適当に返すことになるわけだが
+了承ください。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">じゃあ何？
+明示的に〜
+</div></div>「答えにくい」「感覚的になるから言えない」「明確には言えない」といった「全部は言えねーけど、何かしらの理由はある」状態を示していたことを加味した上での「何かしら」を追求した言及だよ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">説明をする責任があるって話だったわけね
+</div></div>上記則った上で、会話として“追加で聞かれるのが自然”になると述べたのみ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">責任があった〜
+</div></div>義務の話云々に基いてないからね。
+要は「答えにくい」と言ったならば、その理由くらい説明する責任があるだろ、こんだけ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺がそこで懇切丁寧に理由やら補足やらを書き足す必要ねぇだろ
+</div></div>上記参照通り「そのスタンス(明確に言えない立場)なら普通そこまで(言える立場)はセットで出すだろ」といった整合性の話です。
+要は“曖昧という言葉を使ったならばならばで説明の対象になるよね？”といった話なわけ。はいおわり。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">俺は「質問に答える義務」と「理由を説明する義務」は分け
+た上でどっちもない
+</div></div>何を申したいのかよくわかんねーけど。
+「義務がないこと」と「説明が不十分に見えること」は別だよね、といった事をオレは説明してるだけ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">宗教の例
+とか今も尚〜
+</div></div>あまつ「明確には無理」
+伊崎「どの程度までなら言えるわけ？」
+これでハッキリわかる？「上手く説明できない」といったお前のスタンスに応じて「どこまでなら？」といってるだけ。
+言っちゃ悪いけど、見切り発車も良いところだし、煽ってるだけのウチが華なんだろうな。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">ここも短絡的な〜
+本来の意味から逸脱なわけじゃん
+</div></div>ちゃんと何から何迄と言うくらいに見れてるわけ？
+オレが言ってるのは「本来の意味からの逸脱かどうか」でなくて“お前がどの基準でそれを逸脱と見なしてるのか”といった話でしかないわけ。
+好い加減分かってほしい所存。
+「本来の意味」そのものを決めろだの教えろだの言ってるわけじゃないちゅーの。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">あまつはどう呼んでる？
+</div></div>なんすからあ。
+例えば同じ誤用でも「これは許容範囲だよね」と思うラインと「それはもう別の意味だろ」と思うラインが人によって違うだろう。
+その“線の引き方”をオレは聞いてるわけ。
+お前の言葉を借りると何から何までオレはハナから一貫してるさ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">一意的に限定できないわw
+</div></div><strong> 「客観的に1個の正解があるといった話じゃなくて、どう見なすかは人それぞれの判断になる」 </strong>
+要は見方といった意味で主観と言ってるだけで、別に「個人的な気分とか感覚で〜」といった意味に限定してるわけじゃないからね^^
+もって言わなくとも十分わかると思うけど。
+オレの質問の本質は<strong> お前はその“だいたいの線”をどこに置いてるのか </strong>なわけ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">この質問じゃ一意とは捉えれないかなw
+</div></div>そーなんやな、了解。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">悪手じゃないのかな？
+</div></div>多義的だからこそ、最も軽い読み（主観レンジ提示）が優先される状況だろ。。
+
+長文喧嘩よりチャット喧嘩の方が向いてるよお前。
+長文に於いての論理性だったり読解力だったり、諸共そこらの奴らと遜色ないと思ったわ。 </span> <span class=chatlog__reply-edited-timestamp title="2026年6月21日 20:32">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月22日 14:39"><a href=#chatlog__message-container-1518490495343661077>2026/06/22 14:39</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><h2>はじめに</h2>これを読んでる伊崎の囲いや神輿の担ぎ頭は何を思ってるんだろうね。俺が強かったから仕方ないと割り切るのか、それとも伊崎が思ってたより強い訳じゃなかったと落胆するのか、あるいはいつまでもこの事実から目を背けて盲目の信者であり続けるのか。もしも自分が伊崎の立場ならこう反論したのに...、もしも自分が伊崎ならこんな指摘は入れないのに...、そう心のどこかに抱いてる心のジレンマがあるとすればきっとそれは正しいし、これから文面喧嘩に勤しむつもりがあるのなら、その自分のセンスを信じて進んでみて欲しい。前までは崇高であるが故に難解だと思われていたであろう伊崎の文章も、メッキが剥がれ落ちた今やただの分かりにくい駄文であることがめくれてしまった。結局はただの&quot;難語厨&quot;、いわばブランディングだけで成り上がった紛い物。
+
+少なくなかったよ、伊崎みたいな奴。ピグパ民だけでもカリエス、おぐりん、アーチャー凛（のきもち）、画伯、その他諸々、いずれも手づから負かした相手だけど、すべからく言われてるほど強くなかった。結局文面の喧嘩に対する評価って昔からこんなもんなんだろうな。そりゃあ中には本物の強者もいたよ。高校生の時だけど実際に何回戦っても勝てなかった相手だっている。それでもそんな、れっきとした猛者たちの隣にはいつも紛い物が並んでた。はっきり言って慣習や因習に近い評価の伝統を過度に重んじたこの界隈に蔓延る保守的な思想、いうなれば懐古主義やら復古主義がよくねぇよな。お前ら本当におでんや副島、セルシアと論を交えたことあんの？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518490640915239054 class=chatlog__message-container data-message-id=1518490640915239054><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518490495343661077')"> <h2>はじめに</h2>これを読んでる伊崎の囲いや神輿の担ぎ頭は何を思ってるんだろうね。俺が強かったから仕方ないと割り切るのか、それとも伊崎が思ってたより強い訳じゃなかったと落胆するのか、あるいはいつまでもこの事実から目を背けて盲目の信者であり続けるのか。もしも自分が伊崎の立場ならこう反論したのに...、もしも自分が伊崎ならこんな指摘は入れないのに...、そう心のどこかに抱いてる心のジレンマがあるとすればきっとそれは正しいし、これから文面喧嘩に勤しむつもりがあるのなら、その自分のセンスを信じて進んでみて欲しい。前までは崇高であるが故に難解だと思われていたであろう伊崎の文章も、メッキが剥がれ落ちた今やただの分かりにくい駄文であることがめくれてしまった。結局はただの&quot;難語厨&quot;、いわばブランディングだけで成り上がった紛い物。
+
+少なくなかったよ、伊崎みたいな奴。ピグパ民だけでもカリエス、おぐりん、アーチャー凛（のきもち）、画伯、その他諸々、いずれも手づから負かした相手だけど、すべからく言われてるほど強くなかった。結局文面の喧嘩に対する評価って昔からこんなもんなんだろうな。そりゃあ中には本物の強者もいたよ。高校生の時だけど実際に何回戦っても勝てなかった相手だっている。それでもそんな、れっきとした猛者たちの隣にはいつも紛い物が並んでた。はっきり言って慣習や因習に近い評価の伝統を過度に重んじたこの界隈に蔓延る保守的な思想、いうなれば懐古主義やら復古主義がよくねぇよな。お前ら本当におでんや副島、セルシアと論を交えたことあんの？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月22日 14:39"><a href=#chatlog__message-container-1518490640915239054>2026/06/22 14:39</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><h2>「魔の手を差し伸べたようで申し訳ない」</h2>
+魔の手を伸ばす... 野心をもって邪悪な仕掛けをすること
+
+差し伸べる... ある方向に向けてのばして出す。力を貸す。援助する。
+
+もうもはや、コレ以上の説明は不要だよね。
+いつもの伊崎の言語障害です。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518490946403045388 class=chatlog__message-container data-message-id=1518490946403045388><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518490640915239054')"> <h2>「魔の手を差し伸べたようで申し訳ない」</h2>
+魔の手を伸ばす... 野心をもって邪悪な仕掛けをすること
+
+差し伸べる... ある方向に向けてのばして出す。力を貸す。援助する。
+
+もうもはや、コレ以上の説明は不要だよね。
+いつもの伊崎の言語障害です。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月22日 14:40"><a href=#chatlog__message-container-1518490946403045388>2026/06/22 14:40</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><h2>《俺に説明／補足をする責任があったのか》</h2>まず責任とは自分が引き受けて行わなければならない任務、義務。自分がかかわった事柄や行為から生じた結果に対して負う義務や償い。
+
+「明確に答えられないって返答をするなら、普通はいえる範囲もセットで出すだろ」って伊崎からのレス諸々があるけど、伊崎の質問に答えにくいと返答した段階で俺にその事情やら言える範囲やらを説明／補足する責任があったって伊崎は主張している。つまり前にしてた俺の反論はなんら的を外してないし、しっかり対応できていた。本当は俺の前レスの説明で事足りてるのを伊崎が拾えてないだけだから、差し詰め書く必要もないんだけどな。
+
+言うなれば今回の「どこまでなら言えるのか」って質問は、数ある掘り下げの質問や指摘の中でその点にたまたま伊崎がフォーカスしたっつーだけの話で、実際は如何様にも掘り下げられたし、質問も指摘もできた。それなのに偶然伊崎がどこまで言えるのかを気になったからってだけで、俺がセットで&quot;どこまでは言えるか&quot;の説明や補足を事前に書く責任があるとは言えない。当たり前の話だよね。
+
+勿論そういった質問が妥当に想定されることや今後の展開としてその流れが生じることは自然であるのだけれど、それを事前に対応しなかったことを説明不足だとして責任の咎を負わせることは当然できない。
+
+更にいえば質問に答える責任、義務自体が当たり前にないので、その質問に答えないことに対しての説明責任も説明義務もない。宗教勧誘の例と同じ。別に勧誘を断る時に理由を求められる可能性が想定できても、断る時の文句に理由や補足を添える責任はない。出社しなきゃいけない日に会社を休むのとはわけが違う。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518491272015253565 class=chatlog__message-container data-message-id=1518491272015253565><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518490946403045388')"> <h2>《俺に説明／補足をする責任があったのか》</h2>まず責任とは自分が引き受けて行わなければならない任務、義務。自分がかかわった事柄や行為から生じた結果に対して負う義務や償い。
+
+「明確に答えられないって返答をするなら、普通はいえる範囲もセットで出すだろ」って伊崎からのレス諸々があるけど、伊崎の質問に答えにくいと返答した段階で俺にその事情やら言える範囲やらを説明／補足する責任があったって伊崎は主張している。つまり前にしてた俺の反論はなんら的を外してないし、しっかり対応できていた。本当は俺の前レスの説明で事足りてるのを伊崎が拾えてないだけだから、差し詰め書く必要もないんだけどな。
+
+言うなれば今回の「どこまでなら言えるのか」って質問は、数ある掘り下げの質問や指摘の中でその点にたまたま伊崎がフォーカスしたっつーだけの話で、実際は如何様にも掘り下げられたし、質問も指摘もできた。それなのに偶然伊崎がどこまで言えるのかを気になったからってだけで、俺がセットで&quot;どこまでは言えるか&quot;の説明や補足を事前に書く責任があるとは言えない。当たり前の話だよね。
+
+勿論そういった質問が妥当に想定されることや今後の展開としてその流れが生じることは自然であるのだけれど、それを事前に対応しなかったことを説明不足だとして責任の咎を負わせることは当然できない。
+
+更にいえば質問に答える責任、義務自体が当たり前にないので、その質問に答えないことに対しての説明責任も説明義務もない。宗教勧誘の例と同じ。別に勧誘を断る時に理由を求められる可能性が想定できても、断る時の文句に理由や補足を添える責任はない。出社しなきゃいけない日に会社を休むのとはわけが違う。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月22日 14:42"><a href=#chatlog__message-container-1518491272015253565>2026/06/22 14:42</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><h2>多義的なら最も軽い解釈が優先されるか否か</h2>
+ここも本当に壊滅的な立場取りしたなって印象です。まぁ、もっと厳密にいえばこんな主張を展開しないとダメになるくらい俺が追い詰めたんだけども。
+
+伊崎はあるセンテンスが複数の解釈を孕む時、最も答えやすい解釈を優先すべきだって言ってる。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どのレベルの逸脱を「違う形」と呼ぶのか聞きたい
+</div></div>
+原文がコレ。要するにこれを感覚で答えるのもヨシとする文意を持つ伊崎と、感覚ではなく論理的に整合性のとれた意見を求めてると解釈した俺って構図。まぁ、これどっちも順当な解釈だから本来なら単なる解釈の齟齬として終わらせておけばよかったんだけど、伊崎が踏み込みすぎた。
+
+「感覚的だろうとなんだろうと語っておけばよかった」「明確にいえないとか馬鹿げてるんじゃないのか」「こっちは明確にとか客観的にって前提はつけてないんだから感覚なり主観なり語れ」、そういった主張をして伊崎が攻撃してきた訳だね。
+
+それに対して俺側としては、いくらお前が後からになって感覚でいいだの、単純明快でいいだの指摘しようが、まずまずそんな前置きは質問にはなかった。更にそこに喧嘩っていう場面が拍車をかけて俺はその解釈をした上で自分の考えを述べたが、そこに攻撃される謂れはない。寧ろ伊崎がそんなふわふわとした回答を欲しがってたのであれば、予め前置きしておけばよかっただろ！と返した。
+
+その流れで伊崎から、客観で答えろだの、明確に答えろっつー前置きがなかったんだから、どう考えても主観の話&quot;他ならない&quot;と言質がとれて〜って流れだね。
+
+まぁ、こっからは俺の立論とします。
+
+複数の解釈が可能なら1番答えやすい解釈が優先されるって意見はめちゃくちゃだし、むしろそれは伊崎が今回そうして欲しかったってだけのわがまま。実際解釈ってのはその場所、その時に応じて読み手が読解して得られるもので、答えやすい、答えにくいに限らず、多様な文脈やコンテキストを加味して導出するものでしょ。今回でいえば文面喧嘩という論理的な攻防がメインとなるような状況に合わせて、感覚という答えやすくも状況的に価値の低い情報を求めてるのではなく、議論の盤上に繰り出すに相応しい論理的で情報としての価値が高い意見を求められてると考えた俺の解釈に至るまでのプロセスは一切間違ってなかったはずだ。ことさら相手からの特定の指示、条件がない場合はそれも補完して質問に臨む必要がある訳だけど、それが相手への質問の諸確認といった形で表現されるのもよし、文脈を踏まえて自ら空白を埋める方法で対応するもよし、ただいずれのプロセスにおいても「なるべく答えやすくなるような解釈をとろう」といった普遍的な原則や法則はない。今回たまたま伊崎が感覚でも答えて欲しかったからといって、その法則をどの解釈のプロセスにも組み込めば、感覚などといった答えやすくはない質問への答えを求めてた人間の真意を置き去りにしてしまうことにもなる。
+
+必ずしも答えやすい解釈をとるのが正解な訳ないじゃん。文意なんて人によって違うし、お前じゃない誰かが同じ質問を原文そのままの形で送っできたとしても、文意がお前と同じとは限らねぇ。より自分の文意に近い形で答えて欲しいなら、質問の指示や条件を明瞭にしてから繰り出すべきで、ポンって投げ出された手抜きな質問にピンポイントで自分の思い通りの解釈がして貰えなかったってだけで、ギャーギャーと喚き散らかしてあれこれアホな文句垂れてるお前は前にも言ったけど、駄々こねて戯言ほざいてるガキと同じなんだよ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518492936109690982 class=chatlog__message-container data-message-id=1518492936109690982><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src=https://cdn.discordapp.com/embed/avatars/4.png alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(0,141,91) title=aka05060 data-user-id=1497587245832470549>main</span> <span class=chatlog__timestamp title="2026年6月22日 14:48"><a href=#chatlog__message-container-1518492936109690982>2026/06/22 14:48</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span> 伊崎って誰くらいつよいんですか？OCとかだと</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518493330311479356 class=chatlog__message-container data-message-id=1518493330311479356><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/5ac6bb90cde004da14eb2fcf100f49bf.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src=https://cdn.discordapp.com/embed/avatars/4.png alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(0,141,91) title=aka05060>main</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518492936109690982')"> <span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span> 伊崎って誰くらいつよいんですか？OCとかだと </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年6月22日 14:50"><a href=#chatlog__message-container-1518493330311479356>2026/06/22 14:50</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>別スレッドで話そ 
+
+話題的に
+
+<a href="https://discord.com/channels/1481188394272030763/1516277623901257850" onclick="scrollToMessage(event, '1516277623901257850')">https://discord.com/channels/1481188394272030763/1516277623901257850</a>
+ここかな。</span></div></div></div></div></div>
+
+</div>
+<div class=postamble><div class=postamble__entry>Exported 72 message(s)</div><div class=postamble__entry>Timezone: UTC+9</div></div>
