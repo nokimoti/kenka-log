@@ -1,0 +1,706 @@
+<!DOCTYPE html><html lang=en><head><title>亀鯖🐢 - 伊崎VS弾丸ボーイ</title><meta charset=utf-8><meta name=viewport content="width=device-width"><style>@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-400.woff2");font-family:gg sans;font-weight:400;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-500.woff2");font-family:gg sans;font-weight:500;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-600.woff2");font-family:gg sans;font-weight:600;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-700.woff2");font-family:gg sans;font-weight:700;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-800.woff2");font-family:gg sans;font-weight:800;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-400.woff2");font-family:gg sans;font-weight:400;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-500.woff2");font-family:gg sans;font-weight:500;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-600.woff2");font-family:gg sans;font-weight:600;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-700.woff2");font-family:gg sans;font-weight:700;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-800.woff2");font-family:gg sans;font-weight:800;font-style:italic}html,body{margin:0;padding:0;background-color:#36393e;color:#dcddde;font-family:"gg sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;font-weight:400;scroll-behavior:smooth}a{color:#00aff4;text-decoration:none}a:hover{text-decoration:underline}img{object-fit:contain;image-rendering:high-quality;image-rendering:-webkit-optimize-contrast}.preamble{display:grid;grid-template-columns:auto 1fr;max-width:100%;padding:1rem}.preamble__guild-icon-container{grid-column:1}.preamble__guild-icon{max-width:88px;max-height:88px}.preamble__entries-container{grid-column:2;margin-left:1rem}.preamble__entry{margin-bottom:0.15rem;color:#ffffff;font-size:1.4rem}.preamble__entry--small{font-size:1rem}.chatlog{padding:1rem 0;width:100%;border-top:1px solid rgba(255,255,255,0.1);border-bottom:1px solid rgba(255,255,255,0.1)}.chatlog__message-group{margin-bottom:1rem}.chatlog__message-container{background-color:transparent;transition:background-color 1s ease}.chatlog__message-container--highlighted{background-color:rgba(114,137,218,0.2)}.chatlog__message-container--pinned{background-color:rgba(249,168,37,0.05)}.chatlog__message{display:grid;grid-template-columns:auto 1fr;padding:0.15rem 0;direction:ltr;unicode-bidi:bidi-override}.chatlog__message:hover{background-color:#32353b}.chatlog__message:hover .chatlog__short-timestamp{display:block}.chatlog__message-aside{grid-column:1;width:72px;padding:0.15rem 0.15rem 0 0.15rem;text-align:center}.chatlog__reply-symbol{height:10px;margin:6px 4px 4px 36px;border-left:2px solid #4f545c;border-top:2px solid #4f545c;border-radius:8px 0 0 0}.chatlog__avatar{width:40px;height:40px;border-radius:50%}.chatlog__short-timestamp{display:none;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__message-primary{grid-column:2;min-width:0}.chatlog__reply{display:flex;margin-bottom:0.15rem;align-items:center;color:#b5b6b8;font-size:0.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.chatlog__reply-avatar{width:16px;height:16px;margin-right:0.25rem;border-radius:50%}.chatlog__reply-author{margin-right:0.3rem;font-weight:600}.chatlog__reply-content{overflow:hidden;text-overflow:ellipsis}.chatlog__reply-link{cursor:pointer}.chatlog__reply-link *{display:inline;pointer-events:none}.chatlog__reply-link .chatlog__markdown-quote{display:inline}.chatlog__reply-link .chatlog__markdown-pre{display:inline}.chatlog__reply-link:hover{color:#ffffff}.chatlog__reply-link:hover *:not(.chatlog__markdown-spoiler){color:inherit}.chatlog__reply-edited-timestamp{margin-left:0.25rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__forwarded{display:flex;flex-direction:column;margin-bottom:0.15rem;padding:0.5rem;border-left:4px solid #4f545c;border-radius:4px;background-color:rgba(46,48,54,0.3)}.chatlog__forwarded-header{display:flex;align-items:center;margin-bottom:0.25rem;color:#b5b6b8;font-size:0.75rem;font-weight:600}.chatlog__forwarded-icon{width:16px;height:16px;margin-right:0.25rem}.chatlog__forwarded-content{color:#dcddde;font-size:0.95rem}.chatlog__forwarded-attachments{margin-top:0.3rem}.chatlog__forwarded-attachment{max-width:300px;max-height:200px;border-radius:3px}.chatlog__forwarded-timestamp{margin-top:0.25rem;color:#a3a6aa;font-size:0.75rem}.chatlog__system-notification-icon{width:18px;height:18px}.chatlog__system-notification-author{font-weight:500;color:#ffffff}.chatlog__system-notification-content{color:#96989d}.chatlog__system-notification-link{font-weight:500;color:#ffffff}.chatlog__system-notification-timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__system-notification-timestamp a{color:inherit}.chatlog__header{margin-bottom:0.1rem}.chatlog__author{font-weight:500;color:#ffffff}.chatlog__author-tag{position:relative;top:-0.1rem;margin-left:0.3rem;padding:0.05rem 0.3rem;border-radius:3px;background-color:#5865F2;color:#ffffff;font-size:0.625rem;font-weight:500;line-height:1.3}.chatlog__timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__timestamp a{color:inherit}.chatlog__content{padding-right:1rem;font-size:0.95rem;word-wrap:break-word}.chatlog__edited-timestamp{margin-left:0.15rem;color:#a3a6aa;font-size:0.75rem;font-weight:500}.chatlog__attachment{position:relative;width:fit-content;margin-top:0.3rem;border-radius:3px;overflow:hidden}.chatlog__attachment--hidden{cursor:pointer;box-shadow:0 0 1px 1px rgba(0,0,0,0.1)}.chatlog__attachment--hidden *{pointer-events:none}.chatlog__attachment-spoiler-caption{display:none;position:absolute;left:50%;top:50%;z-index:999;padding:0.4rem 0.8rem;border-radius:20px;transform:translate(-50%,-50%);background-color:rgba(0,0,0,0.9);color:#dcddde;font-size:0.9rem;font-weight:600;letter-spacing:0.05rem}.chatlog__attachment--hidden .chatlog__attachment-spoiler-caption{display:block}.chatlog__attachment--hidden:hover .chatlog__attachment-spoiler-caption{color:#fff}.chatlog__attachment-media{max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__attachment--hidden .chatlog__attachment-media{filter:blur(44px)}.chatlog__attachment-generic{max-width:520px;width:100%;height:40px;padding:10px;border:1px solid #292b2f;border-radius:3px;background-color:#2f3136;overflow:hidden}.chatlog__attachment--hidden .chatlog__attachment-generic{filter:blur(44px)}.chatlog__attachment-generic-icon{float:left;width:30px;height:100%;margin-right:10px}.chatlog__attachment-generic-size{color:#72767d;font-size:12px}.chatlog__attachment-generic-name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.chatlog__embed{display:flex;margin-top:0.3rem;max-width:520px}.chatlog__embed-color-pill{flex-shrink:0;width:0.25rem;border-top-left-radius:3px;border-bottom-left-radius:3px}.chatlog__embed-color-pill--default{background-color:#202225}.chatlog__embed-content-container{display:flex;flex-direction:column;padding:0.5rem 0.6rem;border:1px solid rgba(46,48,54,0.6);border-top-right-radius:3px;border-bottom-right-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-content{display:flex;width:100%}.chatlog__embed-text{flex:1}.chatlog__embed-author-container{display:flex;margin-bottom:0.5rem;align-items:center}.chatlog__embed-author-icon{width:20px;height:20px;margin-right:0.5rem;border-radius:50%}.chatlog__embed-author{color:#ffffff;font-size:0.875rem;font-weight:600;direction:ltr;unicode-bidi:bidi-override}.chatlog__embed-author-link{color:#ffffff}.chatlog__embed-title{margin-bottom:0.5rem;color:#ffffff;font-size:0.875rem;font-weight:600}.chatlog__embed-description{color:#dcddde;font-weight:500;font-size:0.85rem}.chatlog__embed-fields{display:flex;flex-wrap:wrap;gap:0 0.5rem}.chatlog__embed-field{flex:0;min-width:100%;max-width:506px;padding-top:0.6rem;font-size:0.875rem}.chatlog__embed-field--inline{flex:1;flex-basis:auto;min-width:50px}.chatlog__embed-field-name{margin-bottom:0.2rem;color:#ffffff;font-weight:600}.chatlog__embed-field-value{color:#dcddde;font-weight:500}.chatlog__embed-thumbnail{flex:0;max-width:80px;max-height:80px;margin-left:1.2rem;border-radius:3px}.chatlog__embed-images{display:grid;margin-top:0.6rem;grid-template-columns:repeat(2,1fr);gap:0.25rem}.chatlog__embed-images--single{display:block}.chatlog__embed-image{object-fit:cover;object-position:center;max-width:500px;max-height:400px;width:100%;height:100%;border-radius:3px}.chatlog__embed-footer{margin-top:0.6rem;color:#dcddde}.chatlog__embed-footer-icon{width:20px;height:20px;margin-right:0.2rem;border-radius:50%;vertical-align:middle}.chatlog__embed-footer-text{vertical-align:middle;font-size:0.75rem;font-weight:500}.chatlog__embed-invite-container{min-width:320px;padding:0.6rem 0.7rem;border:1px solid rgba(46,48,54,0.6);border-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-invite-title{margin:0 0 0.8rem 0;color:#b9bbbe;font-size:0.75rem;font-weight:700;text-transform:uppercase}.chatlog__embed-invite{display:flex}.chatlog__embed-invite-guild-icon{width:50px;height:50px;border-radius:0.85rem}.chatlog__embed-invite-info{margin-left:1rem}.chatlog__embed-invite-guild-name{color:#ffffff;font-weight:600}.chatlog__embed-invite-guild-name a{color:inherit}.chatlog__embed-invite-channel-icon{width:18px;height:18px;vertical-align:bottom}.chatlog__embed-invite-channel-name{font-size:0.9rem;font-weight:600}.chatlog__embed-generic-image{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-video{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-gifv{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-spotify{border:0}.chatlog__embed-twitch{border:0}.chatlog__embed-youtube-container{margin-top:0.6rem}.chatlog__embed-youtube-thumbnail{max-width:400px;max-height:225px;border-radius:3px;cursor:pointer}.chatlog__sticker{width:180px;height:180px}.chatlog__sticker--media{max-width:100%;max-height:100%}.chatlog__reactions{display:flex}.chatlog__reaction{display:flex;margin:0.35rem 0.1rem 0.1rem 0;padding:0.125rem 0.375rem;border:1px solid transparent;border-radius:8px;background-color:#2f3136;align-items:center}.chatlog__reaction:hover{border:1px solid hsla(0,0%,100%,.2);background-color:transparent}.chatlog__reaction-count{min-width:9px;margin-left:0.35rem;color:#b9bbbe;font-size:0.875rem}.chatlog__reaction:hover .chatlog__reaction-count{color:#dcddde}.chatlog__markdown{max-width:100%;line-height:1.3;overflow-wrap:break-word}.chatlog__markdown h1{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.5rem;line-height:1}.chatlog__markdown h2{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.25rem;line-height:1}.chatlog__markdown h3{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1rem;line-height:1}.chatlog__markdown h1:first-child,h2:first-child,h3:first-child{margin-top:0.5rem}.chatlog__markdown ul,ol{margin:0 0 0 1rem;padding:0}.chatlog__markdown-preserve{white-space:pre-wrap}.chatlog__markdown-spoiler{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__markdown-spoiler--hidden{cursor:pointer;background-color:#202225;color:rgba(0,0,0,0)}.chatlog__markdown-spoiler--hidden:hover{background-color:rgba(32,34,37,0.8)}.chatlog__markdown-spoiler--hidden::selection{color:rgba(0,0,0,0)}.chatlog__markdown-quote{display:flex;margin:0.05rem 0}.chatlog__markdown-quote-border{margin-right:0.5rem;border:2px solid #4f545c;border-radius:3px}.chatlog__markdown-pre{background-color:#2f3136;font-family:"Consolas","Courier New",Courier,monospace;font-size:0.85rem;text-decoration:inherit}.chatlog__markdown-pre--multiline{display:block;margin-top:0.25rem;padding:0.5rem;border:2px solid #282b30;border-radius:5px;color:#b9bbbe}.chatlog__markdown-pre--multiline.hljs{background-color:#2f3136;color:#b9bbbe}.chatlog__markdown-pre--inline{display:inline-block;padding:2px;border-radius:3px}.chatlog__markdown-mention{border-radius:3px;padding:0 2px;background-color:rgba(88,101,242,.3);color:#dee0fc;font-weight:500}.chatlog__markdown-mention:hover{background-color:#5865f2;color:#ffffff}.chatlog__markdown-timestamp{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__emoji{width:1.325rem;height:1.325rem;margin:0 0.06rem;vertical-align:-0.4rem}.chatlog__emoji--small{width:1rem;height:1rem}.chatlog__emoji--large{width:2.8rem;height:2.8rem}.postamble{padding:1.25rem}.postamble__entry{color:#ffffff}</style><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/solarized-dark.min.css><script src=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__markdown-pre--multiline').forEach(e=>hljs.highlightBlock(e));});</script><script src=https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.8.1/lottie.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__sticker--media[data-source]').forEach(e=>{const anim=lottie.loadAnimation({container:e,renderer:'svg',loop:true,autoplay:true,path:e.getAttribute('data-source')});anim.addEventListener('data_failed',()=>e.innerHTML='<strong>[Sticker cannot be rendered]</strong>');});});</script><script>function scrollToMessage(event,id){const element=document.getElementById('chatlog__message-container-'+id);if(!element)
+return;event.preventDefault();element.classList.add('chatlog__message-container--highlighted');window.scrollTo({top:element.getBoundingClientRect().top-document.body.getBoundingClientRect().top-(window.innerHeight/2),behavior:'smooth'});window.setTimeout(()=>element.classList.remove('chatlog__message-container--highlighted'),2000);}
+function showSpoiler(event,element){if(!element)
+return;if(element.classList.contains('chatlog__attachment--hidden')){event.preventDefault();element.classList.remove('chatlog__attachment--hidden');}
+if(element.classList.contains('chatlog__markdown-spoiler--hidden')){event.preventDefault();element.classList.remove('chatlog__markdown-spoiler--hidden');}}</script><svg style=display:none xmlns=http://www.w3.org/2000/svg><defs><symbol id=attachment-icon viewBox="0 0 720 960"><path fill=#f4f5fb d=M50,935a25,25,0,0,1-25-25V50A25,25,0,0,1,50,25H519.6L695,201.32V910a25,25,0,0,1-25,25Z /><path fill=#7789c4 d=M509.21,50,670,211.63V910H50V50H509.21M530,0H50A50,50,0,0,0,0,50V910a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50h0V191Z /><path fill=#f4f5fb d=M530,215a25,25,0,0,1-25-25V50a25,25,0,0,1,16.23-23.41L693.41,198.77A25,25,0,0,1,670,215Z /><path fill=#7789c4 d=M530,70.71,649.29,190H530V70.71M530,0a50,50,0,0,0-50,50V190a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50Z /></symbol><symbol id=join-icon viewBox="0 0 18 18"><path fill=#3ba55c d="m0 8h14.2l-3.6-3.6 1.4-1.4 6 6-6 6-1.4-1.4 3.6-3.6h-14.2" /></symbol><symbol id=leave-icon viewBox="0 0 18 18"><path fill=#ed4245 d="m3.8 8 3.6-3.6-1.4-1.4-6 6 6 6 1.4-1.4-3.6-3.6h14.2v-2" /></symbol><symbol id=call-icon viewBox="0 0 18 18"><path fill=#3ba55c fill-rule=evenodd d="M17.7163041 15.36645368c-.0190957.02699568-1.9039523 2.6680735-2.9957762 2.63320406-3.0676659-.09785935-6.6733809-3.07188394-9.15694343-5.548738C3.08002193 9.9740657.09772497 6.3791404 0 3.3061316v-.024746C0 2.2060575 2.61386252.3152347 2.64082114.2972376c.7110335-.4971705 1.4917101-.3149497 1.80959713.1372281.19320342.2744561 2.19712724 3.2811005 2.42290565 3.6489167.09884826.1608492.14714912.3554431.14714912.5702838 0 .2744561-.07975258.5770327-.23701117.8751101-.1527655.2902036-.65262318 1.1664385-.89862055 1.594995.2673396.3768148.94804468 1.26429792 2.351016 2.66357424 1.39173858 1.39027775 2.28923588 2.07641807 2.67002628 2.34187563.4302146-.2452108 1.3086162-.74238132 1.5972981-.89423205.5447887-.28682915 1.0907006-.31944893 1.4568885-.08661115.3459689.2182151 3.3383754 2.21027167 3.6225641 2.41611376.2695862.19234426.4144887.5399137.4144887.91672846 0 .2969525-.089862.61190215-.2808189.88523346" /></symbol><symbol id=pencil-icon viewBox="0 0 18 18"><path fill=#99aab5 d="m0 14.25v3.75h3.75l11.06-11.06-3.75-3.75zm17.71-10.21c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75z" /></symbol><symbol id=pin-icon viewBox="0 0 18 18"><path fill=#b9bbbe d="m16.908 8.39684-8.29587-8.295827-1.18584 1.184157 1.18584 1.18584-4.14834 4.1475v.00167l-1.18583-1.18583-1.185 1.18583 3.55583 3.55502-4.740831 4.74 1.185001 1.185 4.74083-4.74 3.55581 3.555 1.185-1.185-1.185-1.185 4.1475-4.14836h.0009l1.185 1.185z" /></symbol><symbol id=channel-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.88657 21C5.57547 21 5.3399 20.7189 5.39427 20.4126L6.00001 17H2.59511C2.28449 17 2.04905 16.7198 2.10259 16.4138L2.27759 15.4138C2.31946 15.1746 2.52722 15 2.77011 15H6.35001L7.41001 9H4.00511C3.69449 9 3.45905 8.71977 3.51259 8.41381L3.68759 7.41381C3.72946 7.17456 3.93722 7 4.18011 7H7.76001L8.39677 3.41262C8.43914 3.17391 8.64664 3 8.88907 3H9.87344C10.1845 3 10.4201 3.28107 10.3657 3.58738L9.76001 7H15.76L16.3968 3.41262C16.4391 3.17391 16.6466 3 16.8891 3H17.8734C18.1845 3 18.4201 3.28107 18.3657 3.58738L17.76 7H21.1649C21.4755 7 21.711 7.28023 21.6574 7.58619L21.4824 8.58619C21.4406 8.82544 21.2328 9 20.9899 9H17.41L16.35 15H19.7549C20.0655 15 20.301 15.2802 20.2474 15.5862L20.0724 16.5862C20.0306 16.8254 19.8228 17 19.5799 17H16L15.3632 20.5874C15.3209 20.8261 15.1134 21 14.8709 21H13.8866C13.5755 21 13.3399 20.7189 13.3943 20.4126L14 17H8.00001L7.36325 20.5874C7.32088 20.8261 7.11337 21 6.87094 21H5.88657ZM9.41045 9L8.35045 15H14.3504L15.4104 9H9.41045Z" /></symbol><symbol id=thread-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.43309 21C5.35842 21 5.30189 20.9325 5.31494 20.859L5.99991 17H2.14274C2.06819 17 2.01168 16.9327 2.02453 16.8593L2.33253 15.0993C2.34258 15.0419 2.39244 15 2.45074 15H6.34991L7.40991 9H3.55274C3.47819 9 3.42168 8.93274 3.43453 8.85931L3.74253 7.09931C3.75258 7.04189 3.80244 7 3.86074 7H7.75991L8.45234 3.09903C8.46251 3.04174 8.51231 3 8.57049 3H10.3267C10.4014 3 10.4579 3.06746 10.4449 3.14097L9.75991 7H15.7599L16.4523 3.09903C16.4625 3.04174 16.5123 3 16.5705 3H18.3267C18.4014 3 18.4579 3.06746 18.4449 3.14097L17.7599 7H21.6171C21.6916 7 21.7481 7.06725 21.7353 7.14069L21.4273 8.90069C21.4172 8.95811 21.3674 9 21.3091 9H17.4099L17.0495 11.04H15.05L15.4104 9H9.41035L8.35035 15H10.5599V17H7.99991L7.30749 20.901C7.29732 20.9583 7.24752 21 7.18934 21H5.43309Z" /><path fill=#b9bbbe d="M13.4399 12.96C12.9097 12.96 12.4799 13.3898 12.4799 13.92V20.2213C12.4799 20.7515 12.9097 21.1813 13.4399 21.1813H14.3999C14.5325 21.1813 14.6399 21.2887 14.6399 21.4213V23.4597C14.6399 23.6677 14.8865 23.7773 15.0408 23.6378L17.4858 21.4289C17.6622 21.2695 17.8916 21.1813 18.1294 21.1813H22.5599C23.0901 21.1813 23.5199 20.7515 23.5199 20.2213V13.92C23.5199 13.3898 23.0901 12.96 22.5599 12.96H13.4399Z" /></symbol><symbol id=forward-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M13 4L21 12L13 20V15C8 15 4 17 1 22C2 16 6 10 13 9V4Z" /></symbol></defs></svg><body><div class=preamble><div class=preamble__guild-icon-container><img class=preamble__guild-icon src="https://cdn.discordapp.com/icons/1481188394272030763/c4d908e6cbe82d256e9c26abe2eb4ded.png?size=512" alt="Guild icon" loading=lazy></div><div class=preamble__entries-container><div class=preamble__entry>亀鯖🐢</div><div class=preamble__entry>----------✍text✍---------- / 文面喧嘩⚔️ / 伊崎VS弾丸ボーイ</div></div></div>
+<div class="chatlog">
+
+<div class=chatlog__message-group><div id=chatlog__message-container-1515731594051195083 class=chatlog__message-container data-message-id=1515731594051195083><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月14日 23:56"><a href=#chatlog__message-container-1515731594051195083>2026/06/14 23:56</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>かるーくやります</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515745689198526484 class=chatlog__message-container data-message-id=1515745689198526484><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=sex_flex>弾丸ボーイ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1515731594051195083')"> かるーくやります </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月15日 0:52"><a href=#chatlog__message-container-1515745689198526484>2026/06/15 0:52</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>はい</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515745802507522230 class=chatlog__message-container data-message-id=1515745802507522230><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1515745689198526484')"> はい </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月15日 0:52"><a href=#chatlog__message-container-1515745802507522230>2026/06/15 0:52</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ガッシリやりみゃーす</span></div></div></div></div><div id=chatlog__message-container-1515745821881008250 class=chatlog__message-container data-message-id=1515745821881008250><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月15日 0:52">0:52</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>こいよ、ザコ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515765946239942656 class=chatlog__message-container data-message-id=1515765946239942656><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月15日 2:12"><a href=#chatlog__message-container-1515765946239942656>2026/06/15 2:12</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>うす、よろしく</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515818126502002849 class=chatlog__message-container data-message-id=1515818126502002849><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月15日 5:40"><a href=#chatlog__message-container-1515818126502002849>2026/06/15 5:40</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>さあて文でも描くかあ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515820486825738382 class=chatlog__message-container data-message-id=1515820486825738382><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月15日 5:49"><a href=#chatlog__message-container-1515820486825738382>2026/06/15 5:49</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>今日はとりわけコンディションが良い男です。
+どうも、いやあ、弾丸さんどーも！お久しぶりですね。「気軽に対戦できる場所」の匂いを嗅ぎつけ聞きつけフラッと舞いにきました。よろしくお願いします
+
+にしても久しぶりだな。前回オレが勝ったけど、今回はオレに勝てるのかな？
+
+あ、もちろんこれは挨拶みたいなものです。一応言っておきますが、別に過去の勝敗を盾に無条件でイキり散らかしたいわけじゃありません！
+
+ただ、前回の結果がねえ、まあ結果なのでね。再戦となればどうしても気になってしまうじゃないですか。
+今回こそリベンジを果たすのか、それともまた返り討ちにされるのか。
+
+そんな感じのワクワクを胸にやってきました。
+
+カヅより強いんだっけかー？まあ勝ち負けの判定基準については人によって見解が違うでしょうし、そもそも何をもって強いとするかも人それぞれでしょう。ですが少なくとも、実際にやり合わなければ何も始まらないという点だけは共通しているように思います。
+ということでよろしくー！</span> <span class=chatlog__edited-timestamp title="2026年6月15日 6:01">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515824654596444310 class=chatlog__message-container data-message-id=1515824654596444310><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月15日 6:06"><a href=#chatlog__message-container-1515824654596444310>2026/06/15 6:06</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あそうだ。
+ひとつオマエに投げたいことがあったんだw
+ーーーーーーーーーーーーー
+「才能がない」という言葉がある。
+
+才能がない　の意味
+
+一般的には生まれ持った資質や能力が乏しいこと,或い特定の分野に適性がないこと。
+
+では
+
+【評価されている喧嘩師が「自分には才能がない」と言う】
+
+という言い回しは正しいのであろうか？
+普通の人であればこの言い回しに違和感を覚えないかもしれないが,実際には評価を受け結果を出し,レートでも準上層とも置かれ、多くの人間から実力を認められている人物が「才能がない」と言うのは本当に正しい表現なのだろうか？
+
+才能　の意味
+
+生まれつき備わった優れた能力。ある物事を成し遂げる力。
+では,喧嘩師として評価されている人間はこの定義に当てはまらないのだろうか。
+
+実際に結果を出し,周囲から実力を認められて,ランキングや評価という形で能力を認定されている。
+にもかかわらず「才能がない」と言うのであれば,その評価は何によって成立しているのだろうか。
+
+もちろん才能という言葉の定義を厳密に突き詰めれば「もっと上の人間と比べたら自分は劣る」という意味で使われている可能性はある。
+しかし少なくとも、能力を認められている人間が自らを「才能がない側」に分類するのは妙な話にも思える。
+
+また、何処からがどこまでが「才能がある」であるのか
+
+辞書で調べたところ
+
+才能：物事を巧みになしうる生まれつきの能力。
+
+能力：物事を成し遂げることのできる力。
+
+で「才能」と「能力」が結局ぐるぐるとループしてよくわからない。
+
+では例えば喧嘩師Aと喧嘩師Bがいるとする。
+
+Aは高く評価されている。
+Bはそれほど評価されていない。
+
+しかしA本人は「自分には才能がない」と言う。
+これは本当に成立するのだろうか？少なからずとも第三者から見れば,結果を出して評価されている以上は何らかの能力を持っているように見える。
+
+このことから考えると,本人に謙遜や自己評価の低さがあったとしても,「才能がない」という表現は実態と食い違う場合がありそうな気がする。
+然し先述したように、上には上がいるため本人基準では才能がないと感じることもあるだろう。
+では,評価されている喧嘩師が自らを「才能がない」と評する行為は妥当なのだろうか。
+
+むしろ自分自身の価値や実力を不当に低く見積もり,自分で自分を蹴落としているだけなのではないだろうか？
+
+この疑問に対してお答えください。ではどうぞー！</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515828866919174238 class=chatlog__message-container data-message-id=1515828866919174238><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月15日 6:22"><a href=#chatlog__message-container-1515828866919174238>2026/06/15 6:22</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>さあて、色んな論点投下していくよーん。
+
+【評価されている喧嘩師が「自分には才能がない」と言うのは妥当なのか】
+
+結果も評価も伴っていない人間であれば,それは文字通り才能がないという話になるだろう・・・
+しかし,実際に喧嘩師として評価され,多くの相手と戦い,一定以上の実績を残している人間であれば,それを才能がないと断じるのは難しいとオレは投下する。
+
+【評価されている喧嘩師が自分を才能なし側に置くのは妥当であるのか】
+
+妥当ではないですよね？^^
+本人がどれだけ上を見ていようと,周囲から能力を認められているという事実は消えないのである。
+評価されているということは,それだけの成果や実力を示してきたということ,
+
+才能云々を言うなら,まずその評価を成立させている能力について説明しなければな,？^^
+「才能がない」と言うなら,今まで受けてきた評価は何だったのかという話になるな？^^
+はたまた,どこまでが「才能がある」でどこからが「才能がない」なのか,数値化できます？ﾌﾟﾌﾟ｡
+＜出来ません＞人によって基準も違うし比較対象も違う^^
+
+明確な線引きはできない,そして「才能がない」というからには,それ相応に能力や結果が欠けていて然るべきはず,なのだ,
+然し評価されている喧嘩師ことオマエのブランディングを見てみると,鬼瀬や霧雨やニア,,,最初と最後のはチーっと弱いけど,それでもOCの強者と喚ばれる彼等には勝ててる。
+もって少なくともその条件に当て嵌るとも思えないんだが・・・？
+
+いやいやァwパイセーンッ
+ちょっと勘弁してくださいよォw
+
+弾丸「オレ、あまつの1個下<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128526;"
+    title="sunglasses"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f60e.svg">」＜数日前の弾丸＞
+
+いやいやァ、こんなに自分の実力についてカヅ戦に於いても他面に置いても己のお高い位置を布教材料として置いていたのにさあ・・・？
+今更どーいった風の吹き回しよッ？w
+弾丸「オレ、才能ないし、負けたヤツゴミ」＜今の弾丸＞
+さあ・・四の五もここまで・・
+シンキングタイムでも始めよっかｯ!?さーて！よーいどんっ始まりっ！w</span> <span class=chatlog__edited-timestamp title="2026年6月15日 6:32">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1515986960286486618 class=chatlog__message-container data-message-id=1515986960286486618><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月15日 16:50"><a href=#chatlog__message-container-1515986960286486618>2026/06/15 16:50</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="⬆️"
+    title="arrow_up"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2b06.svg">長ったらしいが、要約するとこう。
+
+誇れ、お前は強い。</span></div><div class=chatlog__attachment><a href="https://cdn.discordapp.com/attachments/1515731594051195083/1515986960034824265/IMG_1854.png?ex=6a3e2f60&amp;is=6a3cdde0&amp;hm=ce1a05d6763cf4c804a84119a5f7bef48c450c873857fcdeb066ae515a38bba2&amp;"> <img class=chatlog__attachment-media src="https://cdn.discordapp.com/attachments/1515731594051195083/1515986960034824265/IMG_1854.png?ex=6a3e2f60&amp;is=6a3cdde0&amp;hm=ce1a05d6763cf4c804a84119a5f7bef48c450c873857fcdeb066ae515a38bba2&amp;" alt="Image attachment" title="Image: IMG_1854.png (164.25 KB)" loading=lazy> </a></div></div></div></div><div id=chatlog__message-container-1515987017044066384 class=chatlog__message-container data-message-id=1515987017044066384><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月15日 16:51">16:51</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>というわけで、どうも、喧嘩界隈の指折りの強者である「弾丸ボーイ」です。
+なんていう死亡フラグを立てるつもりはサラサラなくて、
+ま〜ぁ現代の文面喧嘩師の中では最強格であろう天才インキャこと伊崎氏との対戦ということで、出し惜しみは一切無しのガチンコフルパワーで戦おうって感じデスネ。
+俺と伊崎の比較は何処ぞでチラホラ見たんだが下馬評ではやはり俺が不利らしいね。
+その背景には伊崎が半年前に俺に勝利したことが挙げられるのかな？
+そこら辺についての造詣は浅薄だが、まぁ、俺はこの半年間でメキメキと実力をつけたんですわ。
+俺の格上(らしいw)カス共もドカドカ薙ぎ倒し、準上層の座にまで上り詰めた。
+下馬評はどうだか知らないが、これまで同様、ひっくり返して見せるよ。
+
+さて、長ったらしい前置きはここまでにして、サクサクとレスバに着手しましゅか！
+まず一つ、伊崎君、君が長々と書き連ねてくれた上記のレスについて論理的攻防を展開するつもりは、、ないw
+長々と書いてもらったのに悪いね？
+だがそもそも、お前が前述に於いて着手してんのって「雑談」に於ける俺の
+発言だよな？理非も、論理的整合も問われることは概ね無いであろう場の俺の行動について、理非だの論理的整合を突き詰めて、間違いだのなんだの騒ぎ立てんのは、ど〜〜うも、みみっちい様に見受けられてね？
+いや、お前ともあろう強者が、相手の無防備な所をわざわざ探して、それを
+レスバに於ける論題に用いることで優位を築こうなんていうトンデモ卑劣番外戦術カマそうとしてたなんて思わないけど、わっざわざ、スレ立ててフラットな場を用意したにも関わらず、そんなつまんない話題持ち出されたら、、ねぇ？
+流石に、俺はお前の土俵でお前と戦おうと思うほどお前をみくびってないし
+驕ってもいないので、お前の
+「質問に答えてくださーいw」
+みたいな、チンケな口車に乗せられるつもりはないです。おちゅかれ。
+今回は徹底的に、クレバーに、後手に回る立ち回りをしていこうかなと。
+
+と思ったけど少々俺も納得いかない点があったのでそこについてのみ説明しよっか。
+
+まず、俺の自己評価についてだけど、本音、建前、謙遜、それら要素の介在をお前は想定してねーの？
+別にここについて論じ合うつもりは皆無なので、上記の要素の存在だけ示唆してトンズラしましょうかね、w
+
+つーわけで、かかっこいやクサイザキ！w</span></div><div class=chatlog__reactions><div class=chatlog__reaction title=thumbsup><img class="chatlog__emoji chatlog__emoji--small" alt=👍 src=https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44d.svg loading=lazy> <span class=chatlog__reaction-count>1</span></div><div class=chatlog__reaction title=fire><img class="chatlog__emoji chatlog__emoji--small" alt=🔥 src=https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f525.svg loading=lazy> <span class=chatlog__reaction-count>1</span></div></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516078781012512932 class=chatlog__message-container data-message-id=1516078781012512932><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=sex_flex>弾丸ボーイ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1515987017044066384')"> というわけで、どうも、喧嘩界隈の指折りの強者である「弾丸ボーイ」です。
+なんていう死亡フラグを立てるつもりはサラサラなくて、
+ま〜ぁ現代の文面喧嘩師の中では最強格であろう天才インキャこと伊崎氏との対戦ということで、出し惜しみは一切無しのガチンコフルパワーで戦おうって感じデスネ。
+俺と伊崎の比較は何処ぞでチラホラ見たんだが下馬評ではやはり俺が不利らしいね。
+その背景には伊崎が半年前に俺に勝利したことが挙げられるのかな？
+そこら辺についての造詣は浅薄だが、まぁ、俺はこの半年間でメキメキと実力をつけたんですわ。
+俺の格上(らしいw)カス共もドカドカ薙ぎ倒し、準上層の座にまで上り詰めた。
+下馬評はどうだか知らないが、これまで同様、ひっくり返して見せるよ。
+
+さて、長ったらしい前置きはここまでにして、サクサクとレスバに着手しましゅか！
+まず一つ、伊崎君、君が長々と書き連ねてくれた上記のレスについて論理的攻防を展開するつもりは、、ないw
+長々と書いてもらったのに悪いね？
+だがそもそも、お前が前述に於いて着手してんのって「雑談」に於ける俺の
+発言だよな？理非も、論理的整合も問われることは概ね無いであろう場の俺の行動について、理非だの論理的整合を突き詰めて、間違いだのなんだの騒ぎ立てんのは、ど〜〜うも、みみっちい様に見受けられてね？
+いや、お前ともあろう強者が、相手の無防備な所をわざわざ探して、それを
+レスバに於ける論題に用いることで優位を築こうなんていうトンデモ卑劣番外戦術カマそうとしてたなんて思わないけど、わっざわざ、スレ立ててフラットな場を用意したにも関わらず、そんなつまんない話題持ち出されたら、、ねぇ？
+流石に、俺はお前の土俵でお前と戦おうと思うほどお前をみくびってないし
+驕ってもいないので、お前の
+「質問に答えてくださーいw」
+みたいな、チンケな口車に乗せられるつもりはないです。おちゅかれ。
+今回は徹底的に、クレバーに、後手に回る立ち回りをしていこうかなと。
+
+と思ったけど少々俺も納得いかない点があったのでそこについてのみ説明しよっか。
+
+まず、俺の自己評価についてだけど、本音、建前、謙遜、それら要素の介在をお前は想定してねーの？
+別にここについて論じ合うつもりは皆無なので、上記の要素の存在だけ示唆してトンズラしましょうかね、w
+
+つーわけで、かかっこいやクサイザキ！w </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月15日 22:55"><a href=#chatlog__message-container-1516078781012512932>2026/06/15 22:55</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ああwはいはい。
+どもども〜。「真」の現文面界隈指折りの『強者』伊崎です。
+
+※乗じて実力に伴った主張であり,決して死亡フラグではありません。
+
+然し最近は面白いね、ありがたいことに,ここへ来て文字の活気も盛り返してきた。口頭の奴らと肩を並べてレートで競うような泥仕合も増えている。ただ,致命的な問題がある,なにせ蓋を開けてみれば誰も彼も弱すぎるんものだ。新顔は増えて来たのに安堵すると同時に,才もなければ個性もない,オレが文字の深淵に潜りすぎて怪物の域に達してしまったのか？それとも周りが退化してしまったのか。どーも退屈で欠伸が出る常日頃。
+
+然し見て分かる通り,界隈もまた変化の途中にあるだけで,単純な衰退とか終焉で片付けるのは未だ早いようで。
+むしろ流動してる最中に,外側から適当に評価だけ投げてくる奴らが一番状況を見誤るものだ。
+
+だが,最近の空気は少し違う。新進気鋭の粋がった良い若手。
+例えば弾丸ボーイ、そういう連中が,こうもオレに猫背を釣り上げてシっとした姿勢で挑んでくるものだ。
+
+そんなオマエに一言。
+
+<h1>いやいやあ一度負けた相手なら説得力ないっしょぉぉ！？w</h1>
+文面でのブランディングつーのはマジのマジで重大で。
+如何に強かろうと弱かろうと,1度たりとの勝敗がその猛攻振るう喧嘩師の面子に関わる。
+
+それも同時にオレも負けずとこの界隈へ永らく道を開いたものだ。
+半年あれば実力も思考も立ち回りも普通に変わるだろうと同時にオレも進化を遂げたのも事実。
+むしろ変わらない方が可笑しいだろ？な〜に半年やったから勝てんだろ〜だ,覆す〜だ,
+オマエと同じように現在進行形でコッチもコッチで武闘派の前線張ってやってんだ,
+
+ということでやり合おうぜ。
+レートだのアイツは喧嘩見たけど弱いだの,やっぱ実際にやった方が手っ取り早い。
+
+そして弾丸ボーイ,オレに敗けたおとこ,
+
+通り名はかつてオレという壁の前に手も足も出ず絶望を噛み締めたBOYくん。
+オイオイ,ずいぶんとの大盤振る舞いじゃねーかw
+今ならオレを越えられるかもしれない。そう思うだけでも欠伸を懲らしめたオレも冷めきった血が沸き立ってくる。
+
+燻ってたオレの胸に,ようやく小さな火が灯った。今はまだ,指先を血で濡らせば消える蝋燭の灯火にすぎねえ。傍にはそんなオレに綺麗に勝とうだなんて思わないよな？
+さあ、来いよ。そのドス黒い執念で,この火種をオレの五臓六腑すべてを焼き尽くす奈落の業火へ狂わせてみせろ。
+
+そこの弾丸とやらを神輿にして担いでる信者ども。それから,そいつをただ煙たがって遠巻きに見てるだけの腰抜けども。全員ひれ伏して,しかと目ん玉に焼き付けろ。
+今から、その偉そうな「弾丸ボーイ」のメッキを剥ぎ取り、骨と肉に切り分ける必衰の解体ショーを始めてござわせます。特等席で震えて眠りな。
+
+ではよろしくお願いします。</span> <span class=chatlog__edited-timestamp title="2026年6月15日 23:00">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516097734900453637 class=chatlog__message-container data-message-id=1516097734900453637><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月16日 0:11"><a href=#chatlog__message-container-1516097734900453637>2026/06/16 0:11</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">※乗じて実力に伴った主張であり,決して死亡フラグではありません。
+</div></div>死亡フラグです。論破。
+
+青々と茂る草木が夏の訪れを知らせる今日
+俺は素晴らしく面白いダジャレを開発してしまった。
+験担ぎと言う訳ではないが、一発カマして、俺の風を吹かせようか。行きます。
+<h1>だいぶ強い、、大仏、、w</h1>ん？ナニナニ？つまらない？寒い？
+そうか、風を吹かせるつもりが、あまりの寒さでオーディエンスの皆様に風邪を引かせてしまったみたいだ。
+というわけで、どうも、弾丸ボーイです。
+こんな喧嘩とは逸脱したことして、道草食ってごめんなさい。思いついたことは、どんどん書きたいので。
+それじゃあ本題にレツゴー。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">オレが文字の深淵に潜りすぎて怪物の域に達してしまったのか？
+</div></div>なんだろうw「陰」でボソボソしてる陰キャなだけじゃないんですか？w
+深淵とか、壮大なこと言わないでください。あなたはただの陰キャです。
+深淵じゃなくて陰ですっw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">だが,最近の空気は少し違う。新進気鋭の粋がった良い若手。例えば弾丸ボーイ
+</div></div>うん、ありがとう。
+陰キャありがとう。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">いやいやあ一度負けた相手なら説得力ないっしょぉぉ！？w
+</div></div>ッフw（暗黒微笑）
+過去に縋ってんなよ、クサイザキ。
+確かに、俺は負けた。だがな？
+今の俺は、負けない。
+指どころか、チンコごとしゃぶってセルフフェラ全裸待機して見てろ。俺というファンタジスタの起こす革命を。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">如何に強かろうと弱かろうと,1度たりとの勝敗がその猛攻振るう喧嘩師の面子に関わる。
+</div></div>うん、確かにな？
+俺も、本当はお前より強いのに、、w
+お前なんかに負けたばっかりに散々な言われようである。トホホ。
+まったく同感ダヨーーー^_^
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">そして弾丸ボーイ,オレに敗けたおとこ
+</div></div>お前に勝った「漢」になるから見とけよw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">通り名はかつてオレという壁の前に手も足も出ず絶望を噛み締めたBOYくん。
+</div></div>そして、腹が出てる肉壁の伊崎君。
+
+※彼の文章があまりにも厨二病すぎたのでカットォ<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="‼️"
+    title="bangbang"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/203c.svg"><img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="✂️"
+    title="scissors"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2702.svg">致します。
+
+うーん？まぁお前のソレを読ませてもらった感想だが〜、え？って感じ。
+俺はカカッテコイヤ<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="‼️"
+    title="bangbang"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/203c.svg">とまで言ったのに、なんか論理的攻防を展開するに足る
+契機も特に見当たらないし、俺のレスの内容フル無視してね？とも思うし
+なんつーか、俺はお前の行動について批判的に捉えてみみっちいだのなんだの
+批評してやったのに、無視はどうなんだよ、って感じ。ディフェンシブに行こうかと思ったけど、気が変わった。いつも通りのアグレッシブな俺本来のスタイルでテメーをボコ殴りして打ち負そうかと思う。
+　
+契機は前の文でも十分落としてやったつもりなんだわ。失望させんなよ？
+
+そんじゃ改めて、カカッテコイヤw</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516101448629227681 class=chatlog__message-container data-message-id=1516101448629227681><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月16日 0:25"><a href=#chatlog__message-container-1516101448629227681>2026/06/16 0:25</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あ、追記。
+散々格上ムーブかましてくれたのはいいけど、俺の突っかかりとも呼べるであろう
+お前の行動に対する批評というモノに驚くほどノータッチなのは何？
+まさか、過去の実績に縋り、格上ムーブかまして、自身のブランディングと評価に依存した薄汚いスカスカの喧嘩するつもりじゃあねぇよな？
+ぶっちゃけ、お前の対戦相手がお前に降参なんてしてるのを見ると、
+対戦相手がお前のブランディング、評価の影響で実態以上にお前が強く見えて、怖気ついてるだけなんじゃあねぇかと思うんだわ。まあ、内容の精査はしてないが、テメーの実態がお父さんスイッチ（笑）並のハリボテポンコツマシーンじゃないかという俺の中での疑念がある。とは言え、流石にどんな手違いがあったとしても、ただのボンクラには成し得ない成果を出してる伊崎君に俺はなんやかんや、期待している。マジで失望させないでくれよな？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516111965578068041 class=chatlog__message-container data-message-id=1516111965578068041><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=sex_flex>弾丸ボーイ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1516101448629227681')"> あ、追記。
+散々格上ムーブかましてくれたのはいいけど、俺の突っかかりとも呼べるであろう
+お前の行動に対する批評というモノに驚くほどノータッチなのは何？
+まさか、過去の実績に縋り、格上ムーブかまして、自身のブランディングと評価に依存した薄汚いスカスカの喧嘩するつもりじゃあねぇよな？
+ぶっちゃけ、お前の対戦相手がお前に降参なんてしてるのを見ると、
+対戦相手がお前のブランディング、評価の影響で実態以上にお前が強く見えて、怖気ついてるだけなんじゃあねぇかと思うんだわ。まあ、内容の精査はしてないが、テメーの実態がお父さんスイッチ（笑）並のハリボテポンコツマシーンじゃないかという俺の中での疑念がある。とは言え、流石にどんな手違いがあったとしても、ただのボンクラには成し得ない成果を出してる伊崎君に俺はなんやかんや、期待している。マジで失望させないでくれよな？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月16日 1:07"><a href=#chatlog__message-container-1516111965578068041>2026/06/16 1:07</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>めんどくせーから,オマエもトンズラと言ってる通りにオレもシャバくさい話になると思って,トンズラしようと褌構えてたんだけど,トンズラさせてくんねーか。
+
+まあいいよ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">「本音、建前、謙遜、それら要素の介在をお前は想定してねーの？」
+</div></div>に対して返すなら、結局それは「発言の評価軸をどこに置くか」の話になるだけだろな。
+
+つまるところ、オマエが言ってるのは「その発言はどのモードで出たかを汲め」という話で、オレが見てるのは「モードに関係なく出力された内容そのものの整合性」というだけの違いになる。
+
+以下引用
+・発言とは状況に応じて意味が変わる「文脈依存の表現」である場合がある
+・ただし評価対象として扱う場合、その文脈は常に保証されるとは限らない
+はいおわり。
+
+辞書的にどうこう以前に,雑談だから免責されるみたいな…とかそーいう話というより「雑談だからこそ文脈依存が強くなる」というだけのおはなし。
+そしてオレが出した視点は結果的に「その場のノリや意図が介在していても、発言内容自体は評価対象になる」ということを指している。
+
+それに対してお前の求めていた見方というものは,文脈理解であったり,意図の補正であったり,発言者の内面解釈であったわけだ。
+が,どうだろうか。
+これらを持ち合わせていても結果的に誤読になることなど往々にしてあるだろう。
+
+そもそも想定してどーすんだ？評価そのものでもないのでオレからすれば知ったこっちゃありませんし、知りません
+つーか、オレは突っかかりがヘタだし、いつも受動的なオレの見せ場として下手ながら話題を提供しただけ。
+
+んなのにこんな意味不な怪文が来ると心底オレもビビるよ。
+
+実例も挙げてみよう。弾丸くんはLINEや喧嘩界隈で「これは本気ではなくノリだ」とされる発言が,後から論点として扱われるケースを知っているか？
+
+ぶっちゃけオマエが本来の言葉の意味とは異なる使い方をしていたとしても,そこまで想起もしてねーよ,それを正しく読み取るなんてのは至難の技なんから,ぶっつけオレの思うこと一通りオレの解釈を勧めただけ,何故そこを取り入ったのかが謎,ズレた認識をしているオマエからすると,オレが変なことを言っているように見えたのだろうが。
+
+さて、ここまでの話を念頭に置いた上で,
+
+立場を再度ハッキリさせておこう。
+・オレは「発言内容そのものを評価対象とする立場」
+・オマエは「発言の背景文脈を優先する立場」
+
+もっても他、この場は喧嘩の場だし,なにせ突っかかりだし、なにを意図して,と考えることあるか？
+さても、鬼の首を取ったような感覚に陥っているだろうところ申し訳ないけど,本件での問題は互いの評価軸が「文脈優先か内容優先か」で違っていただけだ（しかも、お前側は文脈過剰依存）勘違いして先走り汁飛ばしまくる前に、冷静に文章を反芻して理解してみてはいかが でしょうか？</span> <span class=chatlog__edited-timestamp title="2026年6月16日 1:08">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516118404883288125 class=chatlog__message-container data-message-id=1516118404883288125><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月16日 1:33"><a href=#chatlog__message-container-1516118404883288125>2026/06/16 1:33</a></span></div><div class=chatlog__attachment><a href="https://cdn.discordapp.com/attachments/1515731594051195083/1516118404489150566/image0.jpg?ex=6a3e010b&amp;is=6a3caf8b&amp;hm=e33c100da05ab13d5f8c6bff156181c0fabf1de91fc2637cf82b59440c2eba12&amp;"> <img class=chatlog__attachment-media src="https://cdn.discordapp.com/attachments/1515731594051195083/1516118404489150566/image0.jpg?ex=6a3e010b&amp;is=6a3caf8b&amp;hm=e33c100da05ab13d5f8c6bff156181c0fabf1de91fc2637cf82b59440c2eba12&amp;" alt="Image attachment" title="Image: image0.jpg (445.06 KB)" loading=lazy> </a></div></div></div></div><div id=chatlog__message-container-1516118407685341214 class=chatlog__message-container data-message-id=1516118407685341214><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月16日 1:33">1:33</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>おやすみ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516121835408723988 class=chatlog__message-container data-message-id=1516121835408723988><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=sex_flex>弾丸ボーイ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1516118407685341214')"> おやすみ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月16日 1:46"><a href=#chatlog__message-container-1516121835408723988>2026/06/16 1:46</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>しね</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516378770540593184 class=chatlog__message-container data-message-id=1516378770540593184><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月16日 18:47"><a href=#chatlog__message-container-1516378770540593184>2026/06/16 18:47</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">つまるところ、オマエが言ってるのは「その発言はどのモードで出たかを汲め」という話で
+</div></div>あっ、違いみゃす（笑）
+俺の一貫性のない発言内容について、お前が突っついてきたから、前述の要素である
+本音、建前、謙遜というモノがそれら発言に介在する故に一貫性を損なうと
+説明しただけであって、どれが本音で、どれが建前か、なんてレベルの深掘りは
+する必要もないし、求めてないよ。
+　
+伊）発言に一貫性ねぇ！wどういう風の吹き回しだ！w
+
+俺）それらは本音、建前、謙遜が発言に介在することに起因している。
+
+伊）どれが本音で、どれが建前か汲めってか？
+
+いや、俺はお前に、そんなことは求めてないよ？別に、一貫性を欠く理由の説明は
+ソレら要素の示唆のみで処理されてるので、それ以上の深掘りいるのかな？
+なんて思っちゃうねー。
+逆に聞いてみよっか、なんで俺の発言から、どれがどれに該当するか汲め！なんていう発話意図を汲んだのかな？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">・発言とは状況に応じて意味が変わる「文脈依存の表現」である場合がある
+</div></div>まぁ、正しい。
+「お前は強い」と聞くと、褒めているように聞こえるが、皮肉として作用する場合もある、そしてそれらを分つのは文脈であろう。文脈に応じて発言の孕む発話意図が変動するのは至極当然だね。
+で、結局、何が言いたいんだろうね。
+とりあえず読み進めようか。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">・ただし評価対象として扱う場合、その文脈は常に保証されるとは限らない
+</div></div>へぇ？なんで？
+評価って何に於ける評価なのか知らないけど、今回で言うところの整合性、一貫性の
+精査みたいなモンを指示するんですかね？
+当該発言について、それら評価基準を適用する際に当該発言の背景、文脈が排斥されるのは不自然極まりないと思うんだが、どういう場合に、何故、それらが許容されるんだろう。そして今回はそれが許容されるケースに該当するのだろうか。
+説明よろぴくみん^_^
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">「雑談だからこそ文脈依存が強くなる」というだけのおはなし。
+</div></div>え？うん。ダカラナニ？
+俺の発言は、意味が文脈に依存してて、一意なモノではないっつーことだろ？
+そして、今回の場合その傾向がより強いってことだろ？うん？ダカラナニ？
+つまり何が言いたいんだよ、w
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">そしてオレが出した視点は結果的に「その場のノリや意図が介在していても、発言内容自体は評価対象になる」ということを指している。
+</div></div>うん？お前の視点ってのは当該発言について、発言の背景や文脈を排斥して吟味するモノって認識でいいのかな。うん。ダナラナニ。
+それを説明してどうなんの？
+その先が聞きたいなー。
+まぁ、取り敢えず読み進めます。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">それに対してお前の求めていた見方というものは,文脈理解であったり,意図の補正であったり,発言者の内面解釈であったわけだ。
+</div></div>アハイ。突っ込むのも飽きた。
+丁寧な状況説明をありがとう。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">が,どうだろうか。
+これらを持ち合わせていても結果的に誤読になることなど往々にしてあるだろう。
+</div></div>だからなんだよ。
+そもそも、特定の発言に対する解釈なんて、複数存在しうる場合は無理に一意に定める必要なんてないだろ。
+俺の発言に、建前や謙遜が介在する可能性、又、そうではない可能性。どちらもあり得るな、と頷いておいて一体どんな損があるんだ？
+まさか、今書いたそれが、俺の説明した視点、つまりは文脈や背景を文章読解の過程に取り入れる、っていう視点を排斥するに足る理由だとでも言いたいのかな？
+笑わせんな。てか上記のことが図星なら笑えねーよ。舐めてんのか？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">そもそも想定してどーすんだ？評価そのものでもないのでオレからすれば知ったこっちゃありませんし、知りません
+</div></div>こういう人間を、視野が狭い、と呼称します。皆さんは反面教師にしましょう。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">つーか、オレは突っかかりがヘタだし、いつも受動的なオレの見せ場として下手ながら話題を提供しただけ。
+</div></div>※負けた時の保険作りタイム
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">んなのにこんな意味不な怪文が来ると心底オレもビビるよ。
+</div></div>※ネームバリューに依存した雰囲気作りタイム
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">オレの思うこと一通りオレの解釈を勧めただけ,何故そこを取り入ったのかが謎,
+</div></div>前述の通りだが、視野が狭いと見受けられたためである。咎められて当然なモノだとは思うがね。
+特に、お前みたいな評価が高い文面喧嘩師はなw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">さても、鬼の首を取ったような感覚に陥っているだろうところ申し訳ないけど,本件での問題は互いの評価軸が「文脈優先か内容優先か」で違っていただけだ
+</div></div>アホがw
+認識の相違を、価値観の相違で終わりにできたらレスバなんか起こらねーよw
+その価値観、つまりは評価軸の妥当性、論理的整合にすら噛みつきあって
+論じ合うモンだろ？喧嘩ってのは。
+なんかどっちもどっちみたいにして終わらせようとしてない？逃がさねぇよ？</span></div></div></div></div><div id=chatlog__message-container-1516380014034026626 class=chatlog__message-container data-message-id=1516380014034026626><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月16日 18:52">18:52</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="yi02537">@伊崎</span> レス数あとどんくらいにする？
+あと、判定人も決めようか</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516519467285352520 class=chatlog__message-container data-message-id=1516519467285352520><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=sex_flex>弾丸ボーイ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1516378770540593184')"> <div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">つまるところ、オマエが言ってるのは「その発言はどのモードで出たかを汲め」という話で
+</div></div>あっ、違いみゃす（笑）
+俺の一貫性のない発言内容について、お前が突っついてきたから、前述の要素である
+本音、建前、謙遜というモノがそれら発言に介在する故に一貫性を損なうと
+説明しただけであって、どれが本音で、どれが建前か、なんてレベルの深掘りは
+する必要もないし、求めてないよ。
+　
+伊）発言に一貫性ねぇ！wどういう風の吹き回しだ！w
+
+俺）それらは本音、建前、謙遜が発言に介在することに起因している。
+
+伊）どれが本音で、どれが建前か汲めってか？
+
+いや、俺はお前に、そんなことは求めてないよ？別に、一貫性を欠く理由の説明は
+ソレら要素の示唆のみで処理されてるので、それ以上の深掘りいるのかな？
+なんて思っちゃうねー。
+逆に聞いてみよっか、なんで俺の発言から、どれがどれに該当するか汲め！なんていう発話意図を汲んだのかな？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">・発言とは状況に応じて意味が変わる「文脈依存の表現」である場合がある
+</div></div>まぁ、正しい。
+「お前は強い」と聞くと、褒めているように聞こえるが、皮肉として作用する場合もある、そしてそれらを分つのは文脈であろう。文脈に応じて発言の孕む発話意図が変動するのは至極当然だね。
+で、結局、何が言いたいんだろうね。
+とりあえず読み進めようか。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">・ただし評価対象として扱う場合、その文脈は常に保証されるとは限らない
+</div></div>へぇ？なんで？
+評価って何に於ける評価なのか知らないけど、今回で言うところの整合性、一貫性の
+精査みたいなモンを指示するんですかね？
+当該発言について、それら評価基準を適用する際に当該発言の背景、文脈が排斥されるのは不自然極まりないと思うんだが、どういう場合に、何故、それらが許容されるんだろう。そして今回はそれが許容されるケースに該当するのだろうか。
+説明よろぴくみん^_^
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">「雑談だからこそ文脈依存が強くなる」というだけのおはなし。
+</div></div>え？うん。ダカラナニ？
+俺の発言は、意味が文脈に依存してて、一意なモノではないっつーことだろ？
+そして、今回の場合その傾向がより強いってことだろ？うん？ダカラナニ？
+つまり何が言いたいんだよ、w
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">そしてオレが出した視点は結果的に「その場のノリや意図が介在していても、発言内容自体は評価対象になる」ということを指している。
+</div></div>うん？お前の視点ってのは当該発言について、発言の背景や文脈を排斥して吟味するモノって認識でいいのかな。うん。ダナラナニ。
+それを説明してどうなんの？
+その先が聞きたいなー。
+まぁ、取り敢えず読み進めます。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">それに対してお前の求めていた見方というものは,文脈理解であったり,意図の補正であったり,発言者の内面解釈であったわけだ。
+</div></div>アハイ。突っ込むのも飽きた。
+丁寧な状況説明をありがとう。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">が,どうだろうか。
+これらを持ち合わせていても結果的に誤読になることなど往々にしてあるだろう。
+</div></div>だからなんだよ。
+そもそも、特定の発言に対する解釈なんて、複数存在しうる場合は無理に一意に定める必要なんてないだろ。
+俺の発言に、建前や謙遜が介在する可能性、又、そうではない可能性。どちらもあり得るな、と頷いておいて一体どんな損があるんだ？
+まさか、今書いたそれが、俺の説明した視点、つまりは文脈や背景を文章読解の過程に取り入れる、っていう視点を排斥するに足る理由だとでも言いたいのかな？
+笑わせんな。てか上記のことが図星なら笑えねーよ。舐めてんのか？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">そもそも想定してどーすんだ？評価そのものでもないのでオレからすれば知ったこっちゃありませんし、知りません
+</div></div>こういう人間を、視野が狭い、と呼称します。皆さんは反面教師にしましょう。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">つーか、オレは突っかかりがヘタだし、いつも受動的なオレの見せ場として下手ながら話題を提供しただけ。
+</div></div>※負けた時の保険作りタイム
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">んなのにこんな意味不な怪文が来ると心底オレもビビるよ。
+</div></div>※ネームバリューに依存した雰囲気作りタイム
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">オレの思うこと一通りオレの解釈を勧めただけ,何故そこを取り入ったのかが謎,
+</div></div>前述の通りだが、視野が狭いと見受けられたためである。咎められて当然なモノだとは思うがね。
+特に、お前みたいな評価が高い文面喧嘩師はなw
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">さても、鬼の首を取ったような感覚に陥っているだろうところ申し訳ないけど,本件での問題は互いの評価軸が「文脈優先か内容優先か」で違っていただけだ
+</div></div>アホがw
+認識の相違を、価値観の相違で終わりにできたらレスバなんか起こらねーよw
+その価値観、つまりは評価軸の妥当性、論理的整合にすら噛みつきあって
+論じ合うモンだろ？喧嘩ってのは。
+なんかどっちもどっちみたいにして終わらせようとしてない？逃がさねぇよ？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月17日 4:06"><a href=#chatlog__message-container-1516519467285352520>2026/06/17 4:06</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">説明しただけ
+介在することに起因している
+</div></div>オマエが実際そのよう(ただ単に)説明のみ施していたり、介在することに【起因】している要素を提起するだけならオレの先走りだったりするのかもしれないね。
+
+＜対面構図＞
+
+然し,オマエのレベルどうこう以前に質問に対して返しているだけだからな,
+オマエがオレに【〇〇といった要素を想起してないの？(なかったの？)】と言った事が引き金に成り【想起するわけねえだろ】といった主張を質問の返答としてるのがオレの節々なので。
+仮にその点,オマエが別の節々を見て汲んでいたとしても,反論の仕方への差異でしかないし、そう態々『例示』だのは要らないし『違いみゃす』に関しても何なんですか？((オマエの説明や主張の真意に添えてないだけで返答の1種として成り立ってるだろ・・・))
+んでもって【発言に一貫性】がないだのに就いてもオレ、一言も言ってないんだけど,単純に己の評価を棚に上げていた奴が今に鑑みると己の評価を下げたりしてるのは『何故？』といったオレの疑問と共にオレの心境を素に煽りや皮肉混じりに提起しただけ。
+オレ,＜シンキングタイム＞とか言ってなかったけ？誰もオマエの＜自己評価＞だったりといった発言に【一貫性がない】なんて言ってないハズなんだけど,,,独善的解釈が進んでない？大丈夫？俗に浸る早計ってやつですかねえ〜w
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">一貫性を欠く理由〜
+</div></div>ああ,そう。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どれがどれに該当するかなんていう発話意図を汲んだのかな
+</div></div>まじで何を言ってるのかオレもイマイチ掴めないし分からないんだけれども、要はオレが【想起云々】を語ってることに対しての意図についてのことですか？そうだとするならば上記通り。
+他に就いての話なのだとすれば文脈も転々としちゃってるし、ね。分からないというのが今の答え。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">評価ってなにに於ける評価なのか知らないけど
+</div></div>何故この文脈で【一貫性】とやらが出たのか本当に謎だけど・・・
+種を明かすと【文脈が変わると,何を集合として扱っているかの定義自体が変わってしまうリスク】かある,,,です。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">頷いておいて
+</div></div>そこは前後の文脈を見ればわかるけど,これも簡単に種を明かすと・・・
+・雑談に於いての評価も(例え真といった発言でなくとも)往々と下がるリスクがある
+等といったもの,,要は雑談といった展開であろうとも雑談内に於いての【アイツは弱い】例えば『伊崎は弱い』『カヅグヅチは弱い』『のきもちは弱い』又『オレは弱い』といった評価は例え『真』でなくともマイナスとして付随もするし,プラスとも置いてしまう事が可能だよね,ということ。
+んで、本件そこにもって出たのが【妥当なのかどうか】だったわけ。
+んだけど、そういった転々についてはオマエが『しない』といった開示も施し、挙句に触れられてない現状があった事を胸、往々とオレとオマエじゃ差してる点も違った上,何処を点にして捉えるのかで評価も変わるよねと言ってるわけ。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">だから何がいいんだよ
+</div></div>オレが論じていた論(妥当なのかどうか)を把握していないわけ？
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">説明してどーすんの
+</div></div>上記に説明したとおり。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">一意に定める
+</div></div>だなんて言ってないです。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どちらも有り得るなと頷いておいて
+</div></div>オマエの立場に介在した際はそうだよ。
+ただオレの発言時点の真意に基づくならば【評価されてる喧嘩師が己を弱いと言ってること】に対する【妥当性】なんかにオレはまずまず注釈してるわけ。
+オレの『一通り』といった目線とやらは『妥当な判断なのか』又又,そーいった視点なわけ。そんな状況下で,,そっからまた一通りの枠内を広げていた【個人は冗談だったかもしれない】といった解釈まで勧められたから、オレ視点、そこまで想起して何になるのさ？という話なわけなのさ。わかった？
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">視野が狭い
+</div></div>そうなんですか。じゃ
+<strong>店で高級フルーツですと評価されて売られているリンゴが『これはただの普通のリンゴだ』と言うのは妥当か</strong>
+という話と
+<strong>そのリンゴが『俺ただの普通のリンゴだしｗ』と言ったのは冗談かもしれない本当かもしれない</strong>
+こういった視点併せを出来なくば視野が狭いってことっすね、いやあ、オレなんてまだまだだわー。あ、あと因みに言っておくと【文脈を考慮すべき】等といった主張は“解釈論”に基づく話です“評価論”ではないです( ; ; )
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">レスバなんか起こらねえよ
+</div></div>こいつは何言ってんだーーー（ &gt; &lt; ）</span> <span class=chatlog__edited-timestamp title="2026年6月17日 5:03">(edited)</span></div></div></div></div><div id=chatlog__message-container-1516519847444480162 class=chatlog__message-container data-message-id=1516519847444480162><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月17日 4:08">4:08</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="cvsaps">@ぬこ</span> 見てる？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516523148336693268 class=chatlog__message-container data-message-id=1516523148336693268><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1515236815534297100/43a2b6cb9a557da26f77025e5f122e9e.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(155,97,141) title=cvsaps data-user-id=1515236815534297100>ぬこ</span> <span class=chatlog__timestamp title="2026年6月17日 4:21"><a href=#chatlog__message-container-1516523148336693268>2026/06/17 4:21</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>みた！</span></div></div></div></div><div id=chatlog__message-container-1516523238438604830 class=chatlog__message-container data-message-id=1516523238438604830><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月17日 4:21">4:21</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>弾丸ボーイって強い気がしない</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516523437596606515 class=chatlog__message-container data-message-id=1516523437596606515><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1515236815534297100/43a2b6cb9a557da26f77025e5f122e9e.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(155,97,141) title=cvsaps>ぬこ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1516523238438604830')"> 弾丸ボーイって強い気がしない </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月17日 4:22"><a href=#chatlog__message-container-1516523437596606515>2026/06/17 4:22</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>彼は準上層ですよ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516526744906109050 class=chatlog__message-container data-message-id=1516526744906109050><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1515236815534297100/43a2b6cb9a557da26f77025e5f122e9e.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(155,97,141) title=cvsaps data-user-id=1515236815534297100>ぬこ</span> <span class=chatlog__timestamp title="2026年6月17日 4:35"><a href=#chatlog__message-container-1516526744906109050>2026/06/17 4:35</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>これもう内容見たけど、この時点で絶対、伊崎の勝ちな気がする</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516527384076095648 class=chatlog__message-container data-message-id=1516527384076095648><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=sex_flex>弾丸ボーイ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1516380014034026626')"> <span class="chatlog__markdown-mention" title="yi02537">@伊崎</span> レス数あとどんくらいにする？
+あと、判定人も決めようか </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月17日 4:38"><a href=#chatlog__message-container-1516527384076095648>2026/06/17 4:38</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>いやあ、降参して欲しいところだけどな</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516527514930122925 class=chatlog__message-container data-message-id=1516527514930122925><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1515236815534297100/43a2b6cb9a557da26f77025e5f122e9e.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><div class=chatlog__reply-unknown>Original message was deleted or could not be loaded.</div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(155,97,141) title=cvsaps data-user-id=1515236815534297100>ぬこ</span> <span class=chatlog__timestamp title="2026年6月17日 4:38"><a href=#chatlog__message-container-1516527514930122925>2026/06/17 4:38</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ね！</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516529911597236395 class=chatlog__message-container data-message-id=1516529911597236395><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月17日 4:48"><a href=#chatlog__message-container-1516529911597236395>2026/06/17 4:48</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">本音、建前、謙遜、それら要素の介在をお前は想定してねーの？
+</div></div><img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="⬇️"
+    title="arrow_down"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2b07.svg">オレが質問に対して返答してみたら。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">いや、俺はお前に、そんなことは求めてないよ？</div></div></span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516530458521899090 class=chatlog__message-container data-message-id=1516530458521899090><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src=https://cdn.discordapp.com/embed/avatars/4.png alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(0,141,91) title=aka05060 data-user-id=1497587245832470549>main</span> <span class=chatlog__timestamp title="2026年6月17日 4:50"><a href=#chatlog__message-container-1516530458521899090>2026/06/17 4:50</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>これ普通に伊崎の勝ちだと思う</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516531026371940556 class=chatlog__message-container data-message-id=1516531026371940556><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src=https://cdn.discordapp.com/embed/avatars/4.png alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(0,141,91) title=aka05060>main</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1516530458521899090')"> これ普通に伊崎の勝ちだと思う </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月17日 4:52"><a href=#chatlog__message-container-1516531026371940556>2026/06/17 4:52</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>シズちゃんとどうよ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1516533049268113469 class=chatlog__message-container data-message-id=1516533049268113469><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月17日 5:00"><a href=#chatlog__message-container-1516533049268113469>2026/06/17 5:00</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="aka05060">@main</span> シズさんとはどうなのさ？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518277634717388924 class=chatlog__message-container data-message-id=1518277634717388924><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月22日 0:33"><a href=#chatlog__message-container-1518277634717388924>2026/06/22 0:33</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>書くかー</span></div></div></div></div><div id=chatlog__message-container-1518277666040578079 class=chatlog__message-container data-message-id=1518277666040578079><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 0:33">0:33</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>最近立て込んでてなんもできんかったわ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518291323881390235 class=chatlog__message-container data-message-id=1518291323881390235><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月22日 1:27"><a href=#chatlog__message-container-1518291323881390235>2026/06/22 1:27</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>俺のことが大大大嫌いでお前のこと大大大好きな肉便器と、もう1人よくわかんねー
+俺のこと毛嫌いしてるクソ雑魚チキン野郎に、伊崎の勝ちだ！なんて言われても
+俺は負けてないつもりだし勝ってるつもりだし、勝つつもりなので。
+降参するつもりは、ハナクソ程度の微塵なモノさえないです。
+伊崎のレスから始まったし、なんかここら辺で切り上げたそうなので
+俺のレスで終わりでもいいのかな？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">オレの先走りだったりするのかもしれないね。
+</div></div>はい、先走りです完全に。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">然し,オマエのレベルどうこう以前に質問に対して返しているだけだからな
+</div></div>必要ないことをダラダラ書き連ねて的外れだ！誤読だ！って咎められてるだけだろ。
+返してる「だけ」ってのは、どうも違和感を感じる表現だなぁ。
+
+伊崎）俺の発言内容のブレを指摘
+
+俺）本音と建前と謙遜ってモノの存在を想定してないの？
+
+伊崎）どれが本音で、建前で、謙遜か、汲めってか⁉︎
+
+別に、発言内容のブレは、本音と建前と謙遜が入り混じってるから、で充分に説明できているわけで、どれが本音で〜なんてモノを考える必要はない。
+それに、俺はそんなことを伊崎に考えろなんて求めてもいない。
+なにを早とちりして、喚き散らしてんだよって感じ、なんか、さも当たり前のように
+開き直るのはやめようか。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">んでもって【発言に一貫性】がないだのに就いてもオレ、一言も言ってないんだけど
+</div></div>全く予想通りの反論で助かるネ。
+確かに「直接的な」表現は無かったね？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">単純に己の評価を棚に上げていた奴が今に鑑みると己の評価を下げたりしてるのは『何故？』といったオレの疑問と共にオレの心境を素に煽りや皮肉混じりに提起しただけ。
+</div></div>一貫性がねぇ！ってことを言い換えただけじゃねーか、お前の身内の目は節穴？
+それが「一貫性の欠落」の指摘として作用してんじゃんって話なんだわ。
+まず大前提、一貫とは
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">一つの方針・方法・態度で、始めから終わりまでつらぬき通すこと。
+</div></div>と、定義されてるらしいね。
+勝利宣言していいかな？もう。
+自身に対して「高い評価」を行ったり
+「低い評価」を行ったりすること、
+つまりは、一つの方針で始めから終わりまでつらぬき通すこと、の欠如に対して
+疑念を抱いてるんだろ？
+なんで一貫性ないんですか？って互換できんじゃん。当たり前のことじゃん。
+そしてソレを「質問」っつー形式を用いて指摘、批判してんだろ？
+お前の言う「提起」っつーのは「問題」を表舞台に引き摺り出すことを
+意味してるしな？純粋な疑問っつーわけじゃあないんだろ？「指摘」なんだろ？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">誰もオマエの＜自己評価＞だったりといった発言に【一貫性がない】なんて言ってないハズなんだけど,,,
+</div></div>直接的な表現が無いことを「言ってない」
+と、表現するのは些か不自然だな。
+前述と被る内容だけど、お前は質問っつー形式で間接的に俺の一貫性の欠如を
+指摘したんだろ？
+そういう発話意図を孕んでいるなら
+「言っている」んじゃね？って思うんだが
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">独善的解釈が進んでない？大丈夫？
+</div></div>進んでないから大丈夫でーす
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">どれがどれに該当するかなんていう発話意図を汲んだのかな
+まじで何を言ってるのかオレもイマイチ掴めないし分からないんだけれども
+</div></div>えーと、原文にない俺の発言を担ぎ出して、俺が頭おかしいみたいなことすんの
+やめてくんね？？？？
+そんな支離滅裂ない日本語、俺の文章には無いです。捏造やめてください。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">何故この文脈で【一貫性】とやらが出たのか本当に謎だけど・・・
+</div></div>しらばっくれてらw白々しい〜w
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">【文脈が変わると,何を集合として扱っているかの定義自体が変わってしまうリスク】かある,,,です。
+</div></div>あはい。質問の答えとしては20点かな。
+「リスクがある」っつーのは、つまるところ悪い結果が起こる「可能性」が
+介在する、というだけで、その程度も何もかもが今回の説明に於いては不明瞭。
+2回に1回かもしれないし100万回に1回かもしれない。具体的な可能性を
+数値化しろって話じゃなくて、お前の発言内容の輪郭が朧気すぎるっつー話ね。
+それに、凡ゆる場合に於いてリスクが見受けられる訳でもないでしょう？
+だから聞いたよな、今回はその場合に該当しますか？ってさ。ただただ漠然と
+リスクがあります！じゃ、なんも意味もないです。はい。</span></div></div></div></div><div id=chatlog__message-container-1518291380995227810 class=chatlog__message-container data-message-id=1518291380995227810><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 1:27">1:27</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あ、クソ読みにくくて読者の皆様方（存在するのか？）が困惑してると思うので
+要約してみましょうか。
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">「雑談だから評価に関係ない」とは限らない、例えば
+「伊崎は弱い」
+「俺は弱い」
+みたいな発言は冗談や雑談であっても
+評価を下げる要素になる場合がある
+逆に評価を上げる要素になる場合もある
+だから「評価対象として扱うこと自体は妥当か？」
+</div></div>という話をしていたらしい。
+故に、俺の解釈論の話はしてない！とでも言いたいのかな？うーん。
+まぁ後半に内容の被る箇所があるのでそこで返していきみゃすねー。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">オレが論じていた論(妥当なのかどうか)を把握していないわけ？
+</div></div>いや、アホくさくてまわりくどくて、下手くそな説明を嘲笑ってるだけです、w
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">一意に定めるだなんて言ってないです。
+</div></div>直接的な表現はなかったんじゃない？面倒いし重要でもないから触れるつもりない。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">ただオレの発言時点の真意に基づくならば【評価されてる喧嘩師が己を弱いと言ってること】に対する【妥当性】なんかにオレはまずまず注釈してるわけ。
+</div></div>俺の発言が、建前や謙遜である場合、それら発言は事実や整合、理非を些か
+蔑ろにしてるであろう。妥当性だって欠くだろう、それは「敢えて」捨てたモノだ。
+お前がしてることを簡潔に纏めようか？
+他人がゴミ箱に捨てたゴミを、拾い上げてソイツに返してるみたいなもんだよ。
+「妥当性」を捨てたモノに、「妥当性」っつー物差しを突き付けんなよ。
+その文章読解の手法についてそもそも咎めてんのわかんねーの？
+単なる食い違いで済む話じゃねぇんだよ。
+そもそも適用してる観点から間違ってんの、文章の読み方を間違えてんの。
+だから、俺が話した通り、広い視点で文章読みましょうね？って話。
+建前、謙遜、それらの存在を感知してくれてもいいんじゃない？って話。
+一応上層なんだろ？そんくらいはしてくれよ、できるだろ？それともできないの？
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">【個人は冗談だったかもしれない】といった解釈まで勧められたから、オレ視点、そこまで想起して何になるのさ？
+</div></div>文章について批評するくせに狭い狭い視点で文章読解するつもりなの？
+批評の在り方として非常に不適切じゃねってことをずっと言わんとしてるんだけど。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">店で高級フルーツですと評価されて〜
+</div></div>あーあーあー。
+なんだこの例え、例えになってねぇだろ。
+俺は、高級フルーツ店の店頭でコロコロと自己評価を変えてんじゃねぇんだよ。
+高級フルーツが、市販のフルーツの前ではふんぞり返ってても、自分より
+更に高級なフルーツの前では謙遜の姿勢を見せてもなんの疑念も抱かないだろう？
+状況が変われば態度も変わる。当たり前だろ。だから、そんくらい上層のお前には
+余裕で汲めるだろうってことを咎めてるの、何回も言わせないでくれ。
+お前の文章読解の在り方はお前の立場や今回の状況から鑑みるに不適切だってこと。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518293981379694662 class=chatlog__message-container data-message-id=1518293981379694662><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月22日 1:38"><a href=#chatlog__message-container-1518293981379694662>2026/06/22 1:38</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>別に負けてるつもりないけどな、忙しいしお互い負けてるつもりないなら切り上げたい所ではあるけど、伊崎に任せるよ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518386032259629066 class=chatlog__message-container data-message-id=1518386032259629066><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/802342028787580989/e5ef09db419bedc2173353cdb15bd9f6.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(0,141,91) title=nkmt_smmt data-user-id=802342028787580989>のきもち</span> <span class=chatlog__timestamp title="2026年6月22日 7:44"><a href=#chatlog__message-container-1518386032259629066>2026/06/22 7:44</a></span></div><div class=chatlog__forwarded><div class=chatlog__forwarded-header><svg class=chatlog__forwarded-icon><use href=#forward-icon></use></svg> <em>Forwarded</em></div><div class="chatlog__forwarded-content chatlog__markdown"><span class=chatlog__markdown-preserve>めんどくさいので、俺の判定思想を学習させたclaude（モデル:opus4.8、effort:max）に判定・批評させました。
+
+<a href="https://nokimoti.github.io/kenka-log/hantei01.html">https://nokimoti.github.io/kenka-log/hantei01.html</a></span></div><div class=chatlog__forwarded-timestamp><span title="2026年6月22日 7:43">Originally sent: 2026/06/22 7:43</span></div></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518388031541870742 class=chatlog__message-container data-message-id=1518388031541870742><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/802342028787580989/e5ef09db419bedc2173353cdb15bd9f6.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(0,141,91) title=nkmt_smmt>のきもち</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518386032259629066')"> <em>Click to see original message</em> </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月22日 7:51"><a href=#chatlog__message-container-1518388031541870742>2026/06/22 7:51</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>やったーー！！！</span></div></div></div></div><div id=chatlog__message-container-1518388043310956564 class=chatlog__message-container data-message-id=1518388043310956564><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 7:51">7:51</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あざます</span></div></div></div></div><div id=chatlog__message-container-1518388105512489110 class=chatlog__message-container data-message-id=1518388105512489110><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 7:52">7:52</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><img
+    loading="lazy"
+    class="chatlog__emoji chatlog__emoji--large"
+    alt="092674b3d4009e1564ab597774540dbe"
+    title="092674b3d4009e1564ab597774540dbe"
+    src="https://cdn.discordapp.com/emojis/1493996255398068307.png"> <img
+    loading="lazy"
+    class="chatlog__emoji chatlog__emoji--large"
+    alt="092674b3d4009e1564ab597774540dbe"
+    title="092674b3d4009e1564ab597774540dbe"
+    src="https://cdn.discordapp.com/emojis/1493996255398068307.png"> <img
+    loading="lazy"
+    class="chatlog__emoji chatlog__emoji--large"
+    alt="092674b3d4009e1564ab597774540dbe"
+    title="092674b3d4009e1564ab597774540dbe"
+    src="https://cdn.discordapp.com/emojis/1493996255398068307.png"> <img
+    loading="lazy"
+    class="chatlog__emoji chatlog__emoji--large"
+    alt="092674b3d4009e1564ab597774540dbe"
+    title="092674b3d4009e1564ab597774540dbe"
+    src="https://cdn.discordapp.com/emojis/1493996255398068307.png"> <img
+    loading="lazy"
+    class="chatlog__emoji chatlog__emoji--large"
+    alt="092674b3d4009e1564ab597774540dbe"
+    title="092674b3d4009e1564ab597774540dbe"
+    src="https://cdn.discordapp.com/emojis/1493996255398068307.png"></span></div></div></div></div><div id=chatlog__message-container-1518389430464024869 class=chatlog__message-container data-message-id=1518389430464024869><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 7:57">7:57</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>勝手に判定したのはアレかもな、伊崎もこうなった以上は尚更まだ続けたそうだし</span></div></div></div></div><div id=chatlog__message-container-1518390160822243448 class=chatlog__message-container data-message-id=1518390160822243448><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 8:00">8:00</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="aka05060">@main</span> <span class="chatlog__markdown-mention" title="cvsaps">@ぬこ</span> 
+伊崎のチンコしゃぶっとけゴミ共が</span></div></div></div></div><div id=chatlog__message-container-1518390218284204063 class=chatlog__message-container data-message-id=1518390218284204063><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 8:00">8:00</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>なーーにが、弾丸ボーイ負け！だよ</span></div></div></div></div><div id=chatlog__message-container-1518390446781628579 class=chatlog__message-container data-message-id=1518390446781628579><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 8:01">8:01</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>別に、このレスバは俺の勝利と言うわけじゃないが、負けてるつもりはないし</span></div></div></div></div><div id=chatlog__message-container-1518390472320487517 class=chatlog__message-container data-message-id=1518390472320487517><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 8:01">8:01</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>少なくとも負けてはいないらしいし</span></div></div></div></div><div id=chatlog__message-container-1518390570530373772 class=chatlog__message-container data-message-id=1518390570530373772><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 8:02">8:02</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ピンボケ色眼鏡で俺のこと批評してんじゃねぇよ雑魚共</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518430055456309428 class=chatlog__message-container data-message-id=1518430055456309428><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月22日 10:38"><a href=#chatlog__message-container-1518430055456309428>2026/06/22 10:38</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>今相当メンタル病んでるから</span></div></div></div></div><div id=chatlog__message-container-1518430087798718514 class=chatlog__message-container data-message-id=1518430087798718514><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 10:39">10:39</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>返すの遅れるわ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518452786512007309 class=chatlog__message-container data-message-id=1518452786512007309><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(158,107,255) title=yi02537 data-user-id=1510285410415149077>伊崎</span> <span class=chatlog__timestamp title="2026年6月22日 12:09"><a href=#chatlog__message-container-1518452786512007309>2026/06/22 12:09</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ネガキャンの積み重なりの影響で、しんどくなってきた。。。
+
+一旦喧嘩辞めるわごめん</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518457128153514157 class=chatlog__message-container data-message-id=1518457128153514157><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/guilds/1481188394272030763/users/986582508739104839/avatars/e07ba6a7b97593f542a3a86d70939529.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518452786512007309')"> ネガキャンの積み重なりの影響で、しんどくなってきた。。。
+
+一旦喧嘩辞めるわごめん </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(0,141,91) title=ktrnds data-user-id=986582508739104839>!!kt6n</span> <span class=chatlog__timestamp title="2026年6月22日 12:26"><a href=#chatlog__message-container-1518457128153514157>2026/06/22 12:26</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>メンタル弱いんだ</span></div></div></div></div><div id=chatlog__message-container-1518457261515608208 class=chatlog__message-container data-message-id=1518457261515608208><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年6月22日 12:27">12:27</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>たかがネットのネガキャンに囚われんな
+そんな小物じゃないだろお前はｗ</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518468159768760320 class=chatlog__message-container data-message-id=1518468159768760320><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/1500440269500317827/51f57ef7ff2a011f519b60763dfd271b.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/1510285410415149077/00e818668ad8c36913c0be39dfb52cfe.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(158,107,255) title=yi02537>伊崎</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1518452786512007309')"> ネガキャンの積み重なりの影響で、しんどくなってきた。。。
+
+一旦喧嘩辞めるわごめん </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span class=chatlog__timestamp title="2026年6月22日 13:10"><a href=#chatlog__message-container-1518468159768760320>2026/06/22 13:10</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>構わん</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1518510239048269905 class=chatlog__message-container data-message-id=1518510239048269905><div class=chatlog__message><div class=chatlog__message-aside><svg class=chatlog__system-notification-icon><use href=#pencil-icon></use></svg></div><div class=chatlog__message-primary><span class=chatlog__system-notification-author style=color:rgb(255,93,214) title=sex_flex data-user-id=1500440269500317827>弾丸ボーイ</span> <span> </span> <span class=chatlog__system-notification-content> <span>changed the channel name: </span> <span class=chatlog__system-notification-link>伊崎VS弾丸ボーイ</span> </span> <span class=chatlog__system-notification-timestamp title="2026年6月22日 15:57"> <a href=#chatlog__message-container-1518510239048269905>2026/06/22 15:57</a> </span></div></div></div></div>
+
+</div>
+<div class=postamble><div class=postamble__entry>Exported 54 message(s)</div><div class=postamble__entry>Timezone: UTC+9</div></div>
