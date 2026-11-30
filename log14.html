@@ -1,0 +1,500 @@
+<!DOCTYPE html><html lang=en><head><title>界隈復興鯖 - 柊🆚あまつ</title><meta charset=utf-8><meta name=viewport content="width=device-width"><style>@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-400.woff2");font-family:gg sans;font-weight:400;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-500.woff2");font-family:gg sans;font-weight:500;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-600.woff2");font-family:gg sans;font-weight:600;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-700.woff2");font-family:gg sans;font-weight:700;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-800.woff2");font-family:gg sans;font-weight:800;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-400.woff2");font-family:gg sans;font-weight:400;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-500.woff2");font-family:gg sans;font-weight:500;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-600.woff2");font-family:gg sans;font-weight:600;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-700.woff2");font-family:gg sans;font-weight:700;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-800.woff2");font-family:gg sans;font-weight:800;font-style:italic}html,body{margin:0;padding:0;background-color:#36393e;color:#dcddde;font-family:"gg sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;font-weight:400;scroll-behavior:smooth}a{color:#00aff4;text-decoration:none}a:hover{text-decoration:underline}img{object-fit:contain;image-rendering:high-quality;image-rendering:-webkit-optimize-contrast}.preamble{display:grid;grid-template-columns:auto 1fr;max-width:100%;padding:1rem}.preamble__guild-icon-container{grid-column:1}.preamble__guild-icon{max-width:88px;max-height:88px}.preamble__entries-container{grid-column:2;margin-left:1rem}.preamble__entry{margin-bottom:0.15rem;color:#ffffff;font-size:1.4rem}.preamble__entry--small{font-size:1rem}.chatlog{padding:1rem 0;width:100%;border-top:1px solid rgba(255,255,255,0.1);border-bottom:1px solid rgba(255,255,255,0.1)}.chatlog__message-group{margin-bottom:1rem}.chatlog__message-container{background-color:transparent;transition:background-color 1s ease}.chatlog__message-container--highlighted{background-color:rgba(114,137,218,0.2)}.chatlog__message-container--pinned{background-color:rgba(249,168,37,0.05)}.chatlog__message{display:grid;grid-template-columns:auto 1fr;padding:0.15rem 0;direction:ltr;unicode-bidi:bidi-override}.chatlog__message:hover{background-color:#32353b}.chatlog__message:hover .chatlog__short-timestamp{display:block}.chatlog__message-aside{grid-column:1;width:72px;padding:0.15rem 0.15rem 0 0.15rem;text-align:center}.chatlog__reply-symbol{height:10px;margin:6px 4px 4px 36px;border-left:2px solid #4f545c;border-top:2px solid #4f545c;border-radius:8px 0 0 0}.chatlog__avatar{width:40px;height:40px;border-radius:50%}.chatlog__short-timestamp{display:none;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__message-primary{grid-column:2;min-width:0}.chatlog__reply{display:flex;margin-bottom:0.15rem;align-items:center;color:#b5b6b8;font-size:0.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.chatlog__reply-avatar{width:16px;height:16px;margin-right:0.25rem;border-radius:50%}.chatlog__reply-author{margin-right:0.3rem;font-weight:600}.chatlog__reply-content{overflow:hidden;text-overflow:ellipsis}.chatlog__reply-link{cursor:pointer}.chatlog__reply-link *{display:inline;pointer-events:none}.chatlog__reply-link .chatlog__markdown-quote{display:inline}.chatlog__reply-link .chatlog__markdown-pre{display:inline}.chatlog__reply-link:hover{color:#ffffff}.chatlog__reply-link:hover *:not(.chatlog__markdown-spoiler){color:inherit}.chatlog__reply-edited-timestamp{margin-left:0.25rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__forwarded{display:flex;flex-direction:column;margin-bottom:0.15rem;padding:0.5rem;border-left:4px solid #4f545c;border-radius:4px;background-color:rgba(46,48,54,0.3)}.chatlog__forwarded-header{display:flex;align-items:center;margin-bottom:0.25rem;color:#b5b6b8;font-size:0.75rem;font-weight:600}.chatlog__forwarded-icon{width:16px;height:16px;margin-right:0.25rem}.chatlog__forwarded-content{color:#dcddde;font-size:0.95rem}.chatlog__forwarded-attachments{margin-top:0.3rem}.chatlog__forwarded-attachment{max-width:300px;max-height:200px;border-radius:3px}.chatlog__forwarded-timestamp{margin-top:0.25rem;color:#a3a6aa;font-size:0.75rem}.chatlog__system-notification-icon{width:18px;height:18px}.chatlog__system-notification-author{font-weight:500;color:#ffffff}.chatlog__system-notification-content{color:#96989d}.chatlog__system-notification-link{font-weight:500;color:#ffffff}.chatlog__system-notification-timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__system-notification-timestamp a{color:inherit}.chatlog__header{margin-bottom:0.1rem}.chatlog__author{font-weight:500;color:#ffffff}.chatlog__author-tag{position:relative;top:-0.1rem;margin-left:0.3rem;padding:0.05rem 0.3rem;border-radius:3px;background-color:#5865F2;color:#ffffff;font-size:0.625rem;font-weight:500;line-height:1.3}.chatlog__timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__timestamp a{color:inherit}.chatlog__content{padding-right:1rem;font-size:0.95rem;word-wrap:break-word}.chatlog__edited-timestamp{margin-left:0.15rem;color:#a3a6aa;font-size:0.75rem;font-weight:500}.chatlog__attachment{position:relative;width:fit-content;margin-top:0.3rem;border-radius:3px;overflow:hidden}.chatlog__attachment--hidden{cursor:pointer;box-shadow:0 0 1px 1px rgba(0,0,0,0.1)}.chatlog__attachment--hidden *{pointer-events:none}.chatlog__attachment-spoiler-caption{display:none;position:absolute;left:50%;top:50%;z-index:999;padding:0.4rem 0.8rem;border-radius:20px;transform:translate(-50%,-50%);background-color:rgba(0,0,0,0.9);color:#dcddde;font-size:0.9rem;font-weight:600;letter-spacing:0.05rem}.chatlog__attachment--hidden .chatlog__attachment-spoiler-caption{display:block}.chatlog__attachment--hidden:hover .chatlog__attachment-spoiler-caption{color:#fff}.chatlog__attachment-media{max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__attachment--hidden .chatlog__attachment-media{filter:blur(44px)}.chatlog__attachment-generic{max-width:520px;width:100%;height:40px;padding:10px;border:1px solid #292b2f;border-radius:3px;background-color:#2f3136;overflow:hidden}.chatlog__attachment--hidden .chatlog__attachment-generic{filter:blur(44px)}.chatlog__attachment-generic-icon{float:left;width:30px;height:100%;margin-right:10px}.chatlog__attachment-generic-size{color:#72767d;font-size:12px}.chatlog__attachment-generic-name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.chatlog__embed{display:flex;margin-top:0.3rem;max-width:520px}.chatlog__embed-color-pill{flex-shrink:0;width:0.25rem;border-top-left-radius:3px;border-bottom-left-radius:3px}.chatlog__embed-color-pill--default{background-color:#202225}.chatlog__embed-content-container{display:flex;flex-direction:column;padding:0.5rem 0.6rem;border:1px solid rgba(46,48,54,0.6);border-top-right-radius:3px;border-bottom-right-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-content{display:flex;width:100%}.chatlog__embed-text{flex:1}.chatlog__embed-author-container{display:flex;margin-bottom:0.5rem;align-items:center}.chatlog__embed-author-icon{width:20px;height:20px;margin-right:0.5rem;border-radius:50%}.chatlog__embed-author{color:#ffffff;font-size:0.875rem;font-weight:600;direction:ltr;unicode-bidi:bidi-override}.chatlog__embed-author-link{color:#ffffff}.chatlog__embed-title{margin-bottom:0.5rem;color:#ffffff;font-size:0.875rem;font-weight:600}.chatlog__embed-description{color:#dcddde;font-weight:500;font-size:0.85rem}.chatlog__embed-fields{display:flex;flex-wrap:wrap;gap:0 0.5rem}.chatlog__embed-field{flex:0;min-width:100%;max-width:506px;padding-top:0.6rem;font-size:0.875rem}.chatlog__embed-field--inline{flex:1;flex-basis:auto;min-width:50px}.chatlog__embed-field-name{margin-bottom:0.2rem;color:#ffffff;font-weight:600}.chatlog__embed-field-value{color:#dcddde;font-weight:500}.chatlog__embed-thumbnail{flex:0;max-width:80px;max-height:80px;margin-left:1.2rem;border-radius:3px}.chatlog__embed-images{display:grid;margin-top:0.6rem;grid-template-columns:repeat(2,1fr);gap:0.25rem}.chatlog__embed-images--single{display:block}.chatlog__embed-image{object-fit:cover;object-position:center;max-width:500px;max-height:400px;width:100%;height:100%;border-radius:3px}.chatlog__embed-footer{margin-top:0.6rem;color:#dcddde}.chatlog__embed-footer-icon{width:20px;height:20px;margin-right:0.2rem;border-radius:50%;vertical-align:middle}.chatlog__embed-footer-text{vertical-align:middle;font-size:0.75rem;font-weight:500}.chatlog__embed-invite-container{min-width:320px;padding:0.6rem 0.7rem;border:1px solid rgba(46,48,54,0.6);border-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-invite-title{margin:0 0 0.8rem 0;color:#b9bbbe;font-size:0.75rem;font-weight:700;text-transform:uppercase}.chatlog__embed-invite{display:flex}.chatlog__embed-invite-guild-icon{width:50px;height:50px;border-radius:0.85rem}.chatlog__embed-invite-info{margin-left:1rem}.chatlog__embed-invite-guild-name{color:#ffffff;font-weight:600}.chatlog__embed-invite-guild-name a{color:inherit}.chatlog__embed-invite-channel-icon{width:18px;height:18px;vertical-align:bottom}.chatlog__embed-invite-channel-name{font-size:0.9rem;font-weight:600}.chatlog__embed-generic-image{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-video{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-gifv{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-spotify{border:0}.chatlog__embed-twitch{border:0}.chatlog__embed-youtube-container{margin-top:0.6rem}.chatlog__embed-youtube-thumbnail{max-width:400px;max-height:225px;border-radius:3px;cursor:pointer}.chatlog__sticker{width:180px;height:180px}.chatlog__sticker--media{max-width:100%;max-height:100%}.chatlog__reactions{display:flex}.chatlog__reaction{display:flex;margin:0.35rem 0.1rem 0.1rem 0;padding:0.125rem 0.375rem;border:1px solid transparent;border-radius:8px;background-color:#2f3136;align-items:center}.chatlog__reaction:hover{border:1px solid hsla(0,0%,100%,.2);background-color:transparent}.chatlog__reaction-count{min-width:9px;margin-left:0.35rem;color:#b9bbbe;font-size:0.875rem}.chatlog__reaction:hover .chatlog__reaction-count{color:#dcddde}.chatlog__markdown{max-width:100%;line-height:1.3;overflow-wrap:break-word}.chatlog__markdown h1{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.5rem;line-height:1}.chatlog__markdown h2{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.25rem;line-height:1}.chatlog__markdown h3{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1rem;line-height:1}.chatlog__markdown h1:first-child,h2:first-child,h3:first-child{margin-top:0.5rem}.chatlog__markdown ul,ol{margin:0 0 0 1rem;padding:0}.chatlog__markdown-preserve{white-space:pre-wrap}.chatlog__markdown-spoiler{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__markdown-spoiler--hidden{cursor:pointer;background-color:#202225;color:rgba(0,0,0,0)}.chatlog__markdown-spoiler--hidden:hover{background-color:rgba(32,34,37,0.8)}.chatlog__markdown-spoiler--hidden::selection{color:rgba(0,0,0,0)}.chatlog__markdown-quote{display:flex;margin:0.05rem 0}.chatlog__markdown-quote-border{margin-right:0.5rem;border:2px solid #4f545c;border-radius:3px}.chatlog__markdown-pre{background-color:#2f3136;font-family:"Consolas","Courier New",Courier,monospace;font-size:0.85rem;text-decoration:inherit}.chatlog__markdown-pre--multiline{display:block;margin-top:0.25rem;padding:0.5rem;border:2px solid #282b30;border-radius:5px;color:#b9bbbe}.chatlog__markdown-pre--multiline.hljs{background-color:#2f3136;color:#b9bbbe}.chatlog__markdown-pre--inline{display:inline-block;padding:2px;border-radius:3px}.chatlog__markdown-mention{border-radius:3px;padding:0 2px;background-color:rgba(88,101,242,.3);color:#dee0fc;font-weight:500}.chatlog__markdown-mention:hover{background-color:#5865f2;color:#ffffff}.chatlog__markdown-timestamp{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__emoji{width:1.325rem;height:1.325rem;margin:0 0.06rem;vertical-align:-0.4rem}.chatlog__emoji--small{width:1rem;height:1rem}.chatlog__emoji--large{width:2.8rem;height:2.8rem}.postamble{padding:1.25rem}.postamble__entry{color:#ffffff}</style><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/solarized-dark.min.css><script src=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__markdown-pre--multiline').forEach(e=>hljs.highlightBlock(e));});</script><script src=https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.8.1/lottie.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__sticker--media[data-source]').forEach(e=>{const anim=lottie.loadAnimation({container:e,renderer:'svg',loop:true,autoplay:true,path:e.getAttribute('data-source')});anim.addEventListener('data_failed',()=>e.innerHTML='<strong>[Sticker cannot be rendered]</strong>');});});</script><script>function scrollToMessage(event,id){const element=document.getElementById('chatlog__message-container-'+id);if(!element)
+return;event.preventDefault();element.classList.add('chatlog__message-container--highlighted');window.scrollTo({top:element.getBoundingClientRect().top-document.body.getBoundingClientRect().top-(window.innerHeight/2),behavior:'smooth'});window.setTimeout(()=>element.classList.remove('chatlog__message-container--highlighted'),2000);}
+function showSpoiler(event,element){if(!element)
+return;if(element.classList.contains('chatlog__attachment--hidden')){event.preventDefault();element.classList.remove('chatlog__attachment--hidden');}
+if(element.classList.contains('chatlog__markdown-spoiler--hidden')){event.preventDefault();element.classList.remove('chatlog__markdown-spoiler--hidden');}}</script><svg style=display:none xmlns=http://www.w3.org/2000/svg><defs><symbol id=attachment-icon viewBox="0 0 720 960"><path fill=#f4f5fb d=M50,935a25,25,0,0,1-25-25V50A25,25,0,0,1,50,25H519.6L695,201.32V910a25,25,0,0,1-25,25Z /><path fill=#7789c4 d=M509.21,50,670,211.63V910H50V50H509.21M530,0H50A50,50,0,0,0,0,50V910a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50h0V191Z /><path fill=#f4f5fb d=M530,215a25,25,0,0,1-25-25V50a25,25,0,0,1,16.23-23.41L693.41,198.77A25,25,0,0,1,670,215Z /><path fill=#7789c4 d=M530,70.71,649.29,190H530V70.71M530,0a50,50,0,0,0-50,50V190a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50Z /></symbol><symbol id=join-icon viewBox="0 0 18 18"><path fill=#3ba55c d="m0 8h14.2l-3.6-3.6 1.4-1.4 6 6-6 6-1.4-1.4 3.6-3.6h-14.2" /></symbol><symbol id=leave-icon viewBox="0 0 18 18"><path fill=#ed4245 d="m3.8 8 3.6-3.6-1.4-1.4-6 6 6 6 1.4-1.4-3.6-3.6h14.2v-2" /></symbol><symbol id=call-icon viewBox="0 0 18 18"><path fill=#3ba55c fill-rule=evenodd d="M17.7163041 15.36645368c-.0190957.02699568-1.9039523 2.6680735-2.9957762 2.63320406-3.0676659-.09785935-6.6733809-3.07188394-9.15694343-5.548738C3.08002193 9.9740657.09772497 6.3791404 0 3.3061316v-.024746C0 2.2060575 2.61386252.3152347 2.64082114.2972376c.7110335-.4971705 1.4917101-.3149497 1.80959713.1372281.19320342.2744561 2.19712724 3.2811005 2.42290565 3.6489167.09884826.1608492.14714912.3554431.14714912.5702838 0 .2744561-.07975258.5770327-.23701117.8751101-.1527655.2902036-.65262318 1.1664385-.89862055 1.594995.2673396.3768148.94804468 1.26429792 2.351016 2.66357424 1.39173858 1.39027775 2.28923588 2.07641807 2.67002628 2.34187563.4302146-.2452108 1.3086162-.74238132 1.5972981-.89423205.5447887-.28682915 1.0907006-.31944893 1.4568885-.08661115.3459689.2182151 3.3383754 2.21027167 3.6225641 2.41611376.2695862.19234426.4144887.5399137.4144887.91672846 0 .2969525-.089862.61190215-.2808189.88523346" /></symbol><symbol id=pencil-icon viewBox="0 0 18 18"><path fill=#99aab5 d="m0 14.25v3.75h3.75l11.06-11.06-3.75-3.75zm17.71-10.21c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75z" /></symbol><symbol id=pin-icon viewBox="0 0 18 18"><path fill=#b9bbbe d="m16.908 8.39684-8.29587-8.295827-1.18584 1.184157 1.18584 1.18584-4.14834 4.1475v.00167l-1.18583-1.18583-1.185 1.18583 3.55583 3.55502-4.740831 4.74 1.185001 1.185 4.74083-4.74 3.55581 3.555 1.185-1.185-1.185-1.185 4.1475-4.14836h.0009l1.185 1.185z" /></symbol><symbol id=channel-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.88657 21C5.57547 21 5.3399 20.7189 5.39427 20.4126L6.00001 17H2.59511C2.28449 17 2.04905 16.7198 2.10259 16.4138L2.27759 15.4138C2.31946 15.1746 2.52722 15 2.77011 15H6.35001L7.41001 9H4.00511C3.69449 9 3.45905 8.71977 3.51259 8.41381L3.68759 7.41381C3.72946 7.17456 3.93722 7 4.18011 7H7.76001L8.39677 3.41262C8.43914 3.17391 8.64664 3 8.88907 3H9.87344C10.1845 3 10.4201 3.28107 10.3657 3.58738L9.76001 7H15.76L16.3968 3.41262C16.4391 3.17391 16.6466 3 16.8891 3H17.8734C18.1845 3 18.4201 3.28107 18.3657 3.58738L17.76 7H21.1649C21.4755 7 21.711 7.28023 21.6574 7.58619L21.4824 8.58619C21.4406 8.82544 21.2328 9 20.9899 9H17.41L16.35 15H19.7549C20.0655 15 20.301 15.2802 20.2474 15.5862L20.0724 16.5862C20.0306 16.8254 19.8228 17 19.5799 17H16L15.3632 20.5874C15.3209 20.8261 15.1134 21 14.8709 21H13.8866C13.5755 21 13.3399 20.7189 13.3943 20.4126L14 17H8.00001L7.36325 20.5874C7.32088 20.8261 7.11337 21 6.87094 21H5.88657ZM9.41045 9L8.35045 15H14.3504L15.4104 9H9.41045Z" /></symbol><symbol id=thread-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.43309 21C5.35842 21 5.30189 20.9325 5.31494 20.859L5.99991 17H2.14274C2.06819 17 2.01168 16.9327 2.02453 16.8593L2.33253 15.0993C2.34258 15.0419 2.39244 15 2.45074 15H6.34991L7.40991 9H3.55274C3.47819 9 3.42168 8.93274 3.43453 8.85931L3.74253 7.09931C3.75258 7.04189 3.80244 7 3.86074 7H7.75991L8.45234 3.09903C8.46251 3.04174 8.51231 3 8.57049 3H10.3267C10.4014 3 10.4579 3.06746 10.4449 3.14097L9.75991 7H15.7599L16.4523 3.09903C16.4625 3.04174 16.5123 3 16.5705 3H18.3267C18.4014 3 18.4579 3.06746 18.4449 3.14097L17.7599 7H21.6171C21.6916 7 21.7481 7.06725 21.7353 7.14069L21.4273 8.90069C21.4172 8.95811 21.3674 9 21.3091 9H17.4099L17.0495 11.04H15.05L15.4104 9H9.41035L8.35035 15H10.5599V17H7.99991L7.30749 20.901C7.29732 20.9583 7.24752 21 7.18934 21H5.43309Z" /><path fill=#b9bbbe d="M13.4399 12.96C12.9097 12.96 12.4799 13.3898 12.4799 13.92V20.2213C12.4799 20.7515 12.9097 21.1813 13.4399 21.1813H14.3999C14.5325 21.1813 14.6399 21.2887 14.6399 21.4213V23.4597C14.6399 23.6677 14.8865 23.7773 15.0408 23.6378L17.4858 21.4289C17.6622 21.2695 17.8916 21.1813 18.1294 21.1813H22.5599C23.0901 21.1813 23.5199 20.7515 23.5199 20.2213V13.92C23.5199 13.3898 23.0901 12.96 22.5599 12.96H13.4399Z" /></symbol><symbol id=forward-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M13 4L21 12L13 20V15C8 15 4 17 1 22C2 16 6 10 13 9V4Z" /></symbol></defs></svg><body><div class=preamble><div class=preamble__guild-icon-container><img class=preamble__guild-icon src="https://cdn.discordapp.com/icons/1569722503641833657/a1210f805653cfcbb1fe3fb639f7245b.png?size=512" alt="Guild icon" loading=lazy></div><div class=preamble__entries-container><div class=preamble__entry>界隈復興鯖</div><div class=preamble__entry>ーーーー喧嘩エリアーーーー / 『💥』文面スレッド / 柊🆚あまつ</div><div class="preamble__entry preamble__entry--small">Before 2026/11/25 15:58</div></div></div>
+<div class="chatlog">
+
+<div class=chatlog__message-group><div id=chatlog__message-container-1571761155024625686 class=chatlog__message-container data-message-id=1571761155024625686><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月16日 14:37"><a href=#chatlog__message-container-1571761155024625686>2026/11/16 14:37</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span></span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1571766163644620882 class=chatlog__message-container data-message-id=1571766163644620882><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月16日 14:57"><a href=#chatlog__message-container-1571766163644620882>2026/11/16 14:57</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>はじめましてよろしく。
+
+古参というだけで実力以上に高く評価されているような風潮について、あまつがどう思ってるのか聞きたい。
+
+俺がやってきた奴らだと「おぐりん」「のきもち」「のあらん」辺りかな？
+この三人に対するあまつの評価含めて、ちょっと見解を聞いてみたい。知らないなら、知らないで大丈夫<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128076;"
+    title="ok_hand"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44c.svg"></span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1571801170081484912 class=chatlog__message-container data-message-id=1571801170081484912><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1571766163644620882')"> はじめましてよろしく。
+
+古参というだけで実力以上に高く評価されているような風潮について、あまつがどう思ってるのか聞きたい。
+
+俺がやってきた奴らだと「おぐりん」「のきもち」「のあらん」辺りかな？
+この三人に対するあまつの評価含めて、ちょっと見解を聞いてみたい。知らないなら、知らないで大丈夫<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128076;"
+    title="ok_hand"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44c.svg"> </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月16日 17:16"><a href=#chatlog__message-container-1571801170081484912>2026/11/16 17:16</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>過去を美化したり神格化したりするなんてことは喧嘩界隈に限らず現実世界のコミュニティでもほかのネット社会でも頻繁に見られる。自分たちが直接体験した訳でもないあれこれに想像を膨らませて、遂にはその捨象の過程でひとつの理想像をも創りあげてしまっている。そこには憧憬の念や郷愁感とも言えるようなある種の羨望の眼差しがあって、そりゃあ評価の内容が実態からは遠ざかりますよね。あるいはそれが経験を伴った場合に於いても俺たちはその過去を知らない訳だから。
+
+おぐりん、昔Twitterで喧嘩したことあるけどマッジで弱かったと記憶してます。まぁ数多の紹介文にもある通り、良い奴だからさ、他者からの好感が評価の歪みに繋がってるんでしょ。今となってはそこに古参ブーストもかかってる感じなのかな。まぁそこはどうでもいいですけど、この人に関して古参どうこうよりも前に、「優しくて好きだから評価も上げとこ」みたいなことした色眼鏡評価員の方を問題視すべきだと思いますよ。
+
+のきもちに対しては昔から言ってるけど別に喧嘩は強くないです、でも知識はすごいよね。それだけです。ただその知識武装にロマンを感じて評価者が続出してるならまぁ大衆文化としてはいいんじゃないんですかね。モノトーンのイロモノって感じ。まぁみんなが大学やら院やらに進学して彼の論文（笑）を読んでみてそれでも賢いと思うならそのまま評価し続ければいいと思います。
+
+そんで、のあらん？それは誰ですか？喧嘩独学が伊崎の垢でボコされてしまったから代わりに用意した新キャラかなんかです？過去に出くわしたこともないですし、喧嘩したこともないので彼については知りません。でも最近またしても突然現れた新キャラの柊君にボコされて引退したんでしたっけ？まぁ、あんま詳しくないのでこれ以上のコメントは差し控えさせていただきます。
+
+まぁ今の文面界隈は古参への強い気持ちで辛うじて存続してるみたいなトコはあると思ってるんで、俺からやる気を削ぐような批判をする気はないです。セルシア万歳！詠み人知らず万歳！</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1571819394852720694 class=chatlog__message-container data-message-id=1571819394852720694><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1571801170081484912')"> 過去を美化したり神格化したりするなんてことは喧嘩界隈に限らず現実世界のコミュニティでもほかのネット社会でも頻繁に見られる。自分たちが直接体験した訳でもないあれこれに想像を膨らませて、遂にはその捨象の過程でひとつの理想像をも創りあげてしまっている。そこには憧憬の念や郷愁感とも言えるようなある種の羨望の眼差しがあって、そりゃあ評価の内容が実態からは遠ざかりますよね。あるいはそれが経験を伴った場合に於いても俺たちはその過去を知らない訳だから。
+
+おぐりん、昔Twitterで喧嘩したことあるけどマッジで弱かったと記憶してます。まぁ数多の紹介文にもある通り、良い奴だからさ、他者からの好感が評価の歪みに繋がってるんでしょ。今となってはそこに古参ブーストもかかってる感じなのかな。まぁそこはどうでもいいですけど、この人に関して古参どうこうよりも前に、「優しくて好きだから評価も上げとこ」みたいなことした色眼鏡評価員の方を問題視すべきだと思いますよ。
+
+のきもちに対しては昔から言ってるけど別に喧嘩は強くないです、でも知識はすごいよね。それだけです。ただその知識武装にロマンを感じて評価者が続出してるならまぁ大衆文化としてはいいんじゃないんですかね。モノトーンのイロモノって感じ。まぁみんなが大学やら院やらに進学して彼の論文（笑）を読んでみてそれでも賢いと思うならそのまま評価し続ければいいと思います。
+
+そんで、のあらん？それは誰ですか？喧嘩独学が伊崎の垢でボコされてしまったから代わりに用意した新キャラかなんかです？過去に出くわしたこともないですし、喧嘩したこともないので彼については知りません。でも最近またしても突然現れた新キャラの柊君にボコされて引退したんでしたっけ？まぁ、あんま詳しくないのでこれ以上のコメントは差し控えさせていただきます。
+
+まぁ今の文面界隈は古参への強い気持ちで辛うじて存続してるみたいなトコはあると思ってるんで、俺からやる気を削ぐような批判をする気はないです。セルシア万歳！詠み人知らず万歳！ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月16日 18:29"><a href=#chatlog__message-container-1571819394852720694>2026/11/16 18:29</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>なるほどね、ありがとう。
+
+少々腑に落ちないところがあるんだけど、あまつはのあらんについて『それは誰ですか？』と、その人物への不案内を窺わせる発言までしている一方で喧嘩独学が伊崎の垢で敗北を喫したことを契機に、その代役としてのあらんが用意されたのではないかという妙に具体性帯びた憶測を披露しているよな。これって何かしらの情報を踏まえた上での推測なのか、それとも単に思い付きでそういう可能性を挙げてみただけ？</span> <span class=chatlog__edited-timestamp title="2026年11月16日 18:39">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1571821159513727080 class=chatlog__message-container data-message-id=1571821159513727080><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1571819394852720694')"> なるほどね、ありがとう。
+
+少々腑に落ちないところがあるんだけど、あまつはのあらんについて『それは誰ですか？』と、その人物への不案内を窺わせる発言までしている一方で喧嘩独学が伊崎の垢で敗北を喫したことを契機に、その代役としてのあらんが用意されたのではないかという妙に具体性帯びた憶測を披露しているよな。これって何かしらの情報を踏まえた上での推測なのか、それとも単に思い付きでそういう可能性を挙げてみただけ？ </span> <span class=chatlog__reply-edited-timestamp title="2026年11月16日 18:39">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月16日 18:36"><a href=#chatlog__message-container-1571821159513727080>2026/11/16 18:36</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>そんで。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">またしても突然現れた新キャラの柊君にボコされて引退したんでしたっけ？
+</div></div>
+この「またしても」が新キャラの登場を指しているんなら以前にも同じような出来事があったという認識を持っていることになるよな。だとすれば、その以前の出来事というのは具体的に何を指してんの？直前の伊崎の話と関係しているのか、あるいは俺の知らない別の事例を念頭に置いてんのか。
+
+まぁ、冗談半分で書いたものをイチイチ真に受けているだけかもしれないけど、少なくともお前が何を知っていて何を推測していて、どういう事情からその話を持ち出したのかという点については、もう少し詳しく聞いてみたいと思います。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1572814739170529340 class=chatlog__message-container data-message-id=1572814739170529340><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1571819394852720694')"> なるほどね、ありがとう。
+
+少々腑に落ちないところがあるんだけど、あまつはのあらんについて『それは誰ですか？』と、その人物への不案内を窺わせる発言までしている一方で喧嘩独学が伊崎の垢で敗北を喫したことを契機に、その代役としてのあらんが用意されたのではないかという妙に具体性帯びた憶測を披露しているよな。これって何かしらの情報を踏まえた上での推測なのか、それとも単に思い付きでそういう可能性を挙げてみただけ？ </span> <span class=chatlog__reply-edited-timestamp title="2026年11月16日 18:39">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月19日 12:24"><a href=#chatlog__message-container-1572814739170529340>2026/11/19 12:24</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>開口一番、古参過大評価の風潮についてご親切にハンネまで並べて意見求めてきたからそれなりの持論は持ってると思ったんだけどそこの話はどこへやら。のあらんに対する俺の認識文だけに引っ張られたのな。
+
+こういう締まりの悪い質問責めスタンスを採用してしまうような奴と同一人物扱いされてたのはマジで癪。質問内容が二択であるのにも関わらず、その二項対立が読み取れないんだわ。
+
+俺が憶測を披露しているって前提が置かれてる上で「これって何かしらの情報を踏まえた上での推測なのか」、「それとも単に思い付きでそういう可能性を挙げてみただけなのか」って二択の質問を飛ばしてきてるわけだけど、
+
+まず憶測ってのが確かな根拠もなくいい加減に推測することだよな？だから定義に則れば憶測は推測の一種であるとも言える。その上で真っ先に思ったのは&quot;何かしらの情報をも踏まえない推測（憶測）って何？&quot;ってことなんだよな。陰謀論や都市伝説の主張にさえある程度の情報が与えられているわけで、そういった憶測の中で&quot;情報&quot;を踏まえないケースって例えば何があるわけ？
+
+そんな疑問を抱えた状態で次の選択肢に移れば、そこにあるのは&quot;単に思いつき&quot;って言葉くらいで、そんなんじゃ解釈を絞れたもんじゃない。くだらない質問責めスタンスに回ってるくせに質問内容が漠然としてるって終わりじゃねぇか？
+
+その質問の中でなにをどう差別化してるのかが見えてこない上、各選択肢の範囲も分からない。せめて情報がなにかみたいな話を少し掘ってればそれっぽい回答しただろうけど、講義や授業でもあるまいし、こんなレベルの質問ではマジで答える気すらおきないわ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1572828527739412583 class=chatlog__message-container data-message-id=1572828527739412583><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1571821159513727080')"> そんで。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">またしても突然現れた新キャラの柊君にボコされて引退したんでしたっけ？
+</div></div>
+この「またしても」が新キャラの登場を指しているんなら以前にも同じような出来事があったという認識を持っていることになるよな。だとすれば、その以前の出来事というのは具体的に何を指してんの？直前の伊崎の話と関係しているのか、あるいは俺の知らない別の事例を念頭に置いてんのか。
+
+まぁ、冗談半分で書いたものをイチイチ真に受けているだけかもしれないけど、少なくともお前が何を知っていて何を推測していて、どういう事情からその話を持ち出したのかという点については、もう少し詳しく聞いてみたいと思います。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月19日 13:19"><a href=#chatlog__message-container-1572828527739412583>2026/11/19 13:19</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>突然現れたのあらん
+またしても突然現れた柊</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1572873933009588315 class=chatlog__message-container data-message-id=1572873933009588315><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1572814739170529340')"> 開口一番、古参過大評価の風潮についてご親切にハンネまで並べて意見求めてきたからそれなりの持論は持ってると思ったんだけどそこの話はどこへやら。のあらんに対する俺の認識文だけに引っ張られたのな。
+
+こういう締まりの悪い質問責めスタンスを採用してしまうような奴と同一人物扱いされてたのはマジで癪。質問内容が二択であるのにも関わらず、その二項対立が読み取れないんだわ。
+
+俺が憶測を披露しているって前提が置かれてる上で「これって何かしらの情報を踏まえた上での推測なのか」、「それとも単に思い付きでそういう可能性を挙げてみただけなのか」って二択の質問を飛ばしてきてるわけだけど、
+
+まず憶測ってのが確かな根拠もなくいい加減に推測することだよな？だから定義に則れば憶測は推測の一種であるとも言える。その上で真っ先に思ったのは&quot;何かしらの情報をも踏まえない推測（憶測）って何？&quot;ってことなんだよな。陰謀論や都市伝説の主張にさえある程度の情報が与えられているわけで、そういった憶測の中で&quot;情報&quot;を踏まえないケースって例えば何があるわけ？
+
+そんな疑問を抱えた状態で次の選択肢に移れば、そこにあるのは&quot;単に思いつき&quot;って言葉くらいで、そんなんじゃ解釈を絞れたもんじゃない。くだらない質問責めスタンスに回ってるくせに質問内容が漠然としてるって終わりじゃねぇか？
+
+その質問の中でなにをどう差別化してるのかが見えてこない上、各選択肢の範囲も分からない。せめて情報がなにかみたいな話を少し掘ってればそれっぽい回答しただろうけど、講義や授業でもあるまいし、こんなレベルの質問ではマジで答える気すらおきないわ。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月19日 16:19"><a href=#chatlog__message-container-1572873933009588315>2026/11/19 16:19</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>単純に相手の見解が気になったという名目で投げた質問で、何か食い違いが生じれば突いてやるかあ、くらいに考えていた訳。そもそも俺が三人の名前を挙げて意見を求めたからといって、それに見合うだけの持論を披露しなきゃ変になる話でもないだろ。勝手に期待を膨らませて思い描いていた展開にならなかった途端に「締まりの悪い質問責めスタンス」だの「同一人物扱いされて癪」だのギャーギャー喚き立てられてもマジ知ったこっちゃねえしw  俺の質問姿勢が咎められる道理なんて当然全くねえからな？
+
+んで、本題。
+
+まず「何かしらの情報をも踏まえない推測（憶測）って何？」って話をしてるけど、俺がそんなことを問題にしてる箇所はどこにあんの？「何かしらの情報を踏まえない推測」なんて話はいつしたわけ？
+
+俺は、お前がどういう情報を踏まえて推測をしたのか、あるいは単に思い付きでそういう可能性を挙げただけなのかって趣旨の問いを投げかけたと思うんだけど。
+
+それとも、お前の理屈では、情報に基づく推察と思い付きによる可能性の提示を対置しただけで、後者には如何なる情報も介在していないという条件まで付随することになるのかな？まぁ、どうにも要領を得ねえよな。
+
+まぁ、ひとまずお前の真意については判断を留保した上で話すけど、そもそも俺が『憶測』と口にしたことで、何の情報も伴わない推測についてまで説明しなきゃならねえ筋合いがマジ何処にあるんだよ？ってなるし、憶測ってのは確かな根拠もないまま物事を推し量ることだと御前自身も説明している訳だろ？だとするなら、何らかの情報を手掛かりにしていたところで、それが当該推測を裏付けるに足るものでなければ、依然として憶測の域を出ない場合はある訳で、何らかの情報を得ている事と、それが確たる根拠として成立している事は同義ではない。そうした区別を踏まえれば、俺が『憶測』という語を用いたことについても情報の存在を否定する趣旨ではないと思うよ。
+
+っつーか、この辺りの事情については俺なりに必要な説明を既に尽くしてやったつもり。
+
+お前自身、のあらんの素性について『それは誰ですか？』と確認を求める一方で喧嘩独学が伊崎の垢で敗れたことと、のあらんがその代替として登場した可能性を関連付けるなど、まぁかなり踏み込んだ推察を披露していたわけで、そこまで踏み込んだ話をするからには何か事情を知っているのか、あるいは両者の関係についてはろくに知らず単に思い付いた可能性を披露してみただけなのか、まぁココを聞いたのな。これで十分だと思うよ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">陰謀論や都市伝説の主張にさえある程度の情報が与えられている
+</div></div>
+んだから何って感じにしかならんくね？
+
+まぁ、一連の指摘から察するに俺の質問には明確性が欠けているという見立てを示したいのかな？って思うけど、少なくとも今お前が縷々指摘を加えている事柄に目を向ける限り、俺が実際に質問した事とは違う問題を持ち出している部分があるんじゃないかと思えて仕方ないから、それで質問の質を云々されても、まずお前の解釈が俺の問い掛けと噛み合ってねえんじゃないのとしか今んところ思えないかな。</span> <span class=chatlog__edited-timestamp title="2026年11月19日 17:01">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1572902987016179836 class=chatlog__message-container data-message-id=1572902987016179836><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1572873933009588315')"> 単純に相手の見解が気になったという名目で投げた質問で、何か食い違いが生じれば突いてやるかあ、くらいに考えていた訳。そもそも俺が三人の名前を挙げて意見を求めたからといって、それに見合うだけの持論を披露しなきゃ変になる話でもないだろ。勝手に期待を膨らませて思い描いていた展開にならなかった途端に「締まりの悪い質問責めスタンス」だの「同一人物扱いされて癪」だのギャーギャー喚き立てられてもマジ知ったこっちゃねえしw  俺の質問姿勢が咎められる道理なんて当然全くねえからな？
+
+んで、本題。
+
+まず「何かしらの情報をも踏まえない推測（憶測）って何？」って話をしてるけど、俺がそんなことを問題にしてる箇所はどこにあんの？「何かしらの情報を踏まえない推測」なんて話はいつしたわけ？
+
+俺は、お前がどういう情報を踏まえて推測をしたのか、あるいは単に思い付きでそういう可能性を挙げただけなのかって趣旨の問いを投げかけたと思うんだけど。
+
+それとも、お前の理屈では、情報に基づく推察と思い付きによる可能性の提示を対置しただけで、後者には如何なる情報も介在していないという条件まで付随することになるのかな？まぁ、どうにも要領を得ねえよな。
+
+まぁ、ひとまずお前の真意については判断を留保した上で話すけど、そもそも俺が『憶測』と口にしたことで、何の情報も伴わない推測についてまで説明しなきゃならねえ筋合いがマジ何処にあるんだよ？ってなるし、憶測ってのは確かな根拠もないまま物事を推し量ることだと御前自身も説明している訳だろ？だとするなら、何らかの情報を手掛かりにしていたところで、それが当該推測を裏付けるに足るものでなければ、依然として憶測の域を出ない場合はある訳で、何らかの情報を得ている事と、それが確たる根拠として成立している事は同義ではない。そうした区別を踏まえれば、俺が『憶測』という語を用いたことについても情報の存在を否定する趣旨ではないと思うよ。
+
+っつーか、この辺りの事情については俺なりに必要な説明を既に尽くしてやったつもり。
+
+お前自身、のあらんの素性について『それは誰ですか？』と確認を求める一方で喧嘩独学が伊崎の垢で敗れたことと、のあらんがその代替として登場した可能性を関連付けるなど、まぁかなり踏み込んだ推察を披露していたわけで、そこまで踏み込んだ話をするからには何か事情を知っているのか、あるいは両者の関係についてはろくに知らず単に思い付いた可能性を披露してみただけなのか、まぁココを聞いたのな。これで十分だと思うよ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">陰謀論や都市伝説の主張にさえある程度の情報が与えられている
+</div></div>
+んだから何って感じにしかならんくね？
+
+まぁ、一連の指摘から察するに俺の質問には明確性が欠けているという見立てを示したいのかな？って思うけど、少なくとも今お前が縷々指摘を加えている事柄に目を向ける限り、俺が実際に質問した事とは違う問題を持ち出している部分があるんじゃないかと思えて仕方ないから、それで質問の質を云々されても、まずお前の解釈が俺の問い掛けと噛み合ってねえんじゃないのとしか今んところ思えないかな。 </span> <span class=chatlog__reply-edited-timestamp title="2026年11月19日 17:01">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月19日 18:14"><a href=#chatlog__message-container-1572902987016179836>2026/11/19 18:14</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>お前のレスが俺の思い描いてた予想とは違ってたから、締まりの悪い質問責めスタンスだ！って言ってるんじゃねぇんだよな...wお前が質問責めみたいなくだらないスタンスに回ってるくせに解釈が漠然としてて定まらない、締まりの悪い疑問文投げかけてきたから言ってんだよ（呆）
+
+しかもお前一所懸命に『何かしらの情報を踏まえてたとしても、憶測の定義の要件は満たすんだ！』とか的外れで無駄な主張を書き込んでるけど、マジで内容追えてんのか？w
+
+不安になってきたから俺の主張をもう1回、馬鹿でもわかるようにちゃんと書くからしっかりと読むんだぞ？いいな？
+
+お前は俺の真意を伺うべく二択の質問を投げかけた訳だよな？それが「何らかの情報を踏まえた推測」なのかそれとも「単なる思いつき」なのかってもの。
+
+お前はこの場に於いて、何の情報も踏まえない推測について見解を示すことを見送ったけど、まず、憶測が推測の一種であり、推測（憶測）がいずれも何らかの情報を踏まえた上で行われる行為であるとすれば、その質問は愚問じゃねぇの？って話。
+
+だって「何らかの情報を踏まえた推測」っていうのが憶測や推測に関して、いずれのケースに於いても当てはまる回答なのであれば、お前の質問は言わずもがな、聞くまでもなく、前者で正解の愚問じゃん。
+
+（もちろん情報の定義によるが）
+
+わざわざ二択の質問形式を取ってるのに、前者の内容で答えが自明であるならその質問自体意味が分からねぇだろ。
+
+例えばの話をするぞ、例えばの。
+
+【これは君が書いた三角形だね。これは作図した図形ですか？それとも単に書いただけ？】
+
+とか言われたら、は？ってなるのと同じで、その質問に於いてわざわざ二択にした意味も分からなければ、各選択肢の範囲も曖昧で分からないわけ。三角形は言わずもがな図形だし、単に書いただけってのも何に対する対照関係を示してるの？ってなるよな？
+
+これが俺の前レスの内容で、それ故に&quot;情報&quot;という言葉についての説明がなかったことを指摘したわけ。
+
+そんで、次。
+結局君はこのレスで情報について具体化してるね。そうせざるを得なかったとも言えるけど、結論、情報ってのは事情だったわけだろ？
+
+また後に続く「それとも両者の関係についてはろくに知らず」というセンテンスから&quot;両者の関係における事情&quot;という対照性が前者にあったことも読み取れる。
+
+事情... 物事がある状態に至るまでの理由や状態。また、その結果。事の次第。
+
+事情...物事の表面からは分からない背景や周辺の状態。
+
+ほら、&quot;せめて情報が何かみたいな話を少し掘ってたら答えてた&quot;っていう俺の前レスの意見はその通りで、だいぶ解釈が絞れるよな。
+
+お前の当初の書き方では&quot;情報&quot;が両者の関係に於ける事情（同一人物説の原因となるようなもの）とまでは絞ることは出来ないし、明らかに語義の範囲に差があるよね。その上で俺はお前の（当初の）質問が締まりの悪い曖昧な愚問だって主張してた訳だけど、これって本当に解釈が噛み合わなかった別問題の話って言えんの？仮に言えるならそれはなんで？
+
+そして最後に
+
+お前は俺の返答を得る前に、「のあらんって喧嘩独学が用意した新キャラ？」っていう皮肉で書いた内容に対して&quot;憶測&quot;であるというような前提を置いてたけど、これって彼への不案内を匂わせる俺の発言に由来してるのかな？俺がなんらかの事情を知っているという可能性は考えても、その掴んだ事情の内容が確度の高い情報であった場合は考えなかった？</span></div><div class=chatlog__reactions><div class=chatlog__reaction title=heart><img class="chatlog__emoji chatlog__emoji--small" alt=❤️ src=https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2764.svg loading=lazy> <span class=chatlog__reaction-count>1</span></div></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1573266526172090379 class=chatlog__message-container data-message-id=1573266526172090379><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月20日 18:19"><a href=#chatlog__message-container-1573266526172090379>2026/11/20 18:19</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>明日くらいには返すと思う。
+リアル忙しすぎて手付けれない。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1574076446886989956 class=chatlog__message-container data-message-id=1574076446886989956><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月22日 23:57"><a href=#chatlog__message-container-1574076446886989956>2026/11/22 23:57</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>遅くなってごめんな、ようやく返せる時間が出来たから、使える時間使っえ返すわ。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1574087173727330386 class=chatlog__message-container data-message-id=1574087173727330386><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1572902987016179836')"> お前のレスが俺の思い描いてた予想とは違ってたから、締まりの悪い質問責めスタンスだ！って言ってるんじゃねぇんだよな...wお前が質問責めみたいなくだらないスタンスに回ってるくせに解釈が漠然としてて定まらない、締まりの悪い疑問文投げかけてきたから言ってんだよ（呆）
+
+しかもお前一所懸命に『何かしらの情報を踏まえてたとしても、憶測の定義の要件は満たすんだ！』とか的外れで無駄な主張を書き込んでるけど、マジで内容追えてんのか？w
+
+不安になってきたから俺の主張をもう1回、馬鹿でもわかるようにちゃんと書くからしっかりと読むんだぞ？いいな？
+
+お前は俺の真意を伺うべく二択の質問を投げかけた訳だよな？それが「何らかの情報を踏まえた推測」なのかそれとも「単なる思いつき」なのかってもの。
+
+お前はこの場に於いて、何の情報も踏まえない推測について見解を示すことを見送ったけど、まず、憶測が推測の一種であり、推測（憶測）がいずれも何らかの情報を踏まえた上で行われる行為であるとすれば、その質問は愚問じゃねぇの？って話。
+
+だって「何らかの情報を踏まえた推測」っていうのが憶測や推測に関して、いずれのケースに於いても当てはまる回答なのであれば、お前の質問は言わずもがな、聞くまでもなく、前者で正解の愚問じゃん。
+
+（もちろん情報の定義によるが）
+
+わざわざ二択の質問形式を取ってるのに、前者の内容で答えが自明であるならその質問自体意味が分からねぇだろ。
+
+例えばの話をするぞ、例えばの。
+
+【これは君が書いた三角形だね。これは作図した図形ですか？それとも単に書いただけ？】
+
+とか言われたら、は？ってなるのと同じで、その質問に於いてわざわざ二択にした意味も分からなければ、各選択肢の範囲も曖昧で分からないわけ。三角形は言わずもがな図形だし、単に書いただけってのも何に対する対照関係を示してるの？ってなるよな？
+
+これが俺の前レスの内容で、それ故に&quot;情報&quot;という言葉についての説明がなかったことを指摘したわけ。
+
+そんで、次。
+結局君はこのレスで情報について具体化してるね。そうせざるを得なかったとも言えるけど、結論、情報ってのは事情だったわけだろ？
+
+また後に続く「それとも両者の関係についてはろくに知らず」というセンテンスから&quot;両者の関係における事情&quot;という対照性が前者にあったことも読み取れる。
+
+事情... 物事がある状態に至るまでの理由や状態。また、その結果。事の次第。
+
+事情...物事の表面からは分からない背景や周辺の状態。
+
+ほら、&quot;せめて情報が何かみたいな話を少し掘ってたら答えてた&quot;っていう俺の前レスの意見はその通りで、だいぶ解釈が絞れるよな。
+
+お前の当初の書き方では&quot;情報&quot;が両者の関係に於ける事情（同一人物説の原因となるようなもの）とまでは絞ることは出来ないし、明らかに語義の範囲に差があるよね。その上で俺はお前の（当初の）質問が締まりの悪い曖昧な愚問だって主張してた訳だけど、これって本当に解釈が噛み合わなかった別問題の話って言えんの？仮に言えるならそれはなんで？
+
+そして最後に
+
+お前は俺の返答を得る前に、「のあらんって喧嘩独学が用意した新キャラ？」っていう皮肉で書いた内容に対して&quot;憶測&quot;であるというような前提を置いてたけど、これって彼への不案内を匂わせる俺の発言に由来してるのかな？俺がなんらかの事情を知っているという可能性は考えても、その掴んだ事情の内容が確度の高い情報であった場合は考えなかった？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月23日 0:40"><a href=#chatlog__message-container-1574087173727330386>2026/11/23 0:40</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>質問という営みをお前がどう位置付けてんのかイマイチ輪郭が見えてこねえわ。俺が一方的に疑問文を連射して回答を強要しているならまだしも、最初にお前の見解を伺って、その返答の中で引っ掛かった箇所について改めて問いを差し向けたって経緯だよな？その上でお前は質問の曖昧さを槍玉に挙げてる訳だけど、問いの輪郭が多少ぼやけていることと、質問を介して相手の認識を探ろうとするスタンス自体が下らねえことって、そもそも批判のレイヤーが違わないですかね。マジなんなら俺は最初のレスで”冗談半分で書いたものをイチイチ真に受けているだけかもしれない”って可能性まで勘案してんじゃねえの？恰も俺が自分の解釈を一方的に押し付けて返答を迫っていたかのように語られても結構マジで俺、意味ワカメ？っつーか？疑問符しか浮かばねえんだけど？w  まぁ？最大限好意的に解釈して強いて答えるなら、お前が問題にしてるのは質問責めという形式でなく、問いの明晰性云々じゃね？って思います。こういう雑な印象付けも大概にしてな。
+
+そんで。
+
+【何かしらの情報を踏まえた上での推測なのか、それとも単に思い付きでそういう可能性を挙げてみただけ？】
+
+当初の質問をそのまま読み返してみれば、俺が照会しようとしていたのは、そうした推測を披露するに至った事情や、その認識の出所についてだったと読み取れるんじゃないかな？まあ、お前の言う『推測がいずれも何らかの情報を踏まえた上で行われる行為なら前者で正解』という話も情報という概念をそこまでワイドに捉えるなら確かにそうなるんだろうけど、だからといって俺が当初からそうした広範な射程で『情報』という語を運用していたとまで見做せる物なのかな？
+
+のあらんという人物について『それは誰ですか？』と尋ねるほど事情に疎い様子なのにも拘わらず、その人物と喧嘩独学との関係については何故か具体的な見立てを披瀝している。そういう発言を目にすれば、そりゃあ”何かしらの情報を踏まえた上での推測なのか”って疑問が湧いても不自然だとは思わないし、そう問われるのも無理からぬ話だと思ってる。
+
+もっとも、先に提示した二つの可能性が相互排他的な関係にあるか否かについては、ひとまず判断をペンディングするとして、寧ろ、何れの推測にも一定の情報が介在するという前提を呑んだところで、その情報が当該推測を支える根拠として如何ほどのウェイトを持つのかによって、なお両者を区別する余地は残されていると思ってる。例えば、伊崎という人物の名前を知っていた程度なのか、それとも喧嘩独学との関連性を示唆する具体的な事情まで把握していたのか。同じく情報を踏まえた推察であっても、その根拠の中身には相応の落差がある訳よ。
+
+
+まぁ質問の明確さについては俺が最初から情報の範囲を十分に絞り込んでなかったって部分もあるし、そこはいいや。
+
+んで、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">三角形
+</div></div>
+ｺﾚに関しては俺が当初の質問で”何を知っていて何を推測していて、どういう事情からその話を持ち出したのか”って部分を前景化してるのもあって、対比表現としてそこまで不自然だとは思わないし、普通に通じるものだと思ってるわ。文意ってのは個々の語句だけで完結するものじゃなく、文章全体のコンテクストから汲み取られるものだしな。それにお前の例でも、一定の手順に則って作図したのか、あるいは特段そうしたプロセスを踏まず単に描いただけなのかって読み筋は成立する。そりゃあ三角形が図形であることに変わりはないとして、俺に言わせれば、だから何？って感じだし、俺が照準を合わせているのも情報の有無それ自体というより「その情報がどういう性質のものだったのか」な訳よ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">憶測
+</div></div>
+ｺﾚに関してはお前が「それは誰ですか？」とまで言ってるのもあって、具体的な根拠が不透明な推測として受け取ったってだけ。別にお前が何らかの事情を知悉している可能性まで排除していた訳でもないし、むしろその可能性を視野に入れていたからこそ、情報を踏まえた上での推測なのかって質問を投げてる。確度の高い情報を掴んでいたのであれば、その内容次第で憶測というラベリングが妥当だったかどうかも変わるだろうしな。ただ、どのみち、そこを確かめる前に憶測と表現したのは厳密性を欠いていたかもしれない。だからといって俺が確かな根拠の存在を否認していたことにはならないと思うし、お前がどんな事情を把握しているのか確かめたかったって趣旨は変わらない。</span> <span class=chatlog__edited-timestamp title="2026年11月23日 1:13">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1574207928670355660 class=chatlog__message-container data-message-id=1574207928670355660><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1574087173727330386')"> 質問という営みをお前がどう位置付けてんのかイマイチ輪郭が見えてこねえわ。俺が一方的に疑問文を連射して回答を強要しているならまだしも、最初にお前の見解を伺って、その返答の中で引っ掛かった箇所について改めて問いを差し向けたって経緯だよな？その上でお前は質問の曖昧さを槍玉に挙げてる訳だけど、問いの輪郭が多少ぼやけていることと、質問を介して相手の認識を探ろうとするスタンス自体が下らねえことって、そもそも批判のレイヤーが違わないですかね。マジなんなら俺は最初のレスで”冗談半分で書いたものをイチイチ真に受けているだけかもしれない”って可能性まで勘案してんじゃねえの？恰も俺が自分の解釈を一方的に押し付けて返答を迫っていたかのように語られても結構マジで俺、意味ワカメ？っつーか？疑問符しか浮かばねえんだけど？w  まぁ？最大限好意的に解釈して強いて答えるなら、お前が問題にしてるのは質問責めという形式でなく、問いの明晰性云々じゃね？って思います。こういう雑な印象付けも大概にしてな。
+
+そんで。
+
+【何かしらの情報を踏まえた上での推測なのか、それとも単に思い付きでそういう可能性を挙げてみただけ？】
+
+当初の質問をそのまま読み返してみれば、俺が照会しようとしていたのは、そうした推測を披露するに至った事情や、その認識の出所についてだったと読み取れるんじゃないかな？まあ、お前の言う『推測がいずれも何らかの情報を踏まえた上で行われる行為なら前者で正解』という話も情報という概念をそこまでワイドに捉えるなら確かにそうなるんだろうけど、だからといって俺が当初からそうした広範な射程で『情報』という語を運用していたとまで見做せる物なのかな？
+
+のあらんという人物について『それは誰ですか？』と尋ねるほど事情に疎い様子なのにも拘わらず、その人物と喧嘩独学との関係については何故か具体的な見立てを披瀝している。そういう発言を目にすれば、そりゃあ”何かしらの情報を踏まえた上での推測なのか”って疑問が湧いても不自然だとは思わないし、そう問われるのも無理からぬ話だと思ってる。
+
+もっとも、先に提示した二つの可能性が相互排他的な関係にあるか否かについては、ひとまず判断をペンディングするとして、寧ろ、何れの推測にも一定の情報が介在するという前提を呑んだところで、その情報が当該推測を支える根拠として如何ほどのウェイトを持つのかによって、なお両者を区別する余地は残されていると思ってる。例えば、伊崎という人物の名前を知っていた程度なのか、それとも喧嘩独学との関連性を示唆する具体的な事情まで把握していたのか。同じく情報を踏まえた推察であっても、その根拠の中身には相応の落差がある訳よ。
+
+
+まぁ質問の明確さについては俺が最初から情報の範囲を十分に絞り込んでなかったって部分もあるし、そこはいいや。
+
+んで、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">三角形
+</div></div>
+ｺﾚに関しては俺が当初の質問で”何を知っていて何を推測していて、どういう事情からその話を持ち出したのか”って部分を前景化してるのもあって、対比表現としてそこまで不自然だとは思わないし、普通に通じるものだと思ってるわ。文意ってのは個々の語句だけで完結するものじゃなく、文章全体のコンテクストから汲み取られるものだしな。それにお前の例でも、一定の手順に則って作図したのか、あるいは特段そうしたプロセスを踏まず単に描いただけなのかって読み筋は成立する。そりゃあ三角形が図形であることに変わりはないとして、俺に言わせれば、だから何？って感じだし、俺が照準を合わせているのも情報の有無それ自体というより「その情報がどういう性質のものだったのか」な訳よ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">憶測
+</div></div>
+ｺﾚに関してはお前が「それは誰ですか？」とまで言ってるのもあって、具体的な根拠が不透明な推測として受け取ったってだけ。別にお前が何らかの事情を知悉している可能性まで排除していた訳でもないし、むしろその可能性を視野に入れていたからこそ、情報を踏まえた上での推測なのかって質問を投げてる。確度の高い情報を掴んでいたのであれば、その内容次第で憶測というラベリングが妥当だったかどうかも変わるだろうしな。ただ、どのみち、そこを確かめる前に憶測と表現したのは厳密性を欠いていたかもしれない。だからといって俺が確かな根拠の存在を否認していたことにはならないと思うし、お前がどんな事情を把握しているのか確かめたかったって趣旨は変わらない。 </span> <span class=chatlog__reply-edited-timestamp title="2026年11月23日 1:13">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月23日 8:40"><a href=#chatlog__message-container-1574207928670355660>2026/11/23 8:40</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>うんうん、最初に見解を伺って？それでそれで？俺の話を聞いて引っかかったところに？改めて問いを差し向けたんだね？ほなっ、その過程でお前の主張や持論はどれだけあったわけ？皆無に等しかったよな。
+
+初っ端、この界隈の風潮だなんてテーマで話を持ち掛けてきたから、社会風刺的な話題で戦うのかと思ったら、お前の意見や思想、心中は見えず終い。ただただ俺の意見を求められただけ。
+
+しかも俺が１レス目でわざわざ答えてやった内容の八割は無視。返ってきたものを強いて挙げるなら、「なるほどね。ありがとう。」って言葉くらいやん。
+
+くだらねぇに決まってんだろこんなん。なに？お前は俺が印象操作してるって言いたいわけ？ならお前の冒頭2レスもう1回見つめ直してみたら？
+
+お前の目的や意図、真意なんて一切関係ない。事実としてお前質問くらいのことしかしてねぇから。
+
+なにが雑な印象付けも大概にしろ！なのか俺の方こそワケワカメなんだわ。これを質問責めスタンスだって表現することも、くだらないって論うことも至極真っ当な評価としか思わねぇわ。
+
+んで？挙句の果てに？
+
+持論や意見の旨味さえ削り落としたお前のつまらん文章に残された数少ない質問の部分があんな漠然としてる上に対照性さえも覚束無い2択の駄文な訳だろ？そこだよ、そこ。そこに対してマジでクソレベル低いって言ってんだよ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">お前が問題にしてるのは質問責めという形式ではなく問いの明晰性じゃね？って思います
+</div></div>
+とか言ってるけど、普通に持論や意見が盛り込まれてりゃあ、わざわざそんな質問の抽象度の話にフォーカスしてねぇんだわ。それこそ主張が残ってればいくらでも展開出来たんだから。普通にスタンスの話も質問の抽象度の話も地続きなことに気づけや。
+
+ついでにだけど、これお前が厄介なスタンス取ってるって話でもないからね？普通にお前の立ち回りって質問責めとして見たとしてもガチで弱いから。
+
+マジで見る目ない奴多すぎるよな。こんな糞雑魚でも披瀝だの知悉だのペンディングだのと賢そうな言葉並べてりゃあ、よっぽどアホでもない限りそっちに引っ張られて上層にまでﾖｲｼｮしてくれる感じなん？
+
+まぁいいや、次。
+
+情報の定義の話だけど、別に俺も当初からそんな広義の意味として汲み取ってた訳じゃねぇからな。何処ぞの馬鹿が大切な確認を保留したり、「情報を踏まえていても憶測が成立する」とか的外れなこと抜かしてたりしたから、馬鹿にも分かる説明として極端な話しただけで俺は一貫として&quot;情報&quot;だけじゃ抽象的で分からないよって話しかしてない。
+
+まずお前が見送ってしまった「なんの情報も踏まえない推測とはなにか」って確認の価値について話すけど、仮にお前がコレを答えていれば俺は質問の中にあった情報についての解像度が上がったし、俺がその質問に答える上でも重要なヒントになったわけ。
+
+お前がいくらココで&quot;こういう想定もできる&quot;って、これまた憶測の域をでないような解釈の話をしようが、問題は&quot;こうじゃない想定もできる&quot;ってとこにある訳で、まず以てこういう状況を生み出してしまうような判断材料の少ない疑問文を送ってるのが欠陥なんだから、どの道お前が先述した質問内容がゴミであることに変わりはないし、諦めた方がいいよ。
+
+三角形の対照関係の話もココと同じね。親切と勝手っていうのは紙一重で、&quot;単に書いただけ&quot;ってのを親切に&quot;手順に則ってない書き方&quot;と意訳したとしても、それが正解とは限らねぇだろ。例えばそれは手順を基準にしたものではなく&quot;書くという意図の有無&quot;が基準かもしれないし、宿題やノルマとして「作図をして提出しろ」という課題があった背景まで妄想すれば、提出物としての作図された三角形なのか、提出前の練習等から試し書きされたものなのかを問うてる可能性まである訳で。
+
+まぁ例え話として出したに過ぎないからここはそんなに深堀らなくてもいいと思うんだけど、
+
+以上の点を踏まえでも尚、「何を知っていて〜（略）〜持ち出したのか」っていう言葉の存在を理由に対照性やら解釈が限定できるっていいたいなら、それがなぜそう言えるかをもっと肉付けしてね。
+
+最後のトコはなんらかの確実性の高い事情を俺が知っている可能性があったのにあの段階で&quot;憶測&quot;扱いをしてしまったのは不適切だったって風に解釈しても大丈夫かー？</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1574350481508278337 class=chatlog__message-container data-message-id=1574350481508278337><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1574207928670355660')"> うんうん、最初に見解を伺って？それでそれで？俺の話を聞いて引っかかったところに？改めて問いを差し向けたんだね？ほなっ、その過程でお前の主張や持論はどれだけあったわけ？皆無に等しかったよな。
+
+初っ端、この界隈の風潮だなんてテーマで話を持ち掛けてきたから、社会風刺的な話題で戦うのかと思ったら、お前の意見や思想、心中は見えず終い。ただただ俺の意見を求められただけ。
+
+しかも俺が１レス目でわざわざ答えてやった内容の八割は無視。返ってきたものを強いて挙げるなら、「なるほどね。ありがとう。」って言葉くらいやん。
+
+くだらねぇに決まってんだろこんなん。なに？お前は俺が印象操作してるって言いたいわけ？ならお前の冒頭2レスもう1回見つめ直してみたら？
+
+お前の目的や意図、真意なんて一切関係ない。事実としてお前質問くらいのことしかしてねぇから。
+
+なにが雑な印象付けも大概にしろ！なのか俺の方こそワケワカメなんだわ。これを質問責めスタンスだって表現することも、くだらないって論うことも至極真っ当な評価としか思わねぇわ。
+
+んで？挙句の果てに？
+
+持論や意見の旨味さえ削り落としたお前のつまらん文章に残された数少ない質問の部分があんな漠然としてる上に対照性さえも覚束無い2択の駄文な訳だろ？そこだよ、そこ。そこに対してマジでクソレベル低いって言ってんだよ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">お前が問題にしてるのは質問責めという形式ではなく問いの明晰性じゃね？って思います
+</div></div>
+とか言ってるけど、普通に持論や意見が盛り込まれてりゃあ、わざわざそんな質問の抽象度の話にフォーカスしてねぇんだわ。それこそ主張が残ってればいくらでも展開出来たんだから。普通にスタンスの話も質問の抽象度の話も地続きなことに気づけや。
+
+ついでにだけど、これお前が厄介なスタンス取ってるって話でもないからね？普通にお前の立ち回りって質問責めとして見たとしてもガチで弱いから。
+
+マジで見る目ない奴多すぎるよな。こんな糞雑魚でも披瀝だの知悉だのペンディングだのと賢そうな言葉並べてりゃあ、よっぽどアホでもない限りそっちに引っ張られて上層にまでﾖｲｼｮしてくれる感じなん？
+
+まぁいいや、次。
+
+情報の定義の話だけど、別に俺も当初からそんな広義の意味として汲み取ってた訳じゃねぇからな。何処ぞの馬鹿が大切な確認を保留したり、「情報を踏まえていても憶測が成立する」とか的外れなこと抜かしてたりしたから、馬鹿にも分かる説明として極端な話しただけで俺は一貫として&quot;情報&quot;だけじゃ抽象的で分からないよって話しかしてない。
+
+まずお前が見送ってしまった「なんの情報も踏まえない推測とはなにか」って確認の価値について話すけど、仮にお前がコレを答えていれば俺は質問の中にあった情報についての解像度が上がったし、俺がその質問に答える上でも重要なヒントになったわけ。
+
+お前がいくらココで&quot;こういう想定もできる&quot;って、これまた憶測の域をでないような解釈の話をしようが、問題は&quot;こうじゃない想定もできる&quot;ってとこにある訳で、まず以てこういう状況を生み出してしまうような判断材料の少ない疑問文を送ってるのが欠陥なんだから、どの道お前が先述した質問内容がゴミであることに変わりはないし、諦めた方がいいよ。
+
+三角形の対照関係の話もココと同じね。親切と勝手っていうのは紙一重で、&quot;単に書いただけ&quot;ってのを親切に&quot;手順に則ってない書き方&quot;と意訳したとしても、それが正解とは限らねぇだろ。例えばそれは手順を基準にしたものではなく&quot;書くという意図の有無&quot;が基準かもしれないし、宿題やノルマとして「作図をして提出しろ」という課題があった背景まで妄想すれば、提出物としての作図された三角形なのか、提出前の練習等から試し書きされたものなのかを問うてる可能性まである訳で。
+
+まぁ例え話として出したに過ぎないからここはそんなに深堀らなくてもいいと思うんだけど、
+
+以上の点を踏まえでも尚、「何を知っていて〜（略）〜持ち出したのか」っていう言葉の存在を理由に対照性やら解釈が限定できるっていいたいなら、それがなぜそう言えるかをもっと肉付けしてね。
+
+最後のトコはなんらかの確実性の高い事情を俺が知っている可能性があったのにあの段階で&quot;憶測&quot;扱いをしてしまったのは不適切だったって風に解釈しても大丈夫かー？ </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月23日 18:06"><a href=#chatlog__message-container-1574350481508278337>2026/11/23 18:06</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あのな。俺は初っ端からお前に喧嘩を吹っ掛けていないんだぞ？
+ただお前に「質問」、要するに古参過大評価の風潮についてどういう所見を持ってるのか尋ねて、その返答の中で気に掛かった箇所について改めて問いを差し向けただけな訳。まあ欲を言ってしまえば、仮に論争へ発展させるにしても、お前が如何なる認識を持ってるのか確認してから俺は進めたかったわけ。それこそ開口一番、自説を披瀝する必要があるのか？ないのか？そんなもん俺の目的や会話の運び方次第で決めていい訳よ。
+つまり『お前の見解を知りたい』という目的に即して質問を差し向けてる訳な？
+
+で？その過程で俺の持論が披露されてなかったのは何故なのか？
+
+ここ、出すぎた立場を取ったなってイメージ。
+まあ、そもそも俺がお前に持論を披瀝するなんて一言もコミットしてないわけ。
+「お前の見解を聞きたい」訳よ。マジそれだけでさ、ただ知りたかった訳よ。
+こんな風に、わざわざ三人のハンネまで列挙して見解を求めてでもな？これって態々俺が噛み砕いて説明せずとも、中学生程度の読解力でもあれば、読み取れる文脈になってるはずだからな？俺は初手のレスで「ちょっと見解を聞いてみたい」とまで明記してる。
+
+どうしてか分かる？簡単なんだよ。
+
+「見解を聞きたい」からだよ。
+「持論を披露したい」じゃなくて。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">事実として質問くらいのことしかしてねぇから
+</div></div>
+でもねえからな？
+雑談でも触れたやん。「気になることあるから〜」って。初手から質問するために話しかけてんだって。もうお前はマジでいいってw
+俺が自説を披露してないことなんて最初から否認してないし、その一点を根拠に質問責めだと形容しても構わねえけど、それを「くだらない」だの「弱い」だのと断じるに当たって、どんな評価尺度を持ち出してるのかって、話じゃん？どーみても。まあお前さぁ、雰囲気作りに徹しすぎて論理が疎かになってんだよ。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">八割無視
+</div></div>
+俺はそもそもお前の見解を聞きたかったのであって、その全容に逐一コメントを差し挟むために話しかけた訳じゃない。おぐりんについても、のきもちについても、お前がどう評価してるのかは把握できた。だから「なるほどね。ありがとう」と返した上で、気になった箇所について質問した。別にそれ以外の部分を理解してなかった訳でもなければ、意図的にスルーすることで何かを含意させたかった訳でもない。俺だって議論する際には相手の主張を取り上げて反駁すること位ある。だからお前がそういう展開を期待してたこと自体は理解できる。
+
+ただし、それに対して「持論が皆無に等しかった！」とか言われても普通にピンとこない。そりゃあ、俺がコンタクトを取った目的は一貫してお前の見解を聞くこと。持ち掛けた話も自説のプレゼンテーションじゃなくて「お前がどう思ってるのか」という質問。何が『持論がないから弱い』？
+お前も自分で言ってんじゃん。「社会風刺的な話題で戦うのかと思ったら」って。その時点でお前の憶断じゃん。だってそもそも、俺は見解を聞きたいって言ってんだろ！w
+
+お前はさぁ、誰かに「この映画どう思う？」って聞かれて感想を答えたら、そいつがお前の説明で気になった部分について質問してきたとして、そこで「お前の映画論はどこにあるんだ！質問ばっかりじゃねえか！」って憤然とし始める奴がいたらクッソキメェなとか思っちゃったりしない？？w
+ちなみに、そんな奴が自分の想定した遣り取りにならなかったことを根拠に「質問責めスタンスとしても弱い！」とか言い始めてるのが今回のお前ね。
+俺はお前が議論を期待してたことについては『まあそういう展開もあり得るよな』としか思わないけど、それを俺の立ち回りの欠陥としてカウントしようとしてるなら疑問でしかないよね。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">情報の話
+</div></div>
+複数の解釈が成立し得ることと、実際のコンテクストに照らしてその解釈がどの程度自然なのかって別問題じゃねえの？俺はお前がのあらんについて具体的な可能性を挙げていたから、その発言に至った経緯を照会したわけな。何なら「何を知っていて何を推測していて、どういう事情からその話を持ち出したのか」とまで書いてる。これを踏まえても尚、情報という語の意味領域が広いから質問として欠陥品なんだって話に何でなんの？
+別に、俺だって初めから解釈の余地を完全に封殺した質問しかしてない！って訳でもねえけどさあ、情報の射程をもう少し明示する余地があったことは認めるとして、</span> <span class=chatlog__edited-timestamp title="2026年11月25日 2:48">(edited)</span></div></div></div></div><div id=chatlog__message-container-1574350488118239275 class=chatlog__message-container data-message-id=1574350488118239275><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年11月23日 18:06">18:06</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>別解釈が可能だという一点だけを根拠に質問として機能不全だと扱う事は出来ないよな。お前が三角形の例であれこれ別の可能性を列挙してたけど、そもそも俺の質問にはお前の発言という具体的な文脈が付随してるんだよね。ごめんけど。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">憶測
+</div></div>
+確度の高い事情をお前が把握している可能性があることが分かるからこそ、俺はその可能性も織り込んで質問してるわけ。お前が確かな根拠を持っていたなら、その内容如何によって憶測という位置付けを再考する余地はあるだろうし、確認する前から断定調で扱った点については厳密性を欠いていたんじゃね？まぁ、だとしても、それと俺がお前の保有する情報について確認しようとしたことに何らかの抵触があるとは全く思わない。確かな事情を知ってる可能性を考えなかったのかって、考えたから聞いてんだよw
+
+こんな風に、質問の趣旨について説明を尽くしても結局お前が俎上に載せてるのは別の解釈ができるだの、俺の持論が披露されてないだのって話ばっかりなんだよね。肝心のお前が如何なる事情からあの発言に至ったのかについては未だに聞けてないし、最初に尋ねた「またしても」についても一切触れてない。まぁいいけど。
+質問がくだらないって話をするために、ここまであれこれ説明を重ねてるんだから、そろそろその質問が実際にどういう点で回答不能だったのかくらい具体的に示してくれてもよくない？どう思ってんの？
+
+こんなのが、何故か自分の期待した議論の形式こそがデフォルトであるかのような認識で、質問しかしてないだの持論がないだの騒ぎ始めるから、話も拗れるんだろうね。</span> <span class=chatlog__edited-timestamp title="2026年11月23日 18:38">(edited)</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1575039877823598613 class=chatlog__message-container data-message-id=1575039877823598613><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月25日 15:46"><a href=#chatlog__message-container-1575039877823598613>2026/11/25 15:46</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve><span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span> ごめん、リアル忙しくて喧嘩に集中出来ないわ。
+俺は降りる。また今度やろう。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1575041445621006429 class=chatlog__message-container data-message-id=1575041445621006429><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1574350488118239275')"> 別解釈が可能だという一点だけを根拠に質問として機能不全だと扱う事は出来ないよな。お前が三角形の例であれこれ別の可能性を列挙してたけど、そもそも俺の質問にはお前の発言という具体的な文脈が付随してるんだよね。ごめんけど。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">憶測
+</div></div>
+確度の高い事情をお前が把握している可能性があることが分かるからこそ、俺はその可能性も織り込んで質問してるわけ。お前が確かな根拠を持っていたなら、その内容如何によって憶測という位置付けを再考する余地はあるだろうし、確認する前から断定調で扱った点については厳密性を欠いていたんじゃね？まぁ、だとしても、それと俺がお前の保有する情報について確認しようとしたことに何らかの抵触があるとは全く思わない。確かな事情を知ってる可能性を考えなかったのかって、考えたから聞いてんだよw
+
+こんな風に、質問の趣旨について説明を尽くしても結局お前が俎上に載せてるのは別の解釈ができるだの、俺の持論が披露されてないだのって話ばっかりなんだよね。肝心のお前が如何なる事情からあの発言に至ったのかについては未だに聞けてないし、最初に尋ねた「またしても」についても一切触れてない。まぁいいけど。
+質問がくだらないって話をするために、ここまであれこれ説明を重ねてるんだから、そろそろその質問が実際にどういう点で回答不能だったのかくらい具体的に示してくれてもよくない？どう思ってんの？
+
+こんなのが、何故か自分の期待した議論の形式こそがデフォルトであるかのような認識で、質問しかしてないだの持論がないだの騒ぎ始めるから、話も拗れるんだろうね。 </span> <span class=chatlog__reply-edited-timestamp title="2026年11月23日 18:38">(edited)</span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月25日 15:52"><a href=#chatlog__message-container-1575041445621006429>2026/11/25 15:52</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>上層だと謳われ、紛れもない強者の一角として扱われてる柊の実態がコレ。なんかもう悲惨さに対しての衝撃と呆れが強すぎて、憂愁の念さえ出始めてる。いくら俺が真意や意図とは切り離して主張を展開しようが、次のレスではお気持ち表明。文章への評価に対して言うことがその文章を書いた時の目的の説明って的外れにも程があるだろ。根っからの言い訳マンなのか、それとも本気でその時の目的や意図が反論として有効だと捉えているのか。
+
+まず俺は質問責めスタンスに関して『お前が戦略的・意図的に採用した』なんて主張もしてなければ『お前は議論的義務を履行してない』なんて指摘もしていない。ただ&quot;くだらない&quot;という評価をしたのみ。
+
+そんな俺に、
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">「俺は初っ端からお前に喧嘩を吹っかけていない」
+「俺はただお前の見解を聞く目的でした」
+「俺には持論を披瀝する目的はありませんでした」
+「最初から質問するために話してます」
+</div></div>
+こんなお気持ち表明して何の反論のつもりだよ。
+
+これ読んでるひといるのか分からないけど、ある程度の実力備えてる人はいい加減気づき始めてるんじゃないの？こいつが上層だってことの異常性に。
+
+当たり前だけど俺の評価対象は一貫して柊の文章であって柊の意図や目的、精神的な内容ではないわけ。
+
+俺が質問責めスタンスだって言ってんのも、『柊が持論を述べずに俺の見解を求めるようなレスをしていた』という個別具体的な既成事実への表現に過ぎない。
+
+そして俺が&quot;くだらない&quot;という評価を降したのは既に説明した通り質問責めスタンスの性質としてある圧倒的な旨味の欠如が理由。思想や価値観、意見としてのコクを削ぎ落とした、ただ柊が気になることを聞いてるだけの文に対して&quot;くだらない&quot;と評価することに何の問題があるんだよって話。
+
+お前がいくら自分の&quot;つもり&quot;の話を広げようが、この評価に変わりはないな。これが仮にどんな崇高な理念や信念に基づいて送られていようが関係もない。つまらねぇ文はつまらねぇんだよ。
+
+冒頭のお前に喧嘩するつもりがあろうとなかろうと、事実としてここは喧嘩のために設けられたスレッドだし、お前が雑談目的で書いてる文章であろうとそれは&quot;喧嘩の場で言語化された読み物&quot;として俺は評価する。ましてやお前がいつ喧嘩モードに切り替わるのかも分からなければ、最初っから粗探しするという魂胆があったのかも分からない。確実に言えんのは俺と柊には喧嘩をするという合意があったことと、ここが喧嘩の場であるということ。
+
+ならば全然俺からお前のスタンスに対して攻撃的な批判したっておかしくないし、お前の映画の例え話だって、（リア友と映画行った後とかの意見交流でそれやってるならキモイけど）、普通に喧嘩の場で一方的に質問されてた奴が相手の持論や意見を聞き返す（あるいは意見の欠如を指摘する）行為ってよくあるでしょ。憤怒してるとかいう謎前提は置いといて。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">出過ぎた立場とったなってイメージ
+</div></div>
+とかバカ抜かしてるけど、全く出過ぎた立場じゃないです。質問責めをされた一人間として&quot;くだらない&quot;ものは&quot;くだらない&quot;って評価しただけなんだから。むしろ出過ぎた立場とってんのは柊の方で、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">くだらない質問責めスタンスに回ってるくせに質問内容が漠然としてるって終わりじゃねぇか？
+</div></div>
+って俺の発言の「くだらない質問責めスタンス」部分に過剰反応し過ぎなんだよ。お前は持論を述べずに質問しまくっていて、それに対して俺はくだらないという私見を述べたに過ぎない。これをやれ印象操作だの、やれ雰囲気作りだのと喚き散らかしてバカじゃねぇの？
+
+寧ろ重要なのって前レスでも述べた通り、
+
+①持論や意見のない質問責めスタンスをとっている
+②残された質問部分でさえ曖昧なものであった
+
+というこの地続きの関係性な訳じゃん。お前がどんなつもりでやり取りしてんのかなんて知ったこっちゃないからどうでもいいけど、持論も意見も書かねぇならせめて&quot;質問&quot;くらいはしっかりしててくれよ！っていう俺の批判は至極真っ当じゃね？
+
+俺に論理が疎かになってるとか抜かしてるけど、お前は反論さえ出来てないからな。ただの&quot;目的&quot;と&quot;意図&quot;の的外れなお気持ち表明とか笑わせんな雑魚が。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1575041462461136957 class=chatlog__message-container data-message-id=1575041462461136957><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1575041445621006429')"> 上層だと謳われ、紛れもない強者の一角として扱われてる柊の実態がコレ。なんかもう悲惨さに対しての衝撃と呆れが強すぎて、憂愁の念さえ出始めてる。いくら俺が真意や意図とは切り離して主張を展開しようが、次のレスではお気持ち表明。文章への評価に対して言うことがその文章を書いた時の目的の説明って的外れにも程があるだろ。根っからの言い訳マンなのか、それとも本気でその時の目的や意図が反論として有効だと捉えているのか。
+
+まず俺は質問責めスタンスに関して『お前が戦略的・意図的に採用した』なんて主張もしてなければ『お前は議論的義務を履行してない』なんて指摘もしていない。ただ&quot;くだらない&quot;という評価をしたのみ。
+
+そんな俺に、
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">「俺は初っ端からお前に喧嘩を吹っかけていない」
+「俺はただお前の見解を聞く目的でした」
+「俺には持論を披瀝する目的はありませんでした」
+「最初から質問するために話してます」
+</div></div>
+こんなお気持ち表明して何の反論のつもりだよ。
+
+これ読んでるひといるのか分からないけど、ある程度の実力備えてる人はいい加減気づき始めてるんじゃないの？こいつが上層だってことの異常性に。
+
+当たり前だけど俺の評価対象は一貫して柊の文章であって柊の意図や目的、精神的な内容ではないわけ。
+
+俺が質問責めスタンスだって言ってんのも、『柊が持論を述べずに俺の見解を求めるようなレスをしていた』という個別具体的な既成事実への表現に過ぎない。
+
+そして俺が&quot;くだらない&quot;という評価を降したのは既に説明した通り質問責めスタンスの性質としてある圧倒的な旨味の欠如が理由。思想や価値観、意見としてのコクを削ぎ落とした、ただ柊が気になることを聞いてるだけの文に対して&quot;くだらない&quot;と評価することに何の問題があるんだよって話。
+
+お前がいくら自分の&quot;つもり&quot;の話を広げようが、この評価に変わりはないな。これが仮にどんな崇高な理念や信念に基づいて送られていようが関係もない。つまらねぇ文はつまらねぇんだよ。
+
+冒頭のお前に喧嘩するつもりがあろうとなかろうと、事実としてここは喧嘩のために設けられたスレッドだし、お前が雑談目的で書いてる文章であろうとそれは&quot;喧嘩の場で言語化された読み物&quot;として俺は評価する。ましてやお前がいつ喧嘩モードに切り替わるのかも分からなければ、最初っから粗探しするという魂胆があったのかも分からない。確実に言えんのは俺と柊には喧嘩をするという合意があったことと、ここが喧嘩の場であるということ。
+
+ならば全然俺からお前のスタンスに対して攻撃的な批判したっておかしくないし、お前の映画の例え話だって、（リア友と映画行った後とかの意見交流でそれやってるならキモイけど）、普通に喧嘩の場で一方的に質問されてた奴が相手の持論や意見を聞き返す（あるいは意見の欠如を指摘する）行為ってよくあるでしょ。憤怒してるとかいう謎前提は置いといて。
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">出過ぎた立場とったなってイメージ
+</div></div>
+とかバカ抜かしてるけど、全く出過ぎた立場じゃないです。質問責めをされた一人間として&quot;くだらない&quot;ものは&quot;くだらない&quot;って評価しただけなんだから。むしろ出過ぎた立場とってんのは柊の方で、
+
+<div class="chatlog__markdown-quote"><div class="chatlog__markdown-quote-border"></div><div class="chatlog__markdown-quote-content">くだらない質問責めスタンスに回ってるくせに質問内容が漠然としてるって終わりじゃねぇか？
+</div></div>
+って俺の発言の「くだらない質問責めスタンス」部分に過剰反応し過ぎなんだよ。お前は持論を述べずに質問しまくっていて、それに対して俺はくだらないという私見を述べたに過ぎない。これをやれ印象操作だの、やれ雰囲気作りだのと喚き散らかしてバカじゃねぇの？
+
+寧ろ重要なのって前レスでも述べた通り、
+
+①持論や意見のない質問責めスタンスをとっている
+②残された質問部分でさえ曖昧なものであった
+
+というこの地続きの関係性な訳じゃん。お前がどんなつもりでやり取りしてんのかなんて知ったこっちゃないからどうでもいいけど、持論も意見も書かねぇならせめて&quot;質問&quot;くらいはしっかりしててくれよ！っていう俺の批判は至極真っ当じゃね？
+
+俺に論理が疎かになってるとか抜かしてるけど、お前は反論さえ出来てないからな。ただの&quot;目的&quot;と&quot;意図&quot;の的外れなお気持ち表明とか笑わせんな雑魚が。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月25日 15:52"><a href=#chatlog__message-container-1575041462461136957>2026/11/25 15:52</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>次は情報の話だけど、憶測の話も踏まえてここ返すからセットにする。
+
+①まず情報という語が多少の文脈情報からある程度は絞れたとしても、依然として限定化できる程のもんじゃないし、生半可に答えればコミュニケーションエラーが生じるよな。
+
+例えば俺が事実的根拠として汲み取って答えても、お前は推論過程を聞きたかったのかもしれないし、お前はソースを知りたかったのに、俺はその仮説の論理構造の説明をしてしまうかもしれないし...。
+
+情報の語義範囲に発話者の自己決定余地がある以上、実際はもっと複雑で多様な齟齬が考えられるけど、それなら俺は回答者としてすぐに答えるのではなく一旦確認に回るわな。
+
+②次に二者択一の質問でありながら、対照性も見えなければ何が言いてえのかも分からないとこ。1つ目の選択肢でさえ上述した通り曖昧なのに、肝心の2つ目の選択肢も『単に思いついただけ？』という程度のことしか書いてないから、何と何が問われてるのかの範囲が限定不可能。もっと言えばその時点に於いて偽の二分法（論理的誤謬）とさえ思ってる。
+
+③肝心の文脈とやらも頼りになってない。人間誰しも間違えはある。だけど憶測だなんて言っておきながら本当は違う可能性も考えて質問してました！だなんて言うなんでもありな正当化ができるなら、もはや文脈が質問の解釈を限定するとも一概に言えなくなってきてる。
+
+以上の点を踏まえて、こんなにも足りないピースが多い上に、既に当てはめられてる部分でさえ疑われてしまうような低クオリティな質問は欠陥である。
+
+そしてお前は弱い 雑魚死ね</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1575041742695043073 class=chatlog__message-container data-message-id=1575041742695043073><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1575039877823598613')"> <span class="chatlog__markdown-mention" title="amatun_73">@あまつ</span> ごめん、リアル忙しくて喧嘩に集中出来ないわ。
+俺は降りる。また今度やろう。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月25日 15:53"><a href=#chatlog__message-container-1575041742695043073>2026/11/25 15:53</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>推定 強中層or中層</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1575042552975851591 class=chatlog__message-container data-message-id=1575042552975851591><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,93,214) title=amatun_73>あまつ</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1575041742695043073')"> 推定 強中層or中層 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,232,0) title=jordan024648 data-user-id=501534196838432768>柊</span> <span class=chatlog__timestamp title="2026年11月25日 15:56"><a href=#chatlog__message-container-1575042552975851591>2026/11/25 15:56</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>割と評価してくれてんだ。
+ピグバも最近やってるから、今度会ったらまた軽くやってみたいわ。</span></div></div></div></div><div id=chatlog__message-container-1575042603055972353 class=chatlog__message-container data-message-id=1575042603055972353><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="2026年11月25日 15:56">15:56</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>あざした。</span></div></div></div></div></div>
+<div class=chatlog__message-group><div id=chatlog__message-container-1575042649092661289 class=chatlog__message-container data-message-id=1575042649092661289><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__reply-symbol></div><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/711104382351179847/7e282fb0b30ce4e2de1ceb16b0d535af.png?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__reply><img class=chatlog__reply-avatar src="https://cdn.discordapp.com/avatars/501534196838432768/a6bf159ef1caa2505ac36c205ce15809.png?size=512" alt=Avatar loading=lazy><div class=chatlog__reply-author style=color:rgb(255,232,0) title=jordan024648>柊</div><div class=chatlog__reply-content><span class=chatlog__reply-link onclick="scrollToMessage(event,'1575042552975851591')"> 割と評価してくれてんだ。
+ピグバも最近やってるから、今度会ったらまた軽くやってみたいわ。 </span></div></div><div class=chatlog__header><span class=chatlog__author style=color:rgb(255,93,214) title=amatun_73 data-user-id=711104382351179847>あまつ</span> <span class=chatlog__timestamp title="2026年11月25日 15:57"><a href=#chatlog__message-container-1575042649092661289>2026/11/25 15:57</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>5963</span></div></div></div></div></div>
+
+</div>
+<div class=postamble><div class=postamble__entry>Exported 22 message(s)</div><div class=postamble__entry>Timezone: UTC+9</div></div>
